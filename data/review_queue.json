@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T11:49:20.007262+00:00",
+  "updatedAt": "2026-11-28T20:07:05.513999+00:00",
   "items": [
     {
       "id": "x-post-2121420724619575525",
@@ -1903,15 +1903,6 @@
         "github-1467618388"
       ],
       "source": "https://github.com/truonggalaxy99/agentGATE"
-    },
-    {
-      "name": "agent-wall",
-      "reason": "same-name-different-identity-review",
-      "recordIds": [
-        "github-1465699896",
-        "github-1471332603"
-      ],
-      "source": "https://github.com/zera1yth-id/agent-wall"
     },
     {
       "name": "agent-arena",

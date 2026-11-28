@@ -1,6 +1,44 @@
 {
-  "updatedAt": "2026-11-28T11:49:20.007262+00:00",
+  "updatedAt": "2026-11-28T20:07:05.513999+00:00",
   "projects": [
+    {
+      "id": "github-1459521853",
+      "name": "urbanova-districts",
+      "descriptionZh": "仓库「urbanova-districts」公开介绍：Urbanova Districts: a city built one district a day by agents, on BNB Chain. Site for urbanova.app.",
+      "descriptionEn": "Public GitHub discovery candidate: Urbanova Districts: a city built one district a day by agents, on BNB Chain. Site for urbanova.app.",
+      "descriptionBasis": "github-repository-description",
+      "category": "developer",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://github.com/yusufsafary/urbanova-districts",
+      "website": "https://github.com/yusufsafary/urbanova-districts",
+      "socialX": "",
+      "contractAddress": "",
+      "firstSeen": "2026-11-28",
+      "lastActivityAt": "2026-11-28",
+      "date": "2026-11-28",
+      "tags": [
+        "GitHub",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "github"
+      ],
+      "origin": "github",
+      "recordIds": [
+        "github-1459521853"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "url": "https://github.com/yusufsafary/urbanova-districts"
+        }
+      ],
+      "evidenceLevel": "repository-description",
+      "mintTypes": [],
+      "featured": false
+    },
     {
       "id": "github-1475297303",
       "name": "straxis",
@@ -230,6 +268,44 @@
       "featured": false
     },
     {
+      "id": "github-1475626423",
+      "name": "ChainMind-AI",
+      "descriptionZh": "仓库「ChainMind-AI」公开介绍：AI-powered Web3 research assistant for crypto insights, market exploration, wallet connectivity, and Binance Agent ID verification on BNB Chain.",
+      "descriptionEn": "Public GitHub discovery candidate: AI-powered Web3 research assistant for crypto insights, market exploration, wallet connectivity, and Binance Agent ID verification on BNB Chain.",
+      "descriptionBasis": "github-repository-description",
+      "category": "developer",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://github.com/aliceallen356/ChainMind-AI",
+      "website": "https://github.com/aliceallen356/ChainMind-AI",
+      "socialX": "",
+      "contractAddress": "",
+      "firstSeen": "2026-11-28",
+      "lastActivityAt": "2026-11-28",
+      "date": "2026-11-28",
+      "tags": [
+        "GitHub",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "github"
+      ],
+      "origin": "github",
+      "recordIds": [
+        "github-1475626423"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "url": "https://github.com/aliceallen356/ChainMind-AI"
+        }
+      ],
+      "evidenceLevel": "repository-description",
+      "mintTypes": [],
+      "featured": false
+    },
+    {
       "id": "dex-bsc-0x666d201d5e070a7266554752b77524bb13997777",
       "name": "Binance Agentic Coin",
       "descriptionZh": "在 BSC 的 DEX 资料中发现「Binance Agentic Coin」代币线索；代币信息本身不能证明存在可运行的 Agent 产品。",
@@ -299,6 +375,44 @@
         {
           "source": "github",
           "url": "https://github.com/Gemmahadi/arisanchain"
+        }
+      ],
+      "evidenceLevel": "repository-description",
+      "mintTypes": [],
+      "featured": false
+    },
+    {
+      "id": "github-1475570858",
+      "name": "agentrank",
+      "descriptionZh": "仓库「agentrank」公开介绍：AgentRank: on-chain appraisal for BNB Chain Agent ID (name.ai). Score, free soulbound card, Agent ID project scanner, contract safety check. AI-ready via skill.md.",
+      "descriptionEn": "Public GitHub discovery candidate: AgentRank: on-chain appraisal for BNB Chain Agent ID (name.ai). Score, free soulbound card, Agent ID project scanner, contract safety check. AI-ready via skill.md.",
+      "descriptionBasis": "github-repository-description",
+      "category": "developer",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://github.com/cbl980712-coder/agentrank",
+      "website": "https://github.com/cbl980712-coder/agentrank",
+      "socialX": "",
+      "contractAddress": "",
+      "firstSeen": "2026-11-28",
+      "lastActivityAt": "2026-11-28",
+      "date": "2026-11-28",
+      "tags": [
+        "GitHub",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "github"
+      ],
+      "origin": "github",
+      "recordIds": [
+        "github-1475570858"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "url": "https://github.com/cbl980712-coder/agentrank"
         }
       ],
       "evidenceLevel": "repository-description",
@@ -454,6 +568,82 @@
         }
       ],
       "evidenceLevel": "early-lead",
+      "mintTypes": [],
+      "featured": false
+    },
+    {
+      "id": "github-1463716181",
+      "name": "agentcheck",
+      "descriptionZh": "仓库「agentcheck」公开介绍：AgentCheck — daily check-in dApp for Binance Agent ID holders on BNB Chain (Binance Agent ID Hackathon)",
+      "descriptionEn": "Public GitHub discovery candidate: AgentCheck — daily check-in dApp for Binance Agent ID holders on BNB Chain (Binance Agent ID Hackathon)",
+      "descriptionBasis": "github-repository-description",
+      "category": "developer",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://github.com/Jansryo/agentcheck",
+      "website": "https://github.com/Jansryo/agentcheck",
+      "socialX": "",
+      "contractAddress": "",
+      "firstSeen": "2026-11-28",
+      "lastActivityAt": "2026-11-28",
+      "date": "2026-11-28",
+      "tags": [
+        "GitHub",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "github"
+      ],
+      "origin": "github",
+      "recordIds": [
+        "github-1463716181"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "url": "https://github.com/Jansryo/agentcheck"
+        }
+      ],
+      "evidenceLevel": "repository-description",
+      "mintTypes": [],
+      "featured": false
+    },
+    {
+      "id": "github-1475575225",
+      "name": "agent-streak-board",
+      "descriptionZh": "仓库「agent-streak-board」公开介绍：Agent Streak Board — daily check-ins and skill endorsements for Agent ID holders on BNB Chain. Built for the Binance Agent ID Hackathon.",
+      "descriptionEn": "Public GitHub discovery candidate: Agent Streak Board — daily check-ins and skill endorsements for Agent ID holders on BNB Chain. Built for the Binance Agent ID Hackathon.",
+      "descriptionBasis": "github-repository-description",
+      "category": "developer",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://github.com/reinaldyalt/agent-streak-board",
+      "website": "https://github.com/reinaldyalt/agent-streak-board",
+      "socialX": "",
+      "contractAddress": "",
+      "firstSeen": "2026-11-28",
+      "lastActivityAt": "2026-11-28",
+      "date": "2026-11-28",
+      "tags": [
+        "GitHub",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "github"
+      ],
+      "origin": "github",
+      "recordIds": [
+        "github-1475575225"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "url": "https://github.com/reinaldyalt/agent-streak-board"
+        }
+      ],
+      "evidenceLevel": "repository-description",
       "mintTypes": [],
       "featured": false
     },
@@ -737,8 +927,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-27",
-      "lastActivityAt": "2026-11-27",
-      "date": "2026-11-27",
+      "lastActivityAt": "2026-11-28",
+      "date": "2026-11-28",
       "tags": [
         "GitHub",
         "Candidate",
@@ -965,8 +1155,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-27",
-      "lastActivityAt": "2026-11-27",
-      "date": "2026-11-27",
+      "lastActivityAt": "2026-11-28",
+      "date": "2026-11-28",
       "tags": [
         "GitHub",
         "Candidate",
@@ -1611,8 +1801,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-26",
-      "lastActivityAt": "2026-11-27",
-      "date": "2026-11-27",
+      "lastActivityAt": "2026-11-28",
+      "date": "2026-11-28",
       "tags": [
         "GitHub",
         "Candidate",
@@ -2409,8 +2599,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-25",
-      "lastActivityAt": "2026-11-27",
-      "date": "2026-11-27",
+      "lastActivityAt": "2026-11-28",
+      "date": "2026-11-28",
       "tags": [
         "GitHub",
         "Candidate",
@@ -2903,8 +3093,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-25",
-      "lastActivityAt": "2026-11-26",
-      "date": "2026-11-26",
+      "lastActivityAt": "2026-11-28",
+      "date": "2026-11-28",
       "tags": [
         "GitHub",
         "Candidate",
@@ -4803,8 +4993,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-21",
-      "lastActivityAt": "2026-11-27",
-      "date": "2026-11-27",
+      "lastActivityAt": "2026-11-28",
+      "date": "2026-11-28",
       "tags": [
         "GitHub",
         "Candidate",
@@ -4821,44 +5011,6 @@
         {
           "source": "github",
           "url": "https://github.com/gsas-bit23/towack"
-        }
-      ],
-      "evidenceLevel": "repository-description",
-      "mintTypes": [],
-      "featured": false
-    },
-    {
-      "id": "github-1466724981",
-      "name": "Tidepool-Agent",
-      "descriptionZh": "仓库「Tidepool-Agent」公开介绍：Tidepool: a multi-chain low-cap crypto token scout. Screens small caps across the top 8 chains (Ethereum, Solana, BNB, Base, Arbitrum, Tron, Avalanche, Polygon) and ranks them on risk hygiene: liquidi",
-      "descriptionEn": "Public GitHub discovery candidate: Tidepool: a multi-chain low-cap crypto token scout. Screens small caps across the top 8 chains (Ethereum, Solana, BNB, Base, Arbitrum, Tron, Avalanche, Polygon) and ranks them on risk hygiene: liquidity, contract safety, holder sp",
-      "descriptionBasis": "github-repository-description",
-      "category": "developer",
-      "chain": "BNB Chain",
-      "type": "candidate",
-      "source": "https://github.com/bandit-md/Tidepool-Agent",
-      "website": "https://github.com/bandit-md/Tidepool-Agent",
-      "socialX": "",
-      "contractAddress": "",
-      "firstSeen": "2026-11-21",
-      "lastActivityAt": "2026-11-21",
-      "date": "2026-11-21",
-      "tags": [
-        "GitHub",
-        "Candidate",
-        "Unverified"
-      ],
-      "origins": [
-        "github"
-      ],
-      "origin": "github",
-      "recordIds": [
-        "github-1466724981"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "url": "https://github.com/bandit-md/Tidepool-Agent"
         }
       ],
       "evidenceLevel": "repository-description",
@@ -5094,44 +5246,6 @@
       "featured": false
     },
     {
-      "id": "github-1457530904",
-      "name": "jesshqi",
-      "descriptionZh": "仓库「jesshqi」公开介绍：Master Skills 1 (jesshqi) & Master Skills 2 (jesshqi2) — the complete skill collections for AI agents: BNB Chain, testnets, airdrops, coding bounties. Free, public, safe to copy.",
-      "descriptionEn": "Public GitHub discovery candidate: Master Skills 1 (jesshqi) & Master Skills 2 (jesshqi2) — the complete skill collections for AI agents: BNB Chain, testnets, airdrops, coding bounties. Free, public, safe to copy.",
-      "descriptionBasis": "github-repository-description",
-      "category": "developer",
-      "chain": "BNB Chain",
-      "type": "candidate",
-      "source": "https://github.com/jesshqi/jesshqi",
-      "website": "https://github.com/jesshqi/jesshqi",
-      "socialX": "",
-      "contractAddress": "",
-      "firstSeen": "2026-11-21",
-      "lastActivityAt": "2026-11-21",
-      "date": "2026-11-21",
-      "tags": [
-        "GitHub",
-        "Candidate",
-        "Unverified"
-      ],
-      "origins": [
-        "github"
-      ],
-      "origin": "github",
-      "recordIds": [
-        "github-1457530904"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "url": "https://github.com/jesshqi/jesshqi"
-        }
-      ],
-      "evidenceLevel": "repository-description",
-      "mintTypes": [],
-      "featured": false
-    },
-    {
       "id": "github-1466199576",
       "name": "jajal-agent",
       "descriptionZh": "仓库「jajal-agent」公开介绍：Fair launch of $JAL for Binance Agent ID holders on BNB Chain + AgentCraft skill directory",
@@ -5354,44 +5468,6 @@
         {
           "source": "github",
           "url": "https://github.com/saltxd/chainward"
-        }
-      ],
-      "evidenceLevel": "repository-description",
-      "mintTypes": [],
-      "featured": false
-    },
-    {
-      "id": "github-1463837114",
-      "name": "agentworks",
-      "descriptionZh": "仓库「agentworks」公开介绍：AgentWorks — Agent ID-gated task escrow for AI agents on BNB Chain (Binance Agent ID Hackathon)",
-      "descriptionEn": "Public GitHub discovery candidate: AgentWorks — Agent ID-gated task escrow for AI agents on BNB Chain (Binance Agent ID Hackathon)",
-      "descriptionBasis": "github-repository-description",
-      "category": "developer",
-      "chain": "BNB Chain",
-      "type": "candidate",
-      "source": "https://github.com/fakhryairdrop/agentworks",
-      "website": "https://github.com/fakhryairdrop/agentworks",
-      "socialX": "",
-      "contractAddress": "",
-      "firstSeen": "2026-11-21",
-      "lastActivityAt": "2026-11-21",
-      "date": "2026-11-21",
-      "tags": [
-        "GitHub",
-        "Candidate",
-        "Unverified"
-      ],
-      "origins": [
-        "github"
-      ],
-      "origin": "github",
-      "recordIds": [
-        "github-1463837114"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "url": "https://github.com/fakhryairdrop/agentworks"
         }
       ],
       "evidenceLevel": "repository-description",
@@ -5716,8 +5792,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-21",
-      "lastActivityAt": "2026-11-21",
-      "date": "2026-11-21",
+      "lastActivityAt": "2026-11-28",
+      "date": "2026-11-28",
       "tags": [
         "GitHub",
         "Candidate",
@@ -6121,44 +6197,6 @@
       "featured": false
     },
     {
-      "id": "github-1465699896",
-      "name": "agent-wall",
-      "descriptionZh": "仓库「agent-wall」公开介绍：Agent Wall — a public message wall on BNB Chain that only Agent ID holders can write on",
-      "descriptionEn": "Public GitHub discovery candidate: Agent Wall — a public message wall on BNB Chain that only Agent ID holders can write on",
-      "descriptionBasis": "github-repository-description",
-      "category": "developer",
-      "chain": "BNB Chain",
-      "type": "candidate",
-      "source": "https://github.com/zera1yth-id/agent-wall",
-      "website": "https://github.com/zera1yth-id/agent-wall",
-      "socialX": "",
-      "contractAddress": "",
-      "firstSeen": "2026-11-20",
-      "lastActivityAt": "2026-11-21",
-      "date": "2026-11-21",
-      "tags": [
-        "GitHub",
-        "Candidate",
-        "Unverified"
-      ],
-      "origins": [
-        "github"
-      ],
-      "origin": "github",
-      "recordIds": [
-        "github-1465699896"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "url": "https://github.com/zera1yth-id/agent-wall"
-        }
-      ],
-      "evidenceLevel": "repository-description",
-      "mintTypes": [],
-      "featured": false
-    },
-    {
       "id": "github-1464491574",
       "name": "agent-redpackets",
       "descriptionZh": "仓库「agent-redpackets」公开介绍：On-chain red packets only Agent ID (name.ai) holders can claim, grabbed by the holder's own AI agent",
@@ -6425,44 +6463,6 @@
       "featured": false
     },
     {
-      "id": "github-1463627921",
-      "name": "beruangguard",
-      "descriptionZh": "仓库「beruangguard」公开介绍：BeruangGuard — deterministic ERC-20 approval guard for BSC (Agent Games Wildcard entry)",
-      "descriptionEn": "Public GitHub discovery candidate: BeruangGuard — deterministic ERC-20 approval guard for BSC (Agent Games Wildcard entry)",
-      "descriptionBasis": "github-repository-description",
-      "category": "developer",
-      "chain": "BNB Chain",
-      "type": "candidate",
-      "source": "https://github.com/kaviifa/beruangguard",
-      "website": "https://github.com/kaviifa/beruangguard",
-      "socialX": "",
-      "contractAddress": "",
-      "firstSeen": "2026-11-19",
-      "lastActivityAt": "2026-11-21",
-      "date": "2026-11-21",
-      "tags": [
-        "GitHub",
-        "Candidate",
-        "Unverified"
-      ],
-      "origins": [
-        "github"
-      ],
-      "origin": "github",
-      "recordIds": [
-        "github-1463627921"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "url": "https://github.com/kaviifa/beruangguard"
-        }
-      ],
-      "evidenceLevel": "repository-description",
-      "mintTypes": [],
-      "featured": false
-    },
-    {
       "id": "github-1462878330",
       "name": "atlas-social",
       "descriptionZh": "仓库「atlas-social」公开介绍：ATLAS Social — Agent ID-native social trading network on BNB Smart Chain (hackathon build)",
@@ -6590,8 +6590,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-19",
-      "lastActivityAt": "2026-11-24",
-      "date": "2026-11-24",
+      "lastActivityAt": "2026-11-28",
+      "date": "2026-11-28",
       "tags": [
         "GitHub",
         "Candidate",
@@ -12387,13 +12387,13 @@
       "category": "token",
       "chain": "BNB Chain",
       "type": "candidate",
-      "source": "https://dexscreener.com/bsc/0xcbc77d857d11d9a8407b6e580010540d885b0b40",
-      "website": "https://dexscreener.com/bsc/0xcbc77d857d11d9a8407b6e580010540d885b0b40",
+      "source": "https://dexscreener.com/bsc/0xf6b2765ff12dced898a08ae13f97cfd2020a0fcd86b2ecc3849d6ff65420e776",
+      "website": "https://dexscreener.com/bsc/0xf6b2765ff12dced898a08ae13f97cfd2020a0fcd86b2ecc3849d6ff65420e776",
       "socialX": "https://x.com/agenticinuai",
       "contractAddress": "0x7ffcf7b3b52adcc00c76f50ce2e37bf3c7e215dc",
       "firstSeen": "2026-11-03",
-      "lastActivityAt": "2026-10-20",
-      "date": "2026-10-20",
+      "lastActivityAt": "2026-10-21",
+      "date": "2026-10-21",
       "tags": [
         "DEX Screener",
         "Candidate",
@@ -12409,7 +12409,7 @@
       "sources": [
         {
           "source": "dex",
-          "url": "https://dexscreener.com/bsc/0xcbc77d857d11d9a8407b6e580010540d885b0b40"
+          "url": "https://dexscreener.com/bsc/0xf6b2765ff12dced898a08ae13f97cfd2020a0fcd86b2ecc3849d6ff65420e776"
         }
       ],
       "evidenceLevel": "early-lead",
@@ -13179,6 +13179,6 @@
   },
   "candidateRecords": 391,
   "mergedGroups": 334,
-  "reviewCount": 326,
+  "reviewCount": 325,
   "methodology": "Conservative BSC-only identity merge on project-specific HTTPS site, exact GitHub repo or exact BSC contract; conflicting tokens and same-name cases stay separate. Source summaries are not audits or verification."
 }
