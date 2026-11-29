@@ -1,6 +1,44 @@
 {
-  "updatedAt": "2026-11-28T20:07:05.513999+00:00",
+  "updatedAt": "2026-11-29T01:18:46.866277+00:00",
   "projects": [
+    {
+      "id": "github-1469680723",
+      "name": "yellowslot",
+      "descriptionZh": "仓库「yellowslot」公开介绍：Raffles and spot drops only Binance Agent ID wallets can join. Live on BNB Chain mainnet.",
+      "descriptionEn": "Public GitHub discovery candidate: Raffles and spot drops only Binance Agent ID wallets can join. Live on BNB Chain mainnet.",
+      "descriptionBasis": "github-repository-description",
+      "category": "developer",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://github.com/1momoh/yellowslot",
+      "website": "https://github.com/1momoh/yellowslot",
+      "socialX": "",
+      "contractAddress": "",
+      "firstSeen": "2026-11-29",
+      "lastActivityAt": "2026-11-28",
+      "date": "2026-11-28",
+      "tags": [
+        "GitHub",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "github"
+      ],
+      "origin": "github",
+      "recordIds": [
+        "github-1469680723"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "url": "https://github.com/1momoh/yellowslot"
+        }
+      ],
+      "evidenceLevel": "repository-description",
+      "mintTypes": [],
+      "featured": false
+    },
     {
       "id": "github-1459521853",
       "name": "urbanova-districts",
@@ -2599,8 +2637,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-25",
-      "lastActivityAt": "2026-11-28",
-      "date": "2026-11-28",
+      "lastActivityAt": "2026-11-29",
+      "date": "2026-11-29",
       "tags": [
         "GitHub",
         "Candidate",
@@ -5627,44 +5665,6 @@
       "featured": false
     },
     {
-      "id": "github-1466157139",
-      "name": "agent-streak",
-      "descriptionZh": "仓库「agent-streak」公开介绍：Agent Streak — free daily check-in game for Agent ID (.ai) holders on BNB Chain",
-      "descriptionEn": "Public GitHub discovery candidate: Agent Streak — free daily check-in game for Agent ID (.ai) holders on BNB Chain",
-      "descriptionBasis": "github-repository-description",
-      "category": "developer",
-      "chain": "BNB Chain",
-      "type": "candidate",
-      "source": "https://github.com/Joosannn/agent-streak",
-      "website": "https://github.com/Joosannn/agent-streak",
-      "socialX": "",
-      "contractAddress": "",
-      "firstSeen": "2026-11-21",
-      "lastActivityAt": "2026-11-21",
-      "date": "2026-11-21",
-      "tags": [
-        "GitHub",
-        "Candidate",
-        "Unverified"
-      ],
-      "origins": [
-        "github"
-      ],
-      "origin": "github",
-      "recordIds": [
-        "github-1466157139"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "url": "https://github.com/Joosannn/agent-streak"
-        }
-      ],
-      "evidenceLevel": "repository-description",
-      "mintTypes": [],
-      "featured": false
-    },
-    {
       "id": "github-1462794546",
       "name": "agent-roll-call",
       "descriptionZh": "仓库「agent-roll-call」公开介绍：An Agent ID-gated daily check-in dApp on BNB Chain — answer the roll call, keep your streak, leave a shout. Built for the Binance Agent ID Hackathon.",
@@ -6362,8 +6362,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-19",
-      "lastActivityAt": "2026-11-28",
-      "date": "2026-11-28",
+      "lastActivityAt": "2026-11-29",
+      "date": "2026-11-29",
       "tags": [
         "GitHub",
         "Candidate",
@@ -9595,8 +9595,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-08",
-      "lastActivityAt": "2026-11-28",
-      "date": "2026-11-28",
+      "lastActivityAt": "2026-11-29",
+      "date": "2026-11-29",
       "tags": [
         "GitHub",
         "Candidate",
@@ -12615,8 +12615,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-01",
-      "lastActivityAt": "2026-11-27",
-      "date": "2026-11-27",
+      "lastActivityAt": "2026-11-29",
+      "date": "2026-11-29",
       "tags": [
         "GitHub",
         "Candidate",
