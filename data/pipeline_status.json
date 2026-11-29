@@ -1,14 +1,14 @@
 {
   "candidateCount": 180,
   "curatedCount": 12,
-  "checkedAt": "2026-11-29T10:27:05.198520+00:00",
+  "checkedAt": "2026-11-29T19:15:17.245969+00:00",
   "state": "ok",
   "source": "GitHub public repository search",
   "queries": 4,
   "queryFailures": [],
-  "matchingRepositories": 87,
-  "newCandidates": 43,
-  "changedCandidates": 0,
+  "matchingRepositories": 89,
+  "newCandidates": 37,
+  "changedCandidates": 1,
   "total": 192,
   "note": "GitHub metadata only; candidate is NOT an official endorsement, security audit, mint eligibility or verified live Agent service."
 }

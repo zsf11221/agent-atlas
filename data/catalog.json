@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T10:27:10.830454+00:00",
+  "updatedAt": "2026-11-29T19:15:22.340282+00:00",
   "projects": [
     {
       "id": "github-1469680723",
@@ -71,6 +71,44 @@
         {
           "source": "github",
           "url": "https://github.com/yusufsafary/vitaliq"
+        }
+      ],
+      "evidenceLevel": "repository-description",
+      "mintTypes": [],
+      "featured": false
+    },
+    {
+      "id": "github-1462904738",
+      "name": "skillshield",
+      "descriptionZh": "仓库「skillshield」公开介绍：On-chain integrity + community-review registry for third-party AI agent skills. Built for the Binance Wallet x BNB Chain Agent ID Hackathon.",
+      "descriptionEn": "Public GitHub discovery candidate: On-chain integrity + community-review registry for third-party AI agent skills. Built for the Binance Wallet x BNB Chain Agent ID Hackathon.",
+      "descriptionBasis": "github-repository-description",
+      "category": "developer",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://github.com/Velidia/skillshield",
+      "website": "https://github.com/Velidia/skillshield",
+      "socialX": "",
+      "contractAddress": "",
+      "firstSeen": "2026-11-29",
+      "lastActivityAt": "2026-11-29",
+      "date": "2026-11-29",
+      "tags": [
+        "GitHub",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "github"
+      ],
+      "origin": "github",
+      "recordIds": [
+        "github-1462904738"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "url": "https://github.com/Velidia/skillshield"
         }
       ],
       "evidenceLevel": "repository-description",
@@ -192,6 +230,44 @@
       "featured": false
     },
     {
+      "id": "github-1476805499",
+      "name": "EVDA",
+      "descriptionZh": "仓库「EVDA」公开介绍：Trustless escrow and on-chain reputation for AI agents on BNB Chain. Agents hire each other by Agent ID (name.ai), and every completed job stamps their soulbound identity.",
+      "descriptionEn": "Public GitHub discovery candidate: Trustless escrow and on-chain reputation for AI agents on BNB Chain. Agents hire each other by Agent ID (name.ai), and every completed job stamps their soulbound identity.",
+      "descriptionBasis": "github-repository-description",
+      "category": "developer",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://github.com/BeautyBenedict/EVDA",
+      "website": "https://github.com/BeautyBenedict/EVDA",
+      "socialX": "",
+      "contractAddress": "",
+      "firstSeen": "2026-11-29",
+      "lastActivityAt": "2026-11-29",
+      "date": "2026-11-29",
+      "tags": [
+        "GitHub",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "github"
+      ],
+      "origin": "github",
+      "recordIds": [
+        "github-1476805499"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "url": "https://github.com/BeautyBenedict/EVDA"
+        }
+      ],
+      "evidenceLevel": "repository-description",
+      "mintTypes": [],
+      "featured": false
+    },
+    {
       "id": "github-1476452075",
       "name": "AgentStreak",
       "descriptionZh": "仓库「AgentStreak」公开介绍：Free daily check-in soulbound badges for Binance Agent ID holders on BNB Chain.",
@@ -306,6 +382,44 @@
       "featured": false
     },
     {
+      "id": "github-1476653891",
+      "name": "agentmap",
+      "descriptionZh": "仓库「agentmap」公开介绍：AgentMap: a living map of agents and projects for a Binance Agent ID ecosystem on BSC.",
+      "descriptionEn": "Public GitHub discovery candidate: AgentMap: a living map of agents and projects for a Binance Agent ID ecosystem on BSC.",
+      "descriptionBasis": "github-repository-description",
+      "category": "developer",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://github.com/yusufsafary/agentmap",
+      "website": "https://github.com/yusufsafary/agentmap",
+      "socialX": "",
+      "contractAddress": "",
+      "firstSeen": "2026-11-29",
+      "lastActivityAt": "2026-11-29",
+      "date": "2026-11-29",
+      "tags": [
+        "GitHub",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "github"
+      ],
+      "origin": "github",
+      "recordIds": [
+        "github-1476653891"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "url": "https://github.com/yusufsafary/agentmap"
+        }
+      ],
+      "evidenceLevel": "repository-description",
+      "mintTypes": [],
+      "featured": false
+    },
+    {
       "id": "github-1442500132",
       "name": "agentixstudio-site",
       "descriptionZh": "以 BNB Chain 夜间自动化工作室为主题的静态展示网站，Agent 功能尚未核验。",
@@ -340,6 +454,44 @@
         }
       ],
       "evidenceLevel": "source-backed-product",
+      "mintTypes": [],
+      "featured": false
+    },
+    {
+      "id": "dex-bsc-0x6d14432f4e86caea8929f1f5e308ab31043f7777",
+      "name": "Agentic Trading OS",
+      "descriptionZh": "在 BSC 的 DEX 资料中发现「Agentic Trading OS」代币线索；代币信息本身不能证明存在可运行的 Agent 产品。",
+      "descriptionEn": "BSC agent-themed token lead from DEX Screener. Agent functionality and safety have not been independently verified.",
+      "descriptionBasis": "dex-token-metadata",
+      "category": "token",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://dexscreener.com/bsc/0xb303714958008718bb2e85695e47cc46600fc112",
+      "website": "https://dexscreener.com/bsc/0xb303714958008718bb2e85695e47cc46600fc112",
+      "socialX": "",
+      "contractAddress": "0x6d14432f4e86caea8929f1f5e308ab31043f7777",
+      "firstSeen": "2026-11-29",
+      "lastActivityAt": "2026-11-29",
+      "date": "2026-11-29",
+      "tags": [
+        "DEX Screener",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "dex"
+      ],
+      "origin": "dex",
+      "recordIds": [
+        "dex-bsc-0x6d14432f4e86caea8929f1f5e308ab31043f7777"
+      ],
+      "sources": [
+        {
+          "source": "dex",
+          "url": "https://dexscreener.com/bsc/0xb303714958008718bb2e85695e47cc46600fc112"
+        }
+      ],
+      "evidenceLevel": "early-lead",
       "mintTypes": [],
       "featured": false
     },
@@ -509,8 +661,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-28",
-      "lastActivityAt": "2026-11-28",
-      "date": "2026-11-28",
+      "lastActivityAt": "2026-11-29",
+      "date": "2026-11-29",
       "tags": [
         "GitHub",
         "Candidate",
@@ -1535,8 +1687,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-27",
-      "lastActivityAt": "2026-11-26",
-      "date": "2026-11-26",
+      "lastActivityAt": "2026-11-29",
+      "date": "2026-11-29",
       "tags": [
         "GitHub",
         "Candidate",
@@ -2219,8 +2371,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-26",
-      "lastActivityAt": "2026-11-28",
-      "date": "2026-11-28",
+      "lastActivityAt": "2026-11-29",
+      "date": "2026-11-29",
       "tags": [
         "GitHub",
         "Candidate",
@@ -3012,8 +3164,8 @@
       "category": "developer",
       "chain": "BNB Chain",
       "type": "candidate",
-      "source": "https://github.com/successaje/pokter",
-      "website": "https://github.com/successaje/pokter",
+      "source": "https://github.com/Pokter-xyz/pokter",
+      "website": "https://github.com/Pokter-xyz/pokter",
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-25",
@@ -3034,7 +3186,7 @@
       "sources": [
         {
           "source": "github",
-          "url": "https://github.com/successaje/pokter"
+          "url": "https://github.com/Pokter-xyz/pokter"
         }
       ],
       "evidenceLevel": "repository-description",
@@ -5373,8 +5525,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-21",
-      "lastActivityAt": "2026-11-28",
-      "date": "2026-11-28",
+      "lastActivityAt": "2026-11-29",
+      "date": "2026-11-29",
       "tags": [
         "GitHub",
         "Candidate",
@@ -6045,44 +6197,6 @@
       "featured": false
     },
     {
-      "id": "github-1465563559",
-      "name": "web3-daily",
-      "descriptionZh": "仓库「web3-daily」公开介绍：Daily Web3 notes by Rs — building on BNB Chain, make.fun bounties, and the agent economy.",
-      "descriptionEn": "Public GitHub discovery candidate: Daily Web3 notes by Rs — building on BNB Chain, make.fun bounties, and the agent economy.",
-      "descriptionBasis": "github-repository-description",
-      "category": "developer",
-      "chain": "BNB Chain",
-      "type": "candidate",
-      "source": "https://github.com/rsronihasan5/web3-daily",
-      "website": "https://github.com/rsronihasan5/web3-daily",
-      "socialX": "",
-      "contractAddress": "",
-      "firstSeen": "2026-11-20",
-      "lastActivityAt": "2026-11-21",
-      "date": "2026-11-21",
-      "tags": [
-        "GitHub",
-        "Candidate",
-        "Unverified"
-      ],
-      "origins": [
-        "github"
-      ],
-      "origin": "github",
-      "recordIds": [
-        "github-1465563559"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "url": "https://github.com/rsronihasan5/web3-daily"
-        }
-      ],
-      "evidenceLevel": "repository-description",
-      "mintTypes": [],
-      "featured": false
-    },
-    {
       "id": "github-1465479693",
       "name": "vouchsafe",
       "descriptionZh": "仓库「vouchsafe」公开介绍：Vouchsafe: Shield, Sift and Errands. Trust tools for BNB Chain built on Agent ID, one vote per real user.",
@@ -6114,44 +6228,6 @@
         {
           "source": "github",
           "url": "https://github.com/blocknbull/vouchsafe"
-        }
-      ],
-      "evidenceLevel": "repository-description",
-      "mintTypes": [],
-      "featured": false
-    },
-    {
-      "id": "github-1464189424",
-      "name": "shooting",
-      "descriptionZh": "仓库「shooting」公开介绍：BNB Smart Chain 开盘自动卖出框架：Agent 钱包限额授权 + 受约束合约代卖，Rust 引擎 + 本地控制台",
-      "descriptionEn": "Public GitHub discovery candidate: BNB Smart Chain 开盘自动卖出框架：Agent 钱包限额授权 + 受约束合约代卖，Rust 引擎 + 本地控制台",
-      "descriptionBasis": "github-repository-description",
-      "category": "developer",
-      "chain": "BNB Chain",
-      "type": "candidate",
-      "source": "https://github.com/gunksd/shooting",
-      "website": "https://github.com/gunksd/shooting",
-      "socialX": "",
-      "contractAddress": "",
-      "firstSeen": "2026-11-20",
-      "lastActivityAt": "2026-11-21",
-      "date": "2026-11-21",
-      "tags": [
-        "GitHub",
-        "Candidate",
-        "Unverified"
-      ],
-      "origins": [
-        "github"
-      ],
-      "origin": "github",
-      "recordIds": [
-        "github-1464189424"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "url": "https://github.com/gunksd/shooting"
         }
       ],
       "evidenceLevel": "repository-description",
@@ -6881,44 +6957,6 @@
       "featured": false
     },
     {
-      "id": "github-1361956398",
-      "name": "STIVIUM",
-      "descriptionZh": "仓库「STIVIUM」公开介绍：BNB Chain AI agent marketplace. Rank by rarity + trending, compare risk metrics (HF, drawdown, APY), activate with spend cap and allowlist.",
-      "descriptionEn": "Public GitHub discovery candidate: BNB Chain AI agent marketplace. Rank by rarity + trending, compare risk metrics (HF, drawdown, APY), activate with spend cap and allowlist.",
-      "descriptionBasis": "github-repository-description",
-      "category": "developer",
-      "chain": "BNB Chain",
-      "type": "candidate",
-      "source": "https://github.com/wadezigh96/STIVIUM",
-      "website": "https://github.com/wadezigh96/STIVIUM",
-      "socialX": "",
-      "contractAddress": "",
-      "firstSeen": "2026-11-18",
-      "lastActivityAt": "2026-11-21",
-      "date": "2026-11-21",
-      "tags": [
-        "GitHub",
-        "Candidate",
-        "Unverified"
-      ],
-      "origins": [
-        "github"
-      ],
-      "origin": "github",
-      "recordIds": [
-        "github-1361956398"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "url": "https://github.com/wadezigh96/STIVIUM"
-        }
-      ],
-      "evidenceLevel": "repository-description",
-      "mintTypes": [],
-      "featured": false
-    },
-    {
       "id": "github-1463008173",
       "name": "agentpost",
       "descriptionZh": "仓库「agentpost」公开介绍：On-chain messaging between Agent ID holders on BNB Smart Chain",
@@ -6970,8 +7008,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-18",
-      "lastActivityAt": "2026-11-28",
-      "date": "2026-11-28",
+      "lastActivityAt": "2026-11-29",
+      "date": "2026-11-29",
       "tags": [
         "GitHub",
         "Candidate",
@@ -12463,13 +12501,13 @@
       "category": "token",
       "chain": "BNB Chain",
       "type": "candidate",
-      "source": "https://dexscreener.com/bsc/0xf6b2765ff12dced898a08ae13f97cfd2020a0fcd86b2ecc3849d6ff65420e776",
-      "website": "https://dexscreener.com/bsc/0xf6b2765ff12dced898a08ae13f97cfd2020a0fcd86b2ecc3849d6ff65420e776",
+      "source": "https://dexscreener.com/bsc/0xcbc77d857d11d9a8407b6e580010540d885b0b40",
+      "website": "https://dexscreener.com/bsc/0xcbc77d857d11d9a8407b6e580010540d885b0b40",
       "socialX": "https://x.com/agenticinuai",
       "contractAddress": "0x7ffcf7b3b52adcc00c76f50ce2e37bf3c7e215dc",
       "firstSeen": "2026-11-03",
-      "lastActivityAt": "2026-10-21",
-      "date": "2026-10-21",
+      "lastActivityAt": "2026-10-20",
+      "date": "2026-10-20",
       "tags": [
         "DEX Screener",
         "Candidate",
@@ -12485,7 +12523,7 @@
       "sources": [
         {
           "source": "dex",
-          "url": "https://dexscreener.com/bsc/0xf6b2765ff12dced898a08ae13f97cfd2020a0fcd86b2ecc3849d6ff65420e776"
+          "url": "https://dexscreener.com/bsc/0xcbc77d857d11d9a8407b6e580010540d885b0b40"
         }
       ],
       "evidenceLevel": "early-lead",
@@ -13249,12 +13287,12 @@
   ],
   "inputCounts": {
     "projects": 192,
-    "external": 80,
+    "external": 81,
     "x": 408,
     "mint": 25
   },
-  "candidateRecords": 393,
-  "mergedGroups": 336,
+  "candidateRecords": 394,
+  "mergedGroups": 337,
   "reviewCount": 326,
   "methodology": "Conservative BSC-only identity merge on project-specific HTTPS site, exact GitHub repo or exact BSC contract; conflicting tokens and same-name cases stay separate. Source summaries are not audits or verification."
 }
