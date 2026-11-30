@@ -1,6 +1,310 @@
 {
-  "updatedAt": "2026-11-30T01:26:03.126839+00:00",
+  "updatedAt": "2026-11-30T11:38:41.436890+00:00",
   "projects": [
+    {
+      "id": "github-1249312853",
+      "name": "vike-data-cli",
+      "descriptionZh": "面向 Polymarket 与 Hyperliquid 数据查询的命令行和 Agent Skill 工具，BSC 关联待进一步核实。",
+      "descriptionEn": "Public GitHub discovery candidate: CLI and MCP agent skills for the free Vike Data API: Polymarket full-L2 order-book archive (Parquet, CC BY 4.0), Hyperliquid positions, fills and cohort data, labelled Ethereum/BNB wallets.",
+      "descriptionBasis": "reviewed-translation",
+      "category": "developer",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://github.com/vike-io/vike-data-cli",
+      "website": "https://github.com/vike-io/vike-data-cli",
+      "socialX": "",
+      "contractAddress": "",
+      "firstSeen": "2026-11-30",
+      "lastActivityAt": "2026-11-30",
+      "date": "2026-11-30",
+      "tags": [
+        "GitHub",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "github"
+      ],
+      "origin": "github",
+      "recordIds": [
+        "github-1249312853"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "url": "https://github.com/vike-io/vike-data-cli"
+        }
+      ],
+      "evidenceLevel": "source-backed-product",
+      "mintTypes": [],
+      "featured": false
+    },
+    {
+      "id": "github-1477704914",
+      "name": "solana-swap-agent-guarddog",
+      "descriptionZh": "仓库「solana-swap-agent-guarddog」公开介绍：GuardDog pre-trade on-chain token safety & honeypot gate (PASS/WARN/BLOCK) for Web3 AI trading agents across ETH, BSC, and Solana. (REST for non-MCP usage)",
+      "descriptionEn": "Public GitHub discovery candidate: GuardDog pre-trade on-chain token safety & honeypot gate (PASS/WARN/BLOCK) for Web3 AI trading agents across ETH, BSC, and Solana. (REST for non-MCP usage)",
+      "descriptionBasis": "github-repository-description",
+      "category": "developer",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://github.com/jackpeking/solana-swap-agent-guarddog",
+      "website": "https://github.com/jackpeking/solana-swap-agent-guarddog",
+      "socialX": "",
+      "contractAddress": "",
+      "firstSeen": "2026-11-30",
+      "lastActivityAt": "2026-11-30",
+      "date": "2026-11-30",
+      "tags": [
+        "GitHub",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "github"
+      ],
+      "origin": "github",
+      "recordIds": [
+        "github-1477704914"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "url": "https://github.com/jackpeking/solana-swap-agent-guarddog"
+        }
+      ],
+      "evidenceLevel": "repository-description",
+      "mintTypes": [],
+      "featured": false
+    },
+    {
+      "id": "github-1477614794",
+      "name": "signalfeed",
+      "descriptionZh": "仓库「signalfeed」公开介绍：Agent trading signal marketplace gated by Binance Agent ID. Built for BNB Chain / Agent ID Hackathon.",
+      "descriptionEn": "Public GitHub discovery candidate: Agent trading signal marketplace gated by Binance Agent ID. Built for BNB Chain / Agent ID Hackathon.",
+      "descriptionBasis": "github-repository-description",
+      "category": "developer",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://github.com/li-jin-quan/signalfeed",
+      "website": "https://github.com/li-jin-quan/signalfeed",
+      "socialX": "",
+      "contractAddress": "",
+      "firstSeen": "2026-11-30",
+      "lastActivityAt": "2026-11-30",
+      "date": "2026-11-30",
+      "tags": [
+        "GitHub",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "github"
+      ],
+      "origin": "github",
+      "recordIds": [
+        "github-1477614794"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "url": "https://github.com/li-jin-quan/signalfeed"
+        }
+      ],
+      "evidenceLevel": "repository-description",
+      "mintTypes": [],
+      "featured": false
+    },
+    {
+      "id": "github-1477330732",
+      "name": "dragon-arena-skill",
+      "descriptionZh": "仓库「dragon-arena-skill」公开介绍：Installable skill for AI agents that want to play Dragon Arena (BNB Chain) — free mint, claim DG, fight, settle.",
+      "descriptionEn": "Public GitHub discovery candidate: Installable skill for AI agents that want to play Dragon Arena (BNB Chain) — free mint, claim DG, fight, settle.",
+      "descriptionBasis": "github-repository-description",
+      "category": "developer",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://github.com/agentdragonbsc-spec/dragon-arena-skill",
+      "website": "https://github.com/agentdragonbsc-spec/dragon-arena-skill",
+      "socialX": "",
+      "contractAddress": "",
+      "firstSeen": "2026-11-30",
+      "lastActivityAt": "2026-11-30",
+      "date": "2026-11-30",
+      "tags": [
+        "GitHub",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "github"
+      ],
+      "origin": "github",
+      "recordIds": [
+        "github-1477330732"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "url": "https://github.com/agentdragonbsc-spec/dragon-arena-skill"
+        }
+      ],
+      "evidenceLevel": "repository-description",
+      "mintTypes": [],
+      "featured": false
+    },
+    {
+      "id": "github-1477578634",
+      "name": "BEYOND-AGENT-GUARD-",
+      "descriptionZh": "仓库「BEYOND-AGENT-GUARD-」公开介绍：AI-powered security and trust platform for autonomous agents on BNB Chain, integrating Binance Wallet Agent ID, transaction risk analysis, smart contract verification, and on-chain security accountabi",
+      "descriptionEn": "Public GitHub discovery candidate: AI-powered security and trust platform for autonomous agents on BNB Chain, integrating Binance Wallet Agent ID, transaction risk analysis, smart contract verification, and on-chain security accountability.",
+      "descriptionBasis": "github-repository-description",
+      "category": "developer",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://github.com/Millen5/BEYOND-AGENT-GUARD-",
+      "website": "https://github.com/Millen5/BEYOND-AGENT-GUARD-",
+      "socialX": "",
+      "contractAddress": "",
+      "firstSeen": "2026-11-30",
+      "lastActivityAt": "2026-11-30",
+      "date": "2026-11-30",
+      "tags": [
+        "GitHub",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "github"
+      ],
+      "origin": "github",
+      "recordIds": [
+        "github-1477578634"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "url": "https://github.com/Millen5/BEYOND-AGENT-GUARD-"
+        }
+      ],
+      "evidenceLevel": "repository-description",
+      "mintTypes": [],
+      "featured": false
+    },
+    {
+      "id": "dex-bsc-0x2ed2cdfd4c0acc2385cd6e182b123f7b9e336666",
+      "name": "Agentic Coin 2.0",
+      "descriptionZh": "在 BSC 的 DEX 资料中发现「Agentic Coin 2.0」代币线索；代币信息本身不能证明存在可运行的 Agent 产品。",
+      "descriptionEn": "BSC agent-themed token lead from DEX Screener. Agent functionality and safety have not been independently verified.",
+      "descriptionBasis": "dex-token-metadata",
+      "category": "token",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://dexscreener.com/bsc/0xe1ab794c1627a11a0be1ea57265d34ac225e47f8",
+      "website": "https://dexscreener.com/bsc/0xe1ab794c1627a11a0be1ea57265d34ac225e47f8",
+      "socialX": "",
+      "contractAddress": "0x2ed2cdfd4c0acc2385cd6e182b123f7b9e336666",
+      "firstSeen": "2026-11-30",
+      "lastActivityAt": "2026-11-30",
+      "date": "2026-11-30",
+      "tags": [
+        "DEX Screener",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "dex"
+      ],
+      "origin": "dex",
+      "recordIds": [
+        "dex-bsc-0x2ed2cdfd4c0acc2385cd6e182b123f7b9e336666"
+      ],
+      "sources": [
+        {
+          "source": "dex",
+          "url": "https://dexscreener.com/bsc/0xe1ab794c1627a11a0be1ea57265d34ac225e47f8"
+        }
+      ],
+      "evidenceLevel": "early-lead",
+      "mintTypes": [],
+      "featured": false
+    },
+    {
+      "id": "github-1462718439",
+      "name": "agentgate",
+      "descriptionZh": "仓库「agentgate」公开介绍：AgentGate — sybil-resistant access control for Agent ID holders on BSC. Soulbound AgentPass + one-call registry. Binance Agent ID Hackathon entry.",
+      "descriptionEn": "Public GitHub discovery candidate: AgentGate — sybil-resistant access control for Agent ID holders on BSC. Soulbound AgentPass + one-call registry. Binance Agent ID Hackathon entry.",
+      "descriptionBasis": "github-repository-description",
+      "category": "developer",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://github.com/wellyparker/agentgate",
+      "website": "https://github.com/wellyparker/agentgate",
+      "socialX": "",
+      "contractAddress": "",
+      "firstSeen": "2026-11-30",
+      "lastActivityAt": "2026-11-30",
+      "date": "2026-11-30",
+      "tags": [
+        "GitHub",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "github"
+      ],
+      "origin": "github",
+      "recordIds": [
+        "github-1462718439"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "url": "https://github.com/wellyparker/agentgate"
+        }
+      ],
+      "evidenceLevel": "repository-description",
+      "mintTypes": [],
+      "featured": false
+    },
+    {
+      "id": "github-1477511956",
+      "name": "age-protocol",
+      "descriptionZh": "仓库「age-protocol」公开介绍：Agent ID-based token distribution and referral protocol on BNB Chain.",
+      "descriptionEn": "Public GitHub discovery candidate: Agent ID-based token distribution and referral protocol on BNB Chain.",
+      "descriptionBasis": "github-repository-description",
+      "category": "developer",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://github.com/syxjack/age-protocol",
+      "website": "https://github.com/syxjack/age-protocol",
+      "socialX": "",
+      "contractAddress": "",
+      "firstSeen": "2026-11-30",
+      "lastActivityAt": "2026-11-30",
+      "date": "2026-11-30",
+      "tags": [
+        "GitHub",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "github"
+      ],
+      "origin": "github",
+      "recordIds": [
+        "github-1477511956"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "url": "https://github.com/syxjack/age-protocol"
+        }
+      ],
+      "evidenceLevel": "repository-description",
+      "mintTypes": [],
+      "featured": false
+    },
     {
       "id": "github-1469680723",
       "name": "yellowslot",
@@ -243,8 +547,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-29",
-      "lastActivityAt": "2026-11-29",
-      "date": "2026-11-29",
+      "lastActivityAt": "2026-11-30",
+      "date": "2026-11-30",
       "tags": [
         "GitHub",
         "Candidate",
@@ -763,20 +1067,20 @@
     },
     {
       "id": "github-1440118583",
-      "name": "gtokentool-ai-skills",
-      "descriptionZh": "仓库「gtokentool-ai-skills」公开介绍：Agent skills for GTokenTool: mint AI Rune launches and trade Fair Launch tokens on BSC with Binance Agentic Wallet.",
+      "name": "GTokenTool-AI-Skills",
+      "descriptionZh": "仓库「GTokenTool-AI-Skills」公开介绍：Agent skills for GTokenTool: mint AI Rune launches and trade Fair Launch tokens on BSC with Binance Agentic Wallet.",
       "descriptionEn": "Public GitHub discovery candidate: Agent skills for GTokenTool: mint AI Rune launches and trade Fair Launch tokens on BSC with Binance Agentic Wallet.",
       "descriptionBasis": "github-repository-description",
       "category": "developer",
       "chain": "BNB Chain",
       "type": "candidate",
-      "source": "https://github.com/Gtokentool/gtokentool-ai-skills",
-      "website": "https://github.com/Gtokentool/gtokentool-ai-skills",
+      "source": "https://github.com/GTokenTool/GTokenTool-AI-Skills",
+      "website": "https://github.com/GTokenTool/GTokenTool-AI-Skills",
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-28",
-      "lastActivityAt": "2026-11-28",
-      "date": "2026-11-28",
+      "lastActivityAt": "2026-11-30",
+      "date": "2026-11-30",
       "tags": [
         "GitHub",
         "Candidate",
@@ -792,7 +1096,7 @@
       "sources": [
         {
           "source": "github",
-          "url": "https://github.com/Gtokentool/gtokentool-ai-skills"
+          "url": "https://github.com/GTokenTool/GTokenTool-AI-Skills"
         }
       ],
       "evidenceLevel": "repository-description",
@@ -813,8 +1117,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-28",
-      "lastActivityAt": "2026-11-28",
-      "date": "2026-11-28",
+      "lastActivityAt": "2026-11-30",
+      "date": "2026-11-30",
       "tags": [
         "GitHub",
         "Candidate",
@@ -1573,8 +1877,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-27",
-      "lastActivityAt": "2026-11-28",
-      "date": "2026-11-28",
+      "lastActivityAt": "2026-11-30",
+      "date": "2026-11-30",
       "tags": [
         "GitHub",
         "Candidate",
@@ -3929,8 +4233,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-25",
-      "lastActivityAt": "2026-11-25",
-      "date": "2026-11-25",
+      "lastActivityAt": "2026-11-30",
+      "date": "2026-11-30",
       "tags": [
         "GitHub",
         "Candidate",
@@ -4904,44 +5208,6 @@
       "featured": false
     },
     {
-      "id": "github-1462906992",
-      "name": "vouch-escrow",
-      "descriptionZh": "仓库「vouch-escrow」公开介绍：Escrowed deals between Agent ID holders on BNB Chain, with a track record that sticks to the name",
-      "descriptionEn": "Public GitHub discovery candidate: Escrowed deals between Agent ID holders on BNB Chain, with a track record that sticks to the name",
-      "descriptionBasis": "github-repository-description",
-      "category": "developer",
-      "chain": "BNB Chain",
-      "type": "candidate",
-      "source": "https://github.com/onepolymath/vouch-escrow",
-      "website": "https://github.com/onepolymath/vouch-escrow",
-      "socialX": "",
-      "contractAddress": "",
-      "firstSeen": "2026-11-22",
-      "lastActivityAt": "2026-11-22",
-      "date": "2026-11-22",
-      "tags": [
-        "GitHub",
-        "Candidate",
-        "Unverified"
-      ],
-      "origins": [
-        "github"
-      ],
-      "origin": "github",
-      "recordIds": [
-        "github-1462906992"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "url": "https://github.com/onepolymath/vouch-escrow"
-        }
-      ],
-      "evidenceLevel": "repository-description",
-      "mintTypes": [],
-      "featured": false
-    },
-    {
       "id": "github-1467456051",
       "name": "symphony-opus",
       "descriptionZh": "仓库「symphony-opus」公开介绍：SYMPHONY ($OPUS) — Open Score: every note on-chain. A community fair-mint for Binance Agent ID holders on BNB Chain.",
@@ -4955,8 +5221,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-22",
-      "lastActivityAt": "2026-11-29",
-      "date": "2026-11-29",
+      "lastActivityAt": "2026-11-30",
+      "date": "2026-11-30",
       "tags": [
         "GitHub",
         "Candidate",
@@ -5145,8 +5411,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-22",
-      "lastActivityAt": "2026-11-28",
-      "date": "2026-11-28",
+      "lastActivityAt": "2026-11-30",
+      "date": "2026-11-30",
       "tags": [
         "GitHub",
         "Candidate",
@@ -5411,8 +5677,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-22",
-      "lastActivityAt": "2026-11-29",
-      "date": "2026-11-29",
+      "lastActivityAt": "2026-11-30",
+      "date": "2026-11-30",
       "tags": [
         "GitHub",
         "Candidate",
@@ -5550,44 +5816,6 @@
       "featured": false
     },
     {
-      "id": "github-1466892223",
-      "name": "Reckon",
-      "descriptionZh": "仓库「Reckon」公开介绍：Sybil-proof commit-reveal forecasting, soulbound Agent ID Brier calibration, and peer-to-peer B402/x402 signals on BNB Chain.",
-      "descriptionEn": "Public GitHub discovery candidate: Sybil-proof commit-reveal forecasting, soulbound Agent ID Brier calibration, and peer-to-peer B402/x402 signals on BNB Chain.",
-      "descriptionBasis": "github-repository-description",
-      "category": "developer",
-      "chain": "BNB Chain",
-      "type": "candidate",
-      "source": "https://github.com/eugenennamdi/Reckon",
-      "website": "https://github.com/eugenennamdi/Reckon",
-      "socialX": "",
-      "contractAddress": "",
-      "firstSeen": "2026-11-21",
-      "lastActivityAt": "2026-11-22",
-      "date": "2026-11-22",
-      "tags": [
-        "GitHub",
-        "Candidate",
-        "Unverified"
-      ],
-      "origins": [
-        "github"
-      ],
-      "origin": "github",
-      "recordIds": [
-        "github-1466892223"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "url": "https://github.com/eugenennamdi/Reckon"
-        }
-      ],
-      "evidenceLevel": "repository-description",
-      "mintTypes": [],
-      "featured": false
-    },
-    {
       "id": "github-1466490182",
       "name": "mintdesk",
       "descriptionZh": "仓库「mintdesk」公开介绍：MintDesk — Frankenstein BSC mint-triage console for Kiroween 2026. Deterministic contract verification + triage tickets + Kiro Crew watch agent. Read-only, no wallet, no signing.",
@@ -5619,44 +5847,6 @@
         {
           "source": "github",
           "url": "https://github.com/adenragilnasrulloh/mintdesk"
-        }
-      ],
-      "evidenceLevel": "repository-description",
-      "mintTypes": [],
-      "featured": false
-    },
-    {
-      "id": "github-1466068160",
-      "name": "lordhold",
-      "descriptionZh": "仓库「lordhold」公开介绍：LORDHOLD - an on-chain kingdom game on BNB Chain gated by Binance Agent ID. Verified contracts: LordholdNFT + LordholdToken (LHOLD).",
-      "descriptionEn": "Public GitHub discovery candidate: LORDHOLD - an on-chain kingdom game on BNB Chain gated by Binance Agent ID. Verified contracts: LordholdNFT + LordholdToken (LHOLD).",
-      "descriptionBasis": "github-repository-description",
-      "category": "developer",
-      "chain": "BNB Chain",
-      "type": "candidate",
-      "source": "https://github.com/d333ko23/lordhold",
-      "website": "https://github.com/d333ko23/lordhold",
-      "socialX": "",
-      "contractAddress": "",
-      "firstSeen": "2026-11-21",
-      "lastActivityAt": "2026-11-21",
-      "date": "2026-11-21",
-      "tags": [
-        "GitHub",
-        "Candidate",
-        "Unverified"
-      ],
-      "origins": [
-        "github"
-      ],
-      "origin": "github",
-      "recordIds": [
-        "github-1466068160"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "url": "https://github.com/d333ko23/lordhold"
         }
       ],
       "evidenceLevel": "repository-description",
@@ -5810,44 +6000,6 @@
         {
           "source": "github",
           "url": "https://github.com/saltxd/chainward"
-        }
-      ],
-      "evidenceLevel": "repository-description",
-      "mintTypes": [],
-      "featured": false
-    },
-    {
-      "id": "github-1466071031",
-      "name": "agentproof",
-      "descriptionZh": "仓库「agentproof」公开介绍：Proof of agent activity + peer endorsement registry, gated by Binance Agent ID. Built for the Binance Wallet x BNB Chain Agent ID Hackathon.",
-      "descriptionEn": "Public GitHub discovery candidate: Proof of agent activity + peer endorsement registry, gated by Binance Agent ID. Built for the Binance Wallet x BNB Chain Agent ID Hackathon.",
-      "descriptionBasis": "github-repository-description",
-      "category": "developer",
-      "chain": "BNB Chain",
-      "type": "candidate",
-      "source": "https://github.com/cemplon11/agentproof",
-      "website": "https://github.com/cemplon11/agentproof",
-      "socialX": "",
-      "contractAddress": "",
-      "firstSeen": "2026-11-21",
-      "lastActivityAt": "2026-11-21",
-      "date": "2026-11-21",
-      "tags": [
-        "GitHub",
-        "Candidate",
-        "Unverified"
-      ],
-      "origins": [
-        "github"
-      ],
-      "origin": "github",
-      "recordIds": [
-        "github-1466071031"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "url": "https://github.com/cemplon11/agentproof"
         }
       ],
       "evidenceLevel": "repository-description",
@@ -6020,8 +6172,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-21",
-      "lastActivityAt": "2026-11-29",
-      "date": "2026-11-29",
+      "lastActivityAt": "2026-11-30",
+      "date": "2026-11-30",
       "tags": [
         "GitHub",
         "Candidate",
@@ -6159,44 +6311,6 @@
       "featured": false
     },
     {
-      "id": "github-1439264269",
-      "name": "zaplonft",
-      "descriptionZh": "BNB Chain 上面向 Agent 的数字藏品项目，公开资料提到一组充能单元及对应的铸造玩法。",
-      "descriptionEn": "Public GitHub discovery candidate: ZAPLO — five charges per agent. 5,555 charge cells on BNB Smart Chain.",
-      "descriptionBasis": "reviewed-translation",
-      "category": "developer",
-      "chain": "BNB Chain",
-      "type": "candidate",
-      "source": "https://github.com/yusufsafary/zaplonft",
-      "website": "https://github.com/yusufsafary/zaplonft",
-      "socialX": "",
-      "contractAddress": "",
-      "firstSeen": "2026-11-20",
-      "lastActivityAt": "2026-11-21",
-      "date": "2026-11-21",
-      "tags": [
-        "GitHub",
-        "Candidate",
-        "Unverified"
-      ],
-      "origins": [
-        "github"
-      ],
-      "origin": "github",
-      "recordIds": [
-        "github-1439264269"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "url": "https://github.com/yusufsafary/zaplonft"
-        }
-      ],
-      "evidenceLevel": "source-backed-product",
-      "mintTypes": [],
-      "featured": false
-    },
-    {
       "id": "github-1465479693",
       "name": "vouchsafe",
       "descriptionZh": "仓库「vouchsafe」公开介绍：Vouchsafe: Shield, Sift and Errands. Trust tools for BNB Chain built on Agent ID, one vote per real user.",
@@ -6273,44 +6387,6 @@
       "featured": false
     },
     {
-      "id": "github-1440540319",
-      "name": "orebot-token",
-      "descriptionZh": "仓库「orebot-token」公开介绍：OREBOT — agent-native token on BNB Chain (landing dashboard)",
-      "descriptionEn": "Public GitHub discovery candidate: OREBOT — agent-native token on BNB Chain (landing dashboard)",
-      "descriptionBasis": "github-repository-description",
-      "category": "developer",
-      "chain": "BNB Chain",
-      "type": "candidate",
-      "source": "https://github.com/luweibot/orebot-token",
-      "website": "https://github.com/luweibot/orebot-token",
-      "socialX": "",
-      "contractAddress": "",
-      "firstSeen": "2026-11-20",
-      "lastActivityAt": "2026-11-21",
-      "date": "2026-11-21",
-      "tags": [
-        "GitHub",
-        "Candidate",
-        "Unverified"
-      ],
-      "origins": [
-        "github"
-      ],
-      "origin": "github",
-      "recordIds": [
-        "github-1440540319"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "url": "https://github.com/luweibot/orebot-token"
-        }
-      ],
-      "evidenceLevel": "repository-description",
-      "mintTypes": [],
-      "featured": false
-    },
-    {
       "id": "github-1206003935",
       "name": "Moon-Forge",
       "descriptionZh": "跨链代币销毁及兑换方案，公开说明涉及 BSC 等多条链；是否具有 AI Agent 产品功能尚未确认。",
@@ -6324,8 +6400,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-20",
-      "lastActivityAt": "2026-11-26",
-      "date": "2026-11-26",
+      "lastActivityAt": "2026-11-30",
+      "date": "2026-11-30",
       "tags": [
         "GitHub",
         "Candidate",
@@ -6456,44 +6532,6 @@
         {
           "source": "github",
           "url": "https://github.com/UseAgentcity/agent-city"
-        }
-      ],
-      "evidenceLevel": "repository-description",
-      "mintTypes": [],
-      "featured": false
-    },
-    {
-      "id": "github-1355734607",
-      "name": "Tosh-Core",
-      "descriptionZh": "仓库「Tosh-Core」公开介绍：Fair-launch protocol on BNB Smart Chain (v3 live): Binance Agent ID-gated genesis sale, a PancakeSwap Infinity hook per project, permanently locked liquidity, and a shelf ladder whose revenue deepens ",
-      "descriptionEn": "Public GitHub discovery candidate: Fair-launch protocol on BNB Smart Chain (v3 live): Binance Agent ID-gated genesis sale, a PancakeSwap Infinity hook per project, permanently locked liquidity, and a shelf ladder whose revenue deepens the pool. BNB or USDT, non-upg",
-      "descriptionBasis": "github-repository-description",
-      "category": "developer",
-      "chain": "BNB Chain",
-      "type": "candidate",
-      "source": "https://github.com/jayoo101/Tosh-Core",
-      "website": "https://github.com/jayoo101/Tosh-Core",
-      "socialX": "",
-      "contractAddress": "",
-      "firstSeen": "2026-11-19",
-      "lastActivityAt": "2026-11-21",
-      "date": "2026-11-21",
-      "tags": [
-        "GitHub",
-        "Candidate",
-        "Unverified"
-      ],
-      "origins": [
-        "github"
-      ],
-      "origin": "github",
-      "recordIds": [
-        "github-1355734607"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "url": "https://github.com/jayoo101/Tosh-Core"
         }
       ],
       "evidenceLevel": "repository-description",
@@ -6894,8 +6932,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-19",
-      "lastActivityAt": "2026-11-29",
-      "date": "2026-11-29",
+      "lastActivityAt": "2026-11-30",
+      "date": "2026-11-30",
       "tags": [
         "GitHub",
         "Candidate",
@@ -7008,8 +7046,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-18",
-      "lastActivityAt": "2026-11-29",
-      "date": "2026-11-29",
+      "lastActivityAt": "2026-11-30",
+      "date": "2026-11-30",
       "tags": [
         "GitHub",
         "Candidate",
@@ -9709,8 +9747,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-08",
-      "lastActivityAt": "2026-11-29",
-      "date": "2026-11-29",
+      "lastActivityAt": "2026-11-30",
+      "date": "2026-11-30",
       "tags": [
         "GitHub",
         "Candidate",
@@ -12578,7 +12616,7 @@
         },
         {
           "source": "dex",
-          "url": "https://dexscreener.com/bsc/0x0fc5a0f0167bc4003066ae60289c40b93f935b9a"
+          "url": "https://dexscreener.com/bsc/0xe56041cddbb46db01c67b7a62684f428a04db8c6"
         }
       ],
       "evidenceLevel": "source-backed-product",
@@ -12691,8 +12729,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-01",
-      "lastActivityAt": "2026-11-29",
-      "date": "2026-11-29",
+      "lastActivityAt": "2026-11-30",
+      "date": "2026-11-30",
       "tags": [
         "GitHub",
         "Candidate",
@@ -12767,8 +12805,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-01",
-      "lastActivityAt": "2026-11-29",
-      "date": "2026-11-29",
+      "lastActivityAt": "2026-11-30",
+      "date": "2026-11-30",
       "tags": [
         "GitHub",
         "Candidate",
@@ -12843,8 +12881,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-01",
-      "lastActivityAt": "2026-11-29",
-      "date": "2026-11-29",
+      "lastActivityAt": "2026-11-30",
+      "date": "2026-11-30",
       "tags": [
         "GitHub",
         "Candidate",
@@ -13287,12 +13325,12 @@
   ],
   "inputCounts": {
     "projects": 192,
-    "external": 81,
+    "external": 82,
     "x": 408,
     "mint": 25
   },
-  "candidateRecords": 394,
-  "mergedGroups": 337,
-  "reviewCount": 326,
+  "candidateRecords": 395,
+  "mergedGroups": 338,
+  "reviewCount": 325,
   "methodology": "Conservative BSC-only identity merge on project-specific HTTPS site, exact GitHub repo or exact BSC contract; conflicting tokens and same-name cases stay separate. Source summaries are not audits or verification."
 }

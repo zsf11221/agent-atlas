@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T01:26:03.126839+00:00",
+  "updatedAt": "2026-11-30T11:38:41.436890+00:00",
   "items": [
     {
       "id": "x-post-2121420724619575525",
@@ -1838,6 +1838,16 @@
       "source": "https://x.com/i/web/status/2118057691931345248"
     },
     {
+      "name": "agentgate",
+      "reason": "same-name-different-identity-review",
+      "recordIds": [
+        "github-1462718439",
+        "github-1464323167",
+        "github-1467618388"
+      ],
+      "source": "https://github.com/wellyparker/agentgate"
+    },
+    {
       "name": "agent-roll-call",
       "reason": "same-name-different-identity-review",
       "recordIds": [
@@ -1883,24 +1893,6 @@
         "github-1465259352"
       ],
       "source": "https://github.com/adenragilnasrulloh/mintguard"
-    },
-    {
-      "name": "AgentProof",
-      "reason": "same-name-different-identity-review",
-      "recordIds": [
-        "github-1464185068",
-        "github-1466071031"
-      ],
-      "source": "https://github.com/belski21-growl/AgentProof"
-    },
-    {
-      "name": "agentGATE",
-      "reason": "same-name-different-identity-review",
-      "recordIds": [
-        "github-1464323167",
-        "github-1467618388"
-      ],
-      "source": "https://github.com/truonggalaxy99/agentGATE"
     },
     {
       "name": "agent-arena",
