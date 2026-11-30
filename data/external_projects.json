@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T19:15:21.074282+00:00",
+  "updatedAt": "2026-11-30T01:26:01.173989+00:00",
   "methodology": "DEX Screener metadata + BNB Chain official source mentions. Candidate is NOT a verified Agent, free mint, endorsement, or safety audit. firstSeen is Atlas collection time, not a launch date.",
   "sources": {
     "profiles": {
@@ -23,8 +23,8 @@
       "qualified": 7
     }
   },
-  "newCount": 1,
-  "changedCount": 1,
+  "newCount": 0,
+  "changedCount": 2,
   "projects": [
     {
       "id": "bnb-official-mention-pieverse",
@@ -1154,7 +1154,7 @@
       "chain": "BNB Chain",
       "type": "candidate",
       "stage": "unverified",
-      "source": "https://dexscreener.com/bsc/0x7b00e66d43df403289e7f985583a9f9275153bb6683caaff865b9f874d175917",
+      "source": "https://dexscreener.com/bsc/0x5ba8e0a79b44199700e19b8e228ed09390f81a51",
       "website": "https://investopedia.dev",
       "socialX": "https://x.com/cz_binance/status/2049279102876827747",
       "contractAddress": "0xaE71fd8baCc2f17C43a01C3F4aFF6dEEbc194444",
@@ -1167,10 +1167,10 @@
       ],
       "mint": "unknown",
       "evidence": "DEX Screener public profile or pair metadata only; token listing does not establish an AI Agent product.",
-      "date": "2026-05-01",
-      "projectCreatedAt": "2026-05-01",
+      "date": "2026-04-29",
+      "projectCreatedAt": "2026-04-29",
       "firstSeen": "2026-11-13",
-      "lastCheckedAt": "2026-11-20T21:07:32.716108+00:00",
+      "lastCheckedAt": "2026-11-30T01:26:01.173989+00:00",
       "discoverySource": "dexscreener-search-agentic",
       "verification": "token-metadata-only"
     },
@@ -2218,7 +2218,7 @@
       "chain": "BNB Chain",
       "type": "candidate",
       "stage": "unverified",
-      "source": "https://dexscreener.com/bsc/0x5177ff8870af5475d235f26d094aafd503eb73d7b201175d83199471aff38acf",
+      "source": "https://dexscreener.com/bsc/0x0fc5a0f0167bc4003066ae60289c40b93f935b9a",
       "website": "https://agcc.fun/",
       "socialX": "https://x.com/Agentic_coin",
       "contractAddress": "0x63dea5aCdbE1F27c968907D08610A5f0A0284bA6",
@@ -2231,10 +2231,10 @@
       ],
       "mint": "unknown",
       "evidence": "DEX Screener public profile or pair metadata only; token listing does not establish an AI Agent product.",
-      "date": "2026-11-02",
-      "projectCreatedAt": "2026-11-02",
+      "date": "2026-11-04",
+      "projectCreatedAt": "2026-11-04",
       "firstSeen": "2026-11-03",
-      "lastCheckedAt": "2026-11-29T10:27:08.787415+00:00",
+      "lastCheckedAt": "2026-11-30T01:26:01.173989+00:00",
       "discoverySource": "dexscreener-search-agentic",
       "verification": "token-metadata-only"
     },
