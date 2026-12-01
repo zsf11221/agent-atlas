@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-01",
+  "generatedAt": "2026-12-01T12:25:58.475543+08:00",
+  "timezone": "Asia/Shanghai",
+  "summaryZh": "目录新增 8 个；X 无新线索；Mint 线索 70 条（免费 28、付费 3）；链上最近一轮扫描 5 个新对、0 个候选。",
+  "catalog": {
+    "total": 338,
+    "newTodayCount": 8,
+    "newToday": [
+      {
+        "name": "Contracts",
+        "source": "https://github.com/OrvynOS/Contracts"
+      },
+      {
+        "name": "agent-signal-board-x402",
+        "source": "https://github.com/Thabiiey411beta/agent-signal-board-x402"
+      },
+      {
+        "name": "agentvault-ai",
+        "source": "https://github.com/collec/agentvault-ai"
+      },
+      {
+        "name": "llm-ctf-agent",
+        "source": "https://github.com/devvmatfaso/llm-ctf-agent"
+      },
+      {
+        "name": "rsronihasan5",
+        "source": "https://github.com/rsronihasan5/rsronihasan5"
+      },
+      {
+        "name": "sentinel-guardian-agent",
+        "source": "https://github.com/alfasurya91/sentinel-guardian-agent"
+      },
+      {
+        "name": "shipbastion-agentid-gate",
+        "source": "https://github.com/zColdWater/shipbastion-agentid-gate"
+      },
+      {
+        "name": "upc-llm-course",
+        "source": "https://github.com/mikelnavarrohuarte/upc-llm-course"
+      }
+    ],
+    "newLast7DaysCount": 134
+  },
+  "x": {
+    "newTodayCount": 0,
+    "bySource": {},
+    "newToday": [],
+    "reservedReadsThisMonth": 1820,
+    "monthlyCap": 2400,
+    "state": "error"
+  },
+  "mint": {
+    "total": 70,
+    "freeClaims": 28,
+    "paidClaims": 3,
+    "costUnknown": 39,
+    "newTodayCount": 0,
+    "newToday": [],
+    "verifiedChecks": [],
+    "verifiedNote": "已登记核验的 Mint 合约 0 个，铸造量只写链上核验数；未登记的只写来源声称，不写进已铸数量。"
+  },
+  "chain": {
+    "available": true,
+    "lastScan": {
+      "id": 6589,
+      "started_at": "2026-12-01T04:25:16.585Z",
+      "finished_at": "2026-12-01T04:25:17.264Z",
+      "ok": 1,
+      "from_block": 136741753,
+      "to_block": 136741793,
+      "pairs_seen": 5,
+      "candidates": 0,
+      "error": null
+    },
+    "candidateCount": 160,
+    "leadsToday": [
+      {
+        "name": "Bot",
+        "source": "https://bscscan.com/token/0xf86ea0f0ac5f8fe25bcc008d3c36d41cc0e40acd"
+      },
+      {
+        "name": "延寿AI",
+        "source": "https://bscscan.com/token/0x1584c0cee0ed917f64501216772ebd8bdb7c7777"
+      }
+    ],
+    "note": "数据来自链上扫描 Worker（只读）。当日新对总数未单独统计，只列最近一轮扫描与今日候选。"
+  },
+  "notes": [
+    "首次收录日期不代表项目创建日期；X 线索未经核实，不等于项目发布或安全背书。",
+    "Mint 免费/付费是来源声称，未经链上核验前不作为费用结论。"
+  ]
+}
