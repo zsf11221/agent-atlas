@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T02:09:25.727778+00:00",
+  "updatedAt": "2026-12-01T19:21:23.691763+00:00",
   "items": [
     {
       "id": "x-post-2121420724619575525",
@@ -1856,15 +1856,6 @@
         "github-1473202568"
       ],
       "source": "https://github.com/qazzk13/agentboard"
-    },
-    {
-      "name": "mintguard",
-      "reason": "same-name-different-identity-review",
-      "recordIds": [
-        "github-1463985144",
-        "github-1465259352"
-      ],
-      "source": "https://github.com/adenragilnasrulloh/mintguard"
     },
     {
       "name": "agent-arena",
