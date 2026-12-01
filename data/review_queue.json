@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T11:38:41.436890+00:00",
+  "updatedAt": "2026-12-01T02:09:25.727778+00:00",
   "items": [
     {
       "id": "x-post-2121420724619575525",
@@ -1848,34 +1848,6 @@
       "source": "https://github.com/wellyparker/agentgate"
     },
     {
-      "name": "agent-roll-call",
-      "reason": "same-name-different-identity-review",
-      "recordIds": [
-        "github-1462794546",
-        "github-1467345285"
-      ],
-      "source": "https://github.com/iambangees/agent-roll-call"
-    },
-    {
-      "name": "agentdrop",
-      "reason": "same-name-different-identity-review",
-      "recordIds": [
-        "github-1463595624",
-        "github-1467676408"
-      ],
-      "source": "https://github.com/Dadangbachtiar/agentdrop"
-    },
-    {
-      "name": "agentpulse",
-      "reason": "same-name-different-identity-review",
-      "recordIds": [
-        "github-1463730358",
-        "github-1469849705",
-        "github-1470813588"
-      ],
-      "source": "https://github.com/Kivye/agentpulse"
-    },
-    {
       "name": "agentboard",
       "reason": "same-name-different-identity-review",
       "recordIds": [
@@ -1920,6 +1892,15 @@
         "github-1470977721"
       ],
       "source": "https://github.com/Ragilsetiyo/agentpass"
+    },
+    {
+      "name": "agent-pulse",
+      "reason": "same-name-different-identity-review",
+      "recordIds": [
+        "github-1469849705",
+        "github-1470813588"
+      ],
+      "source": "https://github.com/futursolar/agent-pulse"
     },
     {
       "name": "parley",

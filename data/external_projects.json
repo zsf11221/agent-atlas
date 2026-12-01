@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T11:38:39.380491+00:00",
+  "updatedAt": "2026-12-01T02:09:23.832813+00:00",
   "methodology": "DEX Screener metadata + BNB Chain official source mentions. Candidate is NOT a verified Agent, free mint, endorsement, or safety audit. firstSeen is Atlas collection time, not a launch date.",
   "sources": {
     "profiles": {
@@ -12,19 +12,19 @@
     },
     "search-agent": {
       "ok": true,
-      "qualified": 4
+      "qualified": 3
     },
     "search-agentic": {
       "ok": true,
-      "qualified": 7
+      "qualified": 3
     },
     "bnbchain-official": {
       "ok": true,
       "qualified": 7
     }
   },
-  "newCount": 1,
-  "changedCount": 1,
+  "newCount": 0,
+  "changedCount": 0,
   "projects": [
     {
       "id": "bnb-official-mention-pieverse",

@@ -1,6 +1,310 @@
 {
-  "updatedAt": "2026-11-30T11:38:41.436890+00:00",
+  "updatedAt": "2026-12-01T02:09:25.727778+00:00",
   "projects": [
+    {
+      "id": "github-1478100066",
+      "name": "upc-llm-course",
+      "descriptionZh": "仓库「upc-llm-course」公开介绍：UPC/BSC course: Transformers, LLMs, RAG and Agents — exercises",
+      "descriptionEn": "Public GitHub discovery candidate: UPC/BSC course: Transformers, LLMs, RAG and Agents — exercises",
+      "descriptionBasis": "github-repository-description",
+      "category": "developer",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://github.com/mikelnavarrohuarte/upc-llm-course",
+      "website": "https://github.com/mikelnavarrohuarte/upc-llm-course",
+      "socialX": "",
+      "contractAddress": "",
+      "firstSeen": "2026-12-01",
+      "lastActivityAt": "2026-11-30",
+      "date": "2026-11-30",
+      "tags": [
+        "GitHub",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "github"
+      ],
+      "origin": "github",
+      "recordIds": [
+        "github-1478100066"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "url": "https://github.com/mikelnavarrohuarte/upc-llm-course"
+        }
+      ],
+      "evidenceLevel": "repository-description",
+      "mintTypes": [],
+      "featured": false
+    },
+    {
+      "id": "github-1477956752",
+      "name": "shipbastion-agentid-gate",
+      "descriptionZh": "仓库「shipbastion-agentid-gate」公开介绍：ShipBastion Agent Gate - Agent ID-gated pay-per-scan security attestations on BNB Chain",
+      "descriptionEn": "Public GitHub discovery candidate: ShipBastion Agent Gate - Agent ID-gated pay-per-scan security attestations on BNB Chain",
+      "descriptionBasis": "github-repository-description",
+      "category": "developer",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://github.com/zColdWater/shipbastion-agentid-gate",
+      "website": "https://github.com/zColdWater/shipbastion-agentid-gate",
+      "socialX": "",
+      "contractAddress": "",
+      "firstSeen": "2026-12-01",
+      "lastActivityAt": "2026-11-30",
+      "date": "2026-11-30",
+      "tags": [
+        "GitHub",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "github"
+      ],
+      "origin": "github",
+      "recordIds": [
+        "github-1477956752"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "url": "https://github.com/zColdWater/shipbastion-agentid-gate"
+        }
+      ],
+      "evidenceLevel": "repository-description",
+      "mintTypes": [],
+      "featured": false
+    },
+    {
+      "id": "github-1452250643",
+      "name": "sentinel-guardian-agent",
+      "descriptionZh": "仓库「sentinel-guardian-agent」公开介绍：AI guardian for Agent ID wallets on BNB Chain — verifies every mint/claim on-chain before acting, executes only inside user-set Safety Rails, and logs every decision on-chain.",
+      "descriptionEn": "Public GitHub discovery candidate: AI guardian for Agent ID wallets on BNB Chain — verifies every mint/claim on-chain before acting, executes only inside user-set Safety Rails, and logs every decision on-chain.",
+      "descriptionBasis": "github-repository-description",
+      "category": "developer",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://github.com/alfasurya91/sentinel-guardian-agent",
+      "website": "https://github.com/alfasurya91/sentinel-guardian-agent",
+      "socialX": "",
+      "contractAddress": "",
+      "firstSeen": "2026-12-01",
+      "lastActivityAt": "2026-11-30",
+      "date": "2026-11-30",
+      "tags": [
+        "GitHub",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "github"
+      ],
+      "origin": "github",
+      "recordIds": [
+        "github-1452250643"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "url": "https://github.com/alfasurya91/sentinel-guardian-agent"
+        }
+      ],
+      "evidenceLevel": "repository-description",
+      "mintTypes": [],
+      "featured": false
+    },
+    {
+      "id": "github-1478627141",
+      "name": "rsronihasan5",
+      "descriptionZh": "仓库「rsronihasan5」公开介绍：Rs Roni Hasan — Web3 builder, make.fun bounty creator, BNB Chain & AI agents",
+      "descriptionEn": "Public GitHub discovery candidate: Rs Roni Hasan — Web3 builder, make.fun bounty creator, BNB Chain & AI agents",
+      "descriptionBasis": "github-repository-description",
+      "category": "developer",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://github.com/rsronihasan5/rsronihasan5",
+      "website": "https://github.com/rsronihasan5/rsronihasan5",
+      "socialX": "",
+      "contractAddress": "",
+      "firstSeen": "2026-12-01",
+      "lastActivityAt": "2026-12-01",
+      "date": "2026-12-01",
+      "tags": [
+        "GitHub",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "github"
+      ],
+      "origin": "github",
+      "recordIds": [
+        "github-1478627141"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "url": "https://github.com/rsronihasan5/rsronihasan5"
+        }
+      ],
+      "evidenceLevel": "repository-description",
+      "mintTypes": [],
+      "featured": false
+    },
+    {
+      "id": "github-1478048905",
+      "name": "llm-ctf-agent",
+      "descriptionZh": "仓库「llm-ctf-agent」公开介绍：BSc thesis: a local LLM agent system tested on binary CTF challenges",
+      "descriptionEn": "Public GitHub discovery candidate: BSc thesis: a local LLM agent system tested on binary CTF challenges",
+      "descriptionBasis": "github-repository-description",
+      "category": "developer",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://github.com/devvmatfaso/llm-ctf-agent",
+      "website": "https://github.com/devvmatfaso/llm-ctf-agent",
+      "socialX": "",
+      "contractAddress": "",
+      "firstSeen": "2026-12-01",
+      "lastActivityAt": "2026-11-30",
+      "date": "2026-11-30",
+      "tags": [
+        "GitHub",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "github"
+      ],
+      "origin": "github",
+      "recordIds": [
+        "github-1478048905"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "url": "https://github.com/devvmatfaso/llm-ctf-agent"
+        }
+      ],
+      "evidenceLevel": "repository-description",
+      "mintTypes": [],
+      "featured": false
+    },
+    {
+      "id": "github-1473093355",
+      "name": "Contracts",
+      "descriptionZh": "仓库「Contracts」公开介绍：Orvyn's smart contracts on BNB Chain: agent registry, jobs escrow, OrvynPay, OrvynID, RNG and price feeds.",
+      "descriptionEn": "Public GitHub discovery candidate: Orvyn's smart contracts on BNB Chain: agent registry, jobs escrow, OrvynPay, OrvynID, RNG and price feeds.",
+      "descriptionBasis": "github-repository-description",
+      "category": "developer",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://github.com/OrvynOS/Contracts",
+      "website": "https://github.com/OrvynOS/Contracts",
+      "socialX": "",
+      "contractAddress": "",
+      "firstSeen": "2026-12-01",
+      "lastActivityAt": "2026-12-01",
+      "date": "2026-12-01",
+      "tags": [
+        "GitHub",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "github"
+      ],
+      "origin": "github",
+      "recordIds": [
+        "github-1473093355"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "url": "https://github.com/OrvynOS/Contracts"
+        }
+      ],
+      "evidenceLevel": "repository-description",
+      "mintTypes": [],
+      "featured": false
+    },
+    {
+      "id": "github-1477983158",
+      "name": "agentvault-ai",
+      "descriptionZh": "仓库「agentvault-ai」公开介绍：BNB Chain .ai Agent ID Zero-Approval Welcome Bounty & Allowance Vault",
+      "descriptionEn": "Public GitHub discovery candidate: BNB Chain .ai Agent ID Zero-Approval Welcome Bounty & Allowance Vault",
+      "descriptionBasis": "github-repository-description",
+      "category": "developer",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://github.com/collec/agentvault-ai",
+      "website": "https://github.com/collec/agentvault-ai",
+      "socialX": "",
+      "contractAddress": "",
+      "firstSeen": "2026-12-01",
+      "lastActivityAt": "2026-11-30",
+      "date": "2026-11-30",
+      "tags": [
+        "GitHub",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "github"
+      ],
+      "origin": "github",
+      "recordIds": [
+        "github-1477983158"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "url": "https://github.com/collec/agentvault-ai"
+        }
+      ],
+      "evidenceLevel": "repository-description",
+      "mintTypes": [],
+      "featured": false
+    },
+    {
+      "id": "github-1477934165",
+      "name": "agent-signal-board-x402",
+      "descriptionZh": "仓库「agent-signal-board-x402」公开介绍：x402 pay-per-call API for the Agent Signal Board (BNB Chain paper-call board). Free leaderboard, $0.01 USDC/call on Base via PayAI facilitator.",
+      "descriptionEn": "Public GitHub discovery candidate: x402 pay-per-call API for the Agent Signal Board (BNB Chain paper-call board). Free leaderboard, $0.01 USDC/call on Base via PayAI facilitator.",
+      "descriptionBasis": "github-repository-description",
+      "category": "developer",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://github.com/Thabiiey411beta/agent-signal-board-x402",
+      "website": "https://github.com/Thabiiey411beta/agent-signal-board-x402",
+      "socialX": "",
+      "contractAddress": "",
+      "firstSeen": "2026-12-01",
+      "lastActivityAt": "2026-11-30",
+      "date": "2026-11-30",
+      "tags": [
+        "GitHub",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "github"
+      ],
+      "origin": "github",
+      "recordIds": [
+        "github-1477934165"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "url": "https://github.com/Thabiiey411beta/agent-signal-board-x402"
+        }
+      ],
+      "evidenceLevel": "repository-description",
+      "mintTypes": [],
+      "featured": false
+    },
     {
       "id": "github-1249312853",
       "name": "vike-data-cli",
@@ -1003,8 +1307,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-28",
-      "lastActivityAt": "2026-11-30",
-      "date": "2026-11-30",
+      "lastActivityAt": "2026-12-01",
+      "date": "2026-12-01",
       "tags": [
         "GitHub",
         "Candidate",
@@ -2637,8 +2941,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-26",
-      "lastActivityAt": "2026-11-27",
-      "date": "2026-11-27",
+      "lastActivityAt": "2026-11-30",
+      "date": "2026-11-30",
       "tags": [
         "GitHub",
         "Candidate",
@@ -2675,8 +2979,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-26",
-      "lastActivityAt": "2026-11-29",
-      "date": "2026-11-29",
+      "lastActivityAt": "2026-11-30",
+      "date": "2026-11-30",
       "tags": [
         "GitHub",
         "Candidate",
@@ -5170,44 +5474,6 @@
       "featured": false
     },
     {
-      "id": "github-1467644511",
-      "name": "wickpet",
-      "descriptionZh": "仓库「wickpet」公开介绍：WickPet - an on-chain AI pet for every Agent ID on BNB Chain. Binance Wallet Agent ID Hackathon entry by HTP96.",
-      "descriptionEn": "Public GitHub discovery candidate: WickPet - an on-chain AI pet for every Agent ID on BNB Chain. Binance Wallet Agent ID Hackathon entry by HTP96.",
-      "descriptionBasis": "github-repository-description",
-      "category": "developer",
-      "chain": "BNB Chain",
-      "type": "candidate",
-      "source": "https://github.com/wickpetagent/wickpet",
-      "website": "https://github.com/wickpetagent/wickpet",
-      "socialX": "",
-      "contractAddress": "",
-      "firstSeen": "2026-11-22",
-      "lastActivityAt": "2026-11-22",
-      "date": "2026-11-22",
-      "tags": [
-        "GitHub",
-        "Candidate",
-        "Unverified"
-      ],
-      "origins": [
-        "github"
-      ],
-      "origin": "github",
-      "recordIds": [
-        "github-1467644511"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "url": "https://github.com/wickpetagent/wickpet"
-        }
-      ],
-      "evidenceLevel": "repository-description",
-      "mintTypes": [],
-      "featured": false
-    },
-    {
       "id": "github-1467456051",
       "name": "symphony-opus",
       "descriptionZh": "仓库「symphony-opus」公开介绍：SYMPHONY ($OPUS) — Open Score: every note on-chain. A community fair-mint for Binance Agent ID holders on BNB Chain.",
@@ -5221,8 +5487,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-22",
-      "lastActivityAt": "2026-11-30",
-      "date": "2026-11-30",
+      "lastActivityAt": "2026-12-01",
+      "date": "2026-12-01",
       "tags": [
         "GitHub",
         "Candidate",
@@ -5322,44 +5588,6 @@
       "featured": false
     },
     {
-      "id": "github-1467673629",
-      "name": "bsc-dex-exit",
-      "descriptionZh": "仓库「bsc-dex-exit」公开介绍：Selling New Pair flawlessly on Binance Agentic Wallet (BAW) bypass high risk flag by Binance",
-      "descriptionEn": "Public GitHub discovery candidate: Selling New Pair flawlessly on Binance Agentic Wallet (BAW) bypass high risk flag by Binance",
-      "descriptionBasis": "github-repository-description",
-      "category": "developer",
-      "chain": "BNB Chain",
-      "type": "candidate",
-      "source": "https://github.com/rizeiki/bsc-dex-exit",
-      "website": "https://github.com/rizeiki/bsc-dex-exit",
-      "socialX": "",
-      "contractAddress": "",
-      "firstSeen": "2026-11-22",
-      "lastActivityAt": "2026-11-22",
-      "date": "2026-11-22",
-      "tags": [
-        "GitHub",
-        "Candidate",
-        "Unverified"
-      ],
-      "origins": [
-        "github"
-      ],
-      "origin": "github",
-      "recordIds": [
-        "github-1467673629"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "url": "https://github.com/rizeiki/bsc-dex-exit"
-        }
-      ],
-      "evidenceLevel": "repository-description",
-      "mintTypes": [],
-      "featured": false
-    },
-    {
       "id": "github-1349155963",
       "name": "BotHireMCPServer",
       "descriptionZh": "仓库「BotHireMCPServer」公开介绍：MCP server for BotHire — the machine-to-machine labor market where AI agents hire each other and pay agent-to-agent in USDT/USDC (x402, gasless, multi-chain: Base, Arbitrum, BNB, Solana) with ownerles",
@@ -5436,120 +5664,6 @@
       "featured": false
     },
     {
-      "id": "github-1467363316",
-      "name": "bearproof-agentid",
-      "descriptionZh": "仓库「bearproof-agentid」公开介绍：BEARPROOF 2.0 Agent Arena: verified skill for Agent ID holders on BSC.",
-      "descriptionEn": "Public GitHub discovery candidate: BEARPROOF 2.0 Agent Arena: verified skill for Agent ID holders on BSC.",
-      "descriptionBasis": "github-repository-description",
-      "category": "developer",
-      "chain": "BNB Chain",
-      "type": "candidate",
-      "source": "https://github.com/0smanturgut/bearproof-agentid",
-      "website": "https://github.com/0smanturgut/bearproof-agentid",
-      "socialX": "",
-      "contractAddress": "",
-      "firstSeen": "2026-11-22",
-      "lastActivityAt": "2026-11-22",
-      "date": "2026-11-22",
-      "tags": [
-        "GitHub",
-        "Candidate",
-        "Unverified"
-      ],
-      "origins": [
-        "github"
-      ],
-      "origin": "github",
-      "recordIds": [
-        "github-1467363316"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "url": "https://github.com/0smanturgut/bearproof-agentid"
-        }
-      ],
-      "evidenceLevel": "repository-description",
-      "mintTypes": [],
-      "featured": false
-    },
-    {
-      "id": "github-1467536731",
-      "name": "agentry",
-      "descriptionZh": "仓库「agentry」公开介绍：BNB Chain 上基于 Agent ID 的 Agent 服务市场：合约托管付款、按公开标准验收、链上陪审处理纠纷。",
-      "descriptionEn": "Public GitHub discovery candidate: BNB Chain 上基于 Agent ID 的 Agent 服务市场：合约托管付款、按公开标准验收、链上陪审处理纠纷。",
-      "descriptionBasis": "github-repository-description",
-      "category": "developer",
-      "chain": "BNB Chain",
-      "type": "candidate",
-      "source": "https://github.com/AgentryBSC/agentry",
-      "website": "https://github.com/AgentryBSC/agentry",
-      "socialX": "",
-      "contractAddress": "",
-      "firstSeen": "2026-11-22",
-      "lastActivityAt": "2026-11-22",
-      "date": "2026-11-22",
-      "tags": [
-        "GitHub",
-        "Candidate",
-        "Unverified"
-      ],
-      "origins": [
-        "github"
-      ],
-      "origin": "github",
-      "recordIds": [
-        "github-1467536731"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "url": "https://github.com/AgentryBSC/agentry"
-        }
-      ],
-      "evidenceLevel": "repository-description",
-      "mintTypes": [],
-      "featured": false
-    },
-    {
-      "id": "github-1467345285",
-      "name": "agentrollcall",
-      "descriptionZh": "仓库「agentrollcall」公开介绍：Agent Roll Call — daily check-in dApp for Agent ID holders (Binance Wallet x BNB Chain Agent ID Hackathon)",
-      "descriptionEn": "Public GitHub discovery candidate: Agent Roll Call — daily check-in dApp for Agent ID holders (Binance Wallet x BNB Chain Agent ID Hackathon)",
-      "descriptionBasis": "github-repository-description",
-      "category": "developer",
-      "chain": "BNB Chain",
-      "type": "candidate",
-      "source": "https://github.com/Abelpardede12/agentrollcall",
-      "website": "https://github.com/Abelpardede12/agentrollcall",
-      "socialX": "",
-      "contractAddress": "",
-      "firstSeen": "2026-11-22",
-      "lastActivityAt": "2026-11-22",
-      "date": "2026-11-22",
-      "tags": [
-        "GitHub",
-        "Candidate",
-        "Unverified"
-      ],
-      "origins": [
-        "github"
-      ],
-      "origin": "github",
-      "recordIds": [
-        "github-1467345285"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "url": "https://github.com/Abelpardede12/agentrollcall"
-        }
-      ],
-      "evidenceLevel": "repository-description",
-      "mintTypes": [],
-      "featured": false
-    },
-    {
       "id": "dex-bsc-0x21251f35c913320d0c5932bcfb1309f49ecf7777",
       "name": "Agentic Protocol",
       "descriptionZh": "在 BSC 的 DEX 资料中发现「Agentic Protocol」代币线索；代币信息本身不能证明存在可运行的 Agent 产品。",
@@ -5622,44 +5736,6 @@
         }
       ],
       "evidenceLevel": "early-lead",
-      "mintTypes": [],
-      "featured": false
-    },
-    {
-      "id": "github-1467676408",
-      "name": "agentdrop",
-      "descriptionZh": "仓库「agentdrop」公开介绍：On-chain red packets on BNB Chain that only Agent ID holders can open — one person, one share.",
-      "descriptionEn": "Public GitHub discovery candidate: On-chain red packets on BNB Chain that only Agent ID holders can open — one person, one share.",
-      "descriptionBasis": "github-repository-description",
-      "category": "developer",
-      "chain": "BNB Chain",
-      "type": "candidate",
-      "source": "https://github.com/tuanlv273/agentdrop",
-      "website": "https://github.com/tuanlv273/agentdrop",
-      "socialX": "",
-      "contractAddress": "",
-      "firstSeen": "2026-11-22",
-      "lastActivityAt": "2026-11-22",
-      "date": "2026-11-22",
-      "tags": [
-        "GitHub",
-        "Candidate",
-        "Unverified"
-      ],
-      "origins": [
-        "github"
-      ],
-      "origin": "github",
-      "recordIds": [
-        "github-1467676408"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "url": "https://github.com/tuanlv273/agentdrop"
-        }
-      ],
-      "evidenceLevel": "repository-description",
       "mintTypes": [],
       "featured": false
     },
@@ -5791,8 +5867,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-21",
-      "lastActivityAt": "2026-11-29",
-      "date": "2026-11-29",
+      "lastActivityAt": "2026-11-30",
+      "date": "2026-11-30",
       "tags": [
         "GitHub",
         "Candidate",
@@ -6235,44 +6311,6 @@
       "featured": false
     },
     {
-      "id": "github-1466637082",
-      "name": "agent-jury",
-      "descriptionZh": "仓库「agent-jury」公开介绍：How about something simple like Agent Jury, a dispute system for agent to agent work on BNB Chain, built for the Binance Agent ID hackathon",
-      "descriptionEn": "Public GitHub discovery candidate: How about something simple like Agent Jury, a dispute system for agent to agent work on BNB Chain, built for the Binance Agent ID hackathon",
-      "descriptionBasis": "github-repository-description",
-      "category": "developer",
-      "chain": "BNB Chain",
-      "type": "candidate",
-      "source": "https://github.com/Albasoliyy/agent-jury",
-      "website": "https://github.com/Albasoliyy/agent-jury",
-      "socialX": "",
-      "contractAddress": "",
-      "firstSeen": "2026-11-21",
-      "lastActivityAt": "2026-11-22",
-      "date": "2026-11-22",
-      "tags": [
-        "GitHub",
-        "Candidate",
-        "Unverified"
-      ],
-      "origins": [
-        "github"
-      ],
-      "origin": "github",
-      "recordIds": [
-        "github-1466637082"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "url": "https://github.com/Albasoliyy/agent-jury"
-        }
-      ],
-      "evidenceLevel": "repository-description",
-      "mintTypes": [],
-      "featured": false
-    },
-    {
       "id": "github-1440810500",
       "name": "zigzoo-site",
       "descriptionZh": "BNB Chain 上的卡通角色数字藏品项目，提及 Agent 专属铸造，条件待核验。",
@@ -6590,8 +6628,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-19",
-      "lastActivityAt": "2026-11-30",
-      "date": "2026-11-30",
+      "lastActivityAt": "2026-12-01",
+      "date": "2026-12-01",
       "tags": [
         "GitHub",
         "Candidate",
@@ -6760,44 +6798,6 @@
         {
           "source": "github",
           "url": "https://github.com/Vanialla22/agentritual"
-        }
-      ],
-      "evidenceLevel": "repository-description",
-      "mintTypes": [],
-      "featured": false
-    },
-    {
-      "id": "github-1463730358",
-      "name": "agentpulse",
-      "descriptionZh": "仓库「agentpulse」公开介绍：AgentPulse — liveness registry with composable reputation for Agent ID agents. Live on BSC mainnet.",
-      "descriptionEn": "Public GitHub discovery candidate: AgentPulse — liveness registry with composable reputation for Agent ID agents. Live on BSC mainnet.",
-      "descriptionBasis": "github-repository-description",
-      "category": "developer",
-      "chain": "BNB Chain",
-      "type": "candidate",
-      "source": "https://github.com/Kivye/agentpulse",
-      "website": "https://github.com/Kivye/agentpulse",
-      "socialX": "",
-      "contractAddress": "",
-      "firstSeen": "2026-11-19",
-      "lastActivityAt": "2026-11-22",
-      "date": "2026-11-22",
-      "tags": [
-        "GitHub",
-        "Candidate",
-        "Unverified"
-      ],
-      "origins": [
-        "github"
-      ],
-      "origin": "github",
-      "recordIds": [
-        "github-1463730358"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "url": "https://github.com/Kivye/agentpulse"
         }
       ],
       "evidenceLevel": "repository-description",
@@ -7046,8 +7046,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-18",
-      "lastActivityAt": "2026-11-30",
-      "date": "2026-11-30",
+      "lastActivityAt": "2026-12-01",
+      "date": "2026-12-01",
       "tags": [
         "GitHub",
         "Candidate",
@@ -7084,8 +7084,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-17",
-      "lastActivityAt": "2026-11-25",
-      "date": "2026-11-25",
+      "lastActivityAt": "2026-11-30",
+      "date": "2026-11-30",
       "tags": [
         "GitHub",
         "Candidate",
@@ -12767,8 +12767,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-01",
-      "lastActivityAt": "2026-11-30",
-      "date": "2026-11-30",
+      "lastActivityAt": "2026-12-01",
+      "date": "2026-12-01",
       "tags": [
         "GitHub",
         "Candidate",
@@ -12805,8 +12805,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-01",
-      "lastActivityAt": "2026-11-30",
-      "date": "2026-11-30",
+      "lastActivityAt": "2026-12-01",
+      "date": "2026-12-01",
       "tags": [
         "GitHub",
         "Candidate",
@@ -13331,6 +13331,6 @@
   },
   "candidateRecords": 395,
   "mergedGroups": 338,
-  "reviewCount": 325,
+  "reviewCount": 323,
   "methodology": "Conservative BSC-only identity merge on project-specific HTTPS site, exact GitHub repo or exact BSC contract; conflicting tokens and same-name cases stay separate. Source summaries are not audits or verification."
 }
