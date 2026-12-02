@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T19:21:23.691763+00:00",
+  "updatedAt": "2026-12-02T16:08:54.003430+00:00",
   "items": [
     {
       "id": "x-post-2121420724619575525",
@@ -1843,7 +1843,8 @@
       "recordIds": [
         "github-1462718439",
         "github-1464323167",
-        "github-1467618388"
+        "github-1467618388",
+        "github-1480592893"
       ],
       "source": "https://github.com/wellyparker/agentgate"
     },
@@ -1853,36 +1854,11 @@
       "recordIds": [
         "github-1463778975",
         "github-1470686405",
-        "github-1473202568"
+        "github-1473202568",
+        "github-1480405363",
+        "github-1480479823"
       ],
       "source": "https://github.com/qazzk13/agentboard"
-    },
-    {
-      "name": "agent-arena",
-      "reason": "same-name-different-identity-review",
-      "recordIds": [
-        "github-1468362424",
-        "github-1473637658"
-      ],
-      "source": "https://github.com/zalana28/agent-arena"
-    },
-    {
-      "name": "agent-passport",
-      "reason": "same-name-different-identity-review",
-      "recordIds": [
-        "github-1468477635",
-        "github-1472425803"
-      ],
-      "source": "https://github.com/Donnyp21/agent-passport"
-    },
-    {
-      "name": "agentpass",
-      "reason": "same-name-different-identity-review",
-      "recordIds": [
-        "github-1468633161",
-        "github-1470977721"
-      ],
-      "source": "https://github.com/Ragilsetiyo/agentpass"
     },
     {
       "name": "agent-pulse",
@@ -1892,6 +1868,15 @@
         "github-1470813588"
       ],
       "source": "https://github.com/futursolar/agent-pulse"
+    },
+    {
+      "name": "agent-passport",
+      "reason": "same-name-different-identity-review",
+      "recordIds": [
+        "github-1472425803",
+        "github-1480194608"
+      ],
+      "source": "https://github.com/Alfonova-Node/agent-passport"
     },
     {
       "name": "parley",
@@ -1956,10 +1941,11 @@
       "reason": "same-name-different-identity-review",
       "recordIds": [
         "dex-bsc-0x3215ab151918e1755bf13fe8f7d9162091011223",
+        "dex-bsc-0x3a3a14ed51eb1302df91785b25dabb973503ffff",
         "dex-bsc-0x575766af0e9c3e96a8c3f262912de47eddd59c68",
+        "dex-bsc-0x6eb07371e38e49cfafe62674f9f566ce10d0ffff",
         "dex-bsc-0x7aede49f29bf7bc643853c1136854ea8e4da7777",
-        "dex-bsc-0xbdb06b12258bd2d333f2ce059c5157103829632d",
-        "dex-bsc-0xfb7051ef82663c7e10f969bee77f19a2a6080e4b"
+        "dex-bsc-0xbcbfc94243a9742b4f9f7ffd6f694e81386d7777"
       ],
       "source": "https://dexscreener.com/bsc/0x1536b6e3db39f3390a323a6b5332faf7bfa641e0"
     },
