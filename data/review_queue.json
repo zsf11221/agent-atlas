@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T16:08:54.003430+00:00",
+  "updatedAt": "2026-12-03T18:12:27.987193+00:00",
   "items": [
     {
       "id": "x-post-2121420724619575525",
@@ -1843,7 +1843,6 @@
       "recordIds": [
         "github-1462718439",
         "github-1464323167",
-        "github-1467618388",
         "github-1480592893"
       ],
       "source": "https://github.com/wellyparker/agentgate"
@@ -1853,30 +1852,11 @@
       "reason": "same-name-different-identity-review",
       "recordIds": [
         "github-1463778975",
-        "github-1470686405",
         "github-1473202568",
         "github-1480405363",
         "github-1480479823"
       ],
       "source": "https://github.com/qazzk13/agentboard"
-    },
-    {
-      "name": "agent-pulse",
-      "reason": "same-name-different-identity-review",
-      "recordIds": [
-        "github-1469849705",
-        "github-1470813588"
-      ],
-      "source": "https://github.com/futursolar/agent-pulse"
-    },
-    {
-      "name": "agent-passport",
-      "reason": "same-name-different-identity-review",
-      "recordIds": [
-        "github-1472425803",
-        "github-1480194608"
-      ],
-      "source": "https://github.com/Alfonova-Node/agent-passport"
     },
     {
       "name": "parley",
@@ -1897,6 +1877,19 @@
         "dex-bsc-0xf334039c3b0abde100887d17a476952d3e992eb0"
       ],
       "source": "https://dexscreener.com/bsc/0xd43a8aaa214684dd71a6af07d5818de085e76397"
+    },
+    {
+      "name": "Agentic Coin",
+      "reason": "same-name-different-identity-review",
+      "recordIds": [
+        "dex-bsc-0x1ea477bc3c657210c05c839bd622f28ebca9ffff",
+        "dex-bsc-0x2860ba3d03d2f66a458af820ee76466a0b227777",
+        "dex-bsc-0x3aaa8411a4c18ba9df087ababde527c20bd97777",
+        "dex-bsc-0x3f9dae76c6fec40b898f8b9da3002a4192e27777",
+        "dex-bsc-0x5031e7930dc8c115ad3f56d2556be91c9da1ffff",
+        "dex-bsc-0x547d7f33f13ac7a9490d9680859db43b16bbffff"
+      ],
+      "source": "https://dexscreener.com/bsc/0x1ea477bc3c657210c05c839bd622f28ebca9ffff:4meme"
     },
     {
       "name": "Agentic Protocol",
@@ -1922,19 +1915,6 @@
         "dex-bsc-0xd52c2e672aadfeae66624e692c501659c7e67777"
       ],
       "source": "https://dexscreener.com/bsc/0x248aeba76efcbd68da157629e6cc8bdc5037ffff:4meme"
-    },
-    {
-      "name": "Agentic Coin",
-      "reason": "same-name-different-identity-review",
-      "recordIds": [
-        "dex-bsc-0x2860ba3d03d2f66a458af820ee76466a0b227777",
-        "dex-bsc-0x3aaa8411a4c18ba9df087ababde527c20bd97777",
-        "dex-bsc-0x3f9dae76c6fec40b898f8b9da3002a4192e27777",
-        "dex-bsc-0x547d7f33f13ac7a9490d9680859db43b16bbffff",
-        "dex-bsc-0x7075f668788e7053eaeb77c0cb01fb6912c97777",
-        "dex-bsc-0x8f6341176c7793f18a706b17214a76166114ffff"
-      ],
-      "source": "https://dexscreener.com/bsc/0x955c05eda04760199171538ff7afb4534911f482"
     },
     {
       "name": "AI Agent",
