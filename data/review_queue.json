@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T18:12:27.987193+00:00",
+  "updatedAt": "2026-12-04T09:42:14.415234+00:00",
   "items": [
     {
       "id": "x-post-2121420724619575525",
@@ -1848,6 +1848,15 @@
       "source": "https://github.com/wellyparker/agentgate"
     },
     {
+      "name": "agentcheck",
+      "reason": "same-name-different-identity-review",
+      "recordIds": [
+        "github-1463716181",
+        "github-1483005916"
+      ],
+      "source": "https://github.com/Jansryo/agentcheck"
+    },
+    {
       "name": "agentboard",
       "reason": "same-name-different-identity-review",
       "recordIds": [
@@ -1866,6 +1875,15 @@
         "github-1475030258"
       ],
       "source": "https://github.com/0xCaptain888/parley"
+    },
+    {
+      "name": "makefun-agentquest-badge",
+      "reason": "same-name-different-identity-review",
+      "recordIds": [
+        "github-1482602083",
+        "github-1482641791"
+      ],
+      "source": "https://github.com/DadayXz-code/makefun-agentquest-badge"
     },
     {
       "name": "Agentic X402",
@@ -1924,8 +1942,8 @@
         "dex-bsc-0x3a3a14ed51eb1302df91785b25dabb973503ffff",
         "dex-bsc-0x575766af0e9c3e96a8c3f262912de47eddd59c68",
         "dex-bsc-0x6eb07371e38e49cfafe62674f9f566ce10d0ffff",
-        "dex-bsc-0x7aede49f29bf7bc643853c1136854ea8e4da7777",
-        "dex-bsc-0xbcbfc94243a9742b4f9f7ffd6f694e81386d7777"
+        "dex-bsc-0x77a861150b0bebb187cd7368ed53903d0e015cbc",
+        "dex-bsc-0x7aede49f29bf7bc643853c1136854ea8e4da7777"
       ],
       "source": "https://dexscreener.com/bsc/0x1536b6e3db39f3390a323a6b5332faf7bfa641e0"
     },
