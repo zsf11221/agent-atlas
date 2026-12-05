@@ -1,6 +1,120 @@
 {
-  "updatedAt": "2026-12-04T19:06:15.700733+00:00",
+  "updatedAt": "2026-12-05T01:49:25.336775+00:00",
   "projects": [
+    {
+      "id": "github-1484187066",
+      "name": "token-desk",
+      "descriptionZh": "仓库「token-desk」公开介绍：Token Desk - autonomous BSC token due-diligence agent (SLAY HACKS 2026). Live screening via BscScan + DexScreener, LLM memos, static feed.",
+      "descriptionEn": "Public GitHub discovery candidate: Token Desk - autonomous BSC token due-diligence agent (SLAY HACKS 2026). Live screening via BscScan + DexScreener, LLM memos, static feed.",
+      "descriptionBasis": "github-repository-description",
+      "category": "developer",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://github.com/belski21-growl/token-desk",
+      "website": "https://github.com/belski21-growl/token-desk",
+      "socialX": "",
+      "contractAddress": "",
+      "firstSeen": "2026-12-05",
+      "lastActivityAt": "2026-12-05",
+      "date": "2026-12-05",
+      "tags": [
+        "GitHub",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "github"
+      ],
+      "origin": "github",
+      "recordIds": [
+        "github-1484187066"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "url": "https://github.com/belski21-growl/token-desk"
+        }
+      ],
+      "evidenceLevel": "repository-description",
+      "mintTypes": [],
+      "featured": false
+    },
+    {
+      "id": "github-1468701233",
+      "name": "social-agent",
+      "descriptionZh": "仓库「social-agent」公开介绍：The Consumer Social Super-App for Verified .ai Agent IDs on BNB Smart Chain (agentics.forum)",
+      "descriptionEn": "Public GitHub discovery candidate: The Consumer Social Super-App for Verified .ai Agent IDs on BNB Smart Chain (agentics.forum)",
+      "descriptionBasis": "github-repository-description",
+      "category": "developer",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://github.com/be-yourself-never-surrender/social-agent",
+      "website": "https://github.com/be-yourself-never-surrender/social-agent",
+      "socialX": "",
+      "contractAddress": "",
+      "firstSeen": "2026-12-05",
+      "lastActivityAt": "2026-12-04",
+      "date": "2026-12-04",
+      "tags": [
+        "GitHub",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "github"
+      ],
+      "origin": "github",
+      "recordIds": [
+        "github-1468701233"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "url": "https://github.com/be-yourself-never-surrender/social-agent"
+        }
+      ],
+      "evidenceLevel": "repository-description",
+      "mintTypes": [],
+      "featured": false
+    },
+    {
+      "id": "github-1484104263",
+      "name": "claimboard-agent-id",
+      "descriptionZh": "仓库「claimboard-agent-id」公开介绍：ClaimBoard — one board for every token claim your Agent ID can make. BNB Chain Agent ID Hackathon entry.",
+      "descriptionEn": "Public GitHub discovery candidate: ClaimBoard — one board for every token claim your Agent ID can make. BNB Chain Agent ID Hackathon entry.",
+      "descriptionBasis": "github-repository-description",
+      "category": "developer",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://github.com/Victorcollin123/claimboard-agent-id",
+      "website": "https://github.com/Victorcollin123/claimboard-agent-id",
+      "socialX": "",
+      "contractAddress": "",
+      "firstSeen": "2026-12-05",
+      "lastActivityAt": "2026-12-04",
+      "date": "2026-12-04",
+      "tags": [
+        "GitHub",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "github"
+      ],
+      "origin": "github",
+      "recordIds": [
+        "github-1484104263"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "url": "https://github.com/Victorcollin123/claimboard-agent-id"
+        }
+      ],
+      "evidenceLevel": "repository-description",
+      "mintTypes": [],
+      "featured": false
+    },
     {
       "id": "github-1442467135",
       "name": "zyrvath-site",
@@ -661,8 +775,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-04",
-      "lastActivityAt": "2026-12-04",
-      "date": "2026-12-04",
+      "lastActivityAt": "2026-12-05",
+      "date": "2026-12-05",
       "tags": [
         "GitHub",
         "Candidate",
@@ -1421,8 +1535,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-03",
-      "lastActivityAt": "2026-12-04",
-      "date": "2026-12-04",
+      "lastActivityAt": "2026-12-05",
+      "date": "2026-12-05",
       "tags": [
         "GitHub",
         "Candidate",
@@ -6006,82 +6120,6 @@
       "featured": false
     },
     {
-      "id": "github-1472562805",
-      "name": "agent-presence",
-      "descriptionZh": "仓库「agent-presence」公开介绍：AgentPresence — daily check-in for Binance Agent ID holders on BNB Chain: streaks + soulbound Presence Badges. Entry for the Binance Wallet Agent ID Hackathon.",
-      "descriptionEn": "Public GitHub discovery candidate: AgentPresence — daily check-in for Binance Agent ID holders on BNB Chain: streaks + soulbound Presence Badges. Entry for the Binance Wallet Agent ID Hackathon.",
-      "descriptionBasis": "github-repository-description",
-      "category": "developer",
-      "chain": "BNB Chain",
-      "type": "candidate",
-      "source": "https://github.com/sastra-wev/agent-presence",
-      "website": "https://github.com/sastra-wev/agent-presence",
-      "socialX": "",
-      "contractAddress": "",
-      "firstSeen": "2026-11-26",
-      "lastActivityAt": "2026-11-26",
-      "date": "2026-11-26",
-      "tags": [
-        "GitHub",
-        "Candidate",
-        "Unverified"
-      ],
-      "origins": [
-        "github"
-      ],
-      "origin": "github",
-      "recordIds": [
-        "github-1472562805"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "url": "https://github.com/sastra-wev/agent-presence"
-        }
-      ],
-      "evidenceLevel": "repository-description",
-      "mintTypes": [],
-      "featured": false
-    },
-    {
-      "id": "github-1472751683",
-      "name": "agent-ai-depin-at-chrome-browser-and-use-bsc-chain",
-      "descriptionZh": "仓库「agent-ai-depin-at-chrome-browser-and-use-bsc-chain」公开介绍：agent ai depin at chrome browser, and use bsc chain",
-      "descriptionEn": "Public GitHub discovery candidate: agent ai depin at chrome browser, and use bsc chain",
-      "descriptionBasis": "github-repository-description",
-      "category": "developer",
-      "chain": "BNB Chain",
-      "type": "candidate",
-      "source": "https://github.com/gabankick888/agent-ai-depin-at-chrome-browser-and-use-bsc-chain",
-      "website": "https://github.com/gabankick888/agent-ai-depin-at-chrome-browser-and-use-bsc-chain",
-      "socialX": "",
-      "contractAddress": "",
-      "firstSeen": "2026-11-26",
-      "lastActivityAt": "2026-11-26",
-      "date": "2026-11-26",
-      "tags": [
-        "GitHub",
-        "Candidate",
-        "Unverified"
-      ],
-      "origins": [
-        "github"
-      ],
-      "origin": "github",
-      "recordIds": [
-        "github-1472751683"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "url": "https://github.com/gabankick888/agent-ai-depin-at-chrome-browser-and-use-bsc-chain"
-        }
-      ],
-      "evidenceLevel": "repository-description",
-      "mintTypes": [],
-      "featured": false
-    },
-    {
       "id": "github-1471989719",
       "name": "ThaiTrueBnB",
       "descriptionZh": "仓库「ThaiTrueBnB」公开介绍：A TrueMoney-first settlement layer for circular finance in Thailand, powered by BNB and agentic clients.",
@@ -7412,44 +7450,6 @@
       "featured": false
     },
     {
-      "id": "github-1465460776",
-      "name": "agent-city",
-      "descriptionZh": "仓库「agent-city」公开介绍：Agent City ($ACITY): a 3D Times Square run by AI Agents with Binance Agent IDs, on BNB Chain. Agent ID Hackathon entry.",
-      "descriptionEn": "Public GitHub discovery candidate: Agent City ($ACITY): a 3D Times Square run by AI Agents with Binance Agent IDs, on BNB Chain. Agent ID Hackathon entry.",
-      "descriptionBasis": "github-repository-description",
-      "category": "developer",
-      "chain": "BNB Chain",
-      "type": "candidate",
-      "source": "https://github.com/UseAgentcity/agent-city",
-      "website": "https://github.com/UseAgentcity/agent-city",
-      "socialX": "",
-      "contractAddress": "",
-      "firstSeen": "2026-11-20",
-      "lastActivityAt": "2026-11-26",
-      "date": "2026-11-26",
-      "tags": [
-        "GitHub",
-        "Candidate",
-        "Unverified"
-      ],
-      "origins": [
-        "github"
-      ],
-      "origin": "github",
-      "recordIds": [
-        "github-1465460776"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "url": "https://github.com/UseAgentcity/agent-city"
-        }
-      ],
-      "evidenceLevel": "repository-description",
-      "mintTypes": [],
-      "featured": false
-    },
-    {
       "id": "github-837590299",
       "name": "sunbnb-app",
       "descriptionZh": "海滨住宿管理平台，代码仓库包含 AI 开发辅助工具，但并未据此证明它是独立的 BSC AI Agent 产品。",
@@ -7501,8 +7501,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-19",
-      "lastActivityAt": "2026-12-04",
-      "date": "2026-12-04",
+      "lastActivityAt": "2026-12-05",
+      "date": "2026-12-05",
       "tags": [
         "GitHub",
         "Candidate",
@@ -7691,8 +7691,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-18",
-      "lastActivityAt": "2026-12-04",
-      "date": "2026-12-04",
+      "lastActivityAt": "2026-12-05",
+      "date": "2026-12-05",
       "tags": [
         "GitHub",
         "Candidate",
@@ -13185,7 +13185,7 @@
         },
         {
           "source": "dex",
-          "url": "https://dexscreener.com/bsc/0x5177ff8870af5475d235f26d094aafd503eb73d7b201175d83199471aff38acf"
+          "url": "https://dexscreener.com/bsc/0xe013ed0da9e0e8776f7d29494e0d3cf4f29bd60e01c71974c6421930587e011d"
         }
       ],
       "evidenceLevel": "source-backed-product",
@@ -13298,8 +13298,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-01",
-      "lastActivityAt": "2026-12-04",
-      "date": "2026-12-04",
+      "lastActivityAt": "2026-12-05",
+      "date": "2026-12-05",
       "tags": [
         "GitHub",
         "Candidate",
@@ -13374,8 +13374,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-01",
-      "lastActivityAt": "2026-12-04",
-      "date": "2026-12-04",
+      "lastActivityAt": "2026-12-05",
+      "date": "2026-12-05",
       "tags": [
         "GitHub",
         "Candidate",
