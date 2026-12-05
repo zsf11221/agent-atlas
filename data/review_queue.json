@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T01:49:25.336775+00:00",
+  "updatedAt": "2026-12-05T10:44:31.874445+00:00",
   "items": [
     {
       "id": "x-post-2121420724619575525",
@@ -1874,6 +1874,24 @@
         "github-1480479823"
       ],
       "source": "https://github.com/qazzk13/agentboard"
+    },
+    {
+      "name": "agenttips",
+      "reason": "same-name-different-identity-review",
+      "recordIds": [
+        "github-1463916405",
+        "github-1483865143"
+      ],
+      "source": "https://github.com/aygal01/agenttips"
+    },
+    {
+      "name": "Contracts",
+      "reason": "same-name-different-identity-review",
+      "recordIds": [
+        "github-1473093355",
+        "github-1484293174"
+      ],
+      "source": "https://github.com/OrvynOS/Contracts"
     },
     {
       "name": "parley",
