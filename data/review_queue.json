@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T01:01:38.687982+00:00",
+  "updatedAt": "2026-12-06T08:53:45.546799+00:00",
   "items": [
     {
       "id": "x-post-2121420724619575525",
@@ -1838,6 +1838,15 @@
       "source": "https://x.com/i/web/status/2118057691931345248"
     },
     {
+      "name": "bnbchain-mcp",
+      "reason": "same-name-different-identity-review",
+      "recordIds": [
+        "github-1142611900",
+        "github-1171523055"
+      ],
+      "source": "https://github.com/nirholas/bnbchain-mcp"
+    },
+    {
       "name": "agentgate",
       "reason": "same-name-different-identity-review",
       "recordIds": [
@@ -1985,6 +1994,15 @@
         "dex-bsc-0xc9baeba48051799a3239e4b3e102ab7a2e4e7777"
       ],
       "source": "https://dexscreener.com/bsc/0xfce81ee5f756f55cca91bdfb6a5aaa72860dac33"
+    },
+    {
+      "name": "Agentic Wallet",
+      "reason": "same-name-different-identity-review",
+      "recordIds": [
+        "dex-bsc-0x444419f986dd51bece4fd7760e256cb2efd2075a",
+        "dex-bsc-0x6c6e601478d3d7a4804a370d91e0f8e2e6d44444"
+      ],
+      "source": "https://dexscreener.com/bsc/0x444419f986dd51bece4fd7760e256cb2efd2075a:4meme"
     },
     {
       "name": "Agentic Network 404",
