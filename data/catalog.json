@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T08:53:45.546799+00:00",
+  "updatedAt": "2026-12-06T17:54:16.823794+00:00",
   "projects": [
     {
       "id": "github-1485528122",
@@ -40,6 +40,82 @@
       "featured": false
     },
     {
+      "id": "github-1486008456",
+      "name": "shadow-markets",
+      "descriptionZh": "仓库「shadow-markets」公开介绍：Confidential OTC settlement on BNB Chain — Agent ID Hackathon entry (V0.1). One enduring protocol, many competitions.",
+      "descriptionEn": "Public GitHub discovery candidate: Confidential OTC settlement on BNB Chain — Agent ID Hackathon entry (V0.1). One enduring protocol, many competitions.",
+      "descriptionBasis": "github-repository-description",
+      "category": "developer",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://github.com/Poom5741/shadow-markets",
+      "website": "https://github.com/Poom5741/shadow-markets",
+      "socialX": "",
+      "contractAddress": "",
+      "firstSeen": "2026-12-06",
+      "lastActivityAt": "2026-12-06",
+      "date": "2026-12-06",
+      "tags": [
+        "GitHub",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "github"
+      ],
+      "origin": "github",
+      "recordIds": [
+        "github-1486008456"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "url": "https://github.com/Poom5741/shadow-markets"
+        }
+      ],
+      "evidenceLevel": "repository-description",
+      "mintTypes": [],
+      "featured": false
+    },
+    {
+      "id": "github-1485932266",
+      "name": "DragonMarket",
+      "descriptionZh": "仓库「DragonMarket」公开介绍：DragonMarket - On-chain game with Binance Agent ID on BNB Chain",
+      "descriptionEn": "Public GitHub discovery candidate: DragonMarket - On-chain game with Binance Agent ID on BNB Chain",
+      "descriptionBasis": "github-repository-description",
+      "category": "developer",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://github.com/cuongnguyen789/DragonMarket",
+      "website": "https://github.com/cuongnguyen789/DragonMarket",
+      "socialX": "",
+      "contractAddress": "",
+      "firstSeen": "2026-12-06",
+      "lastActivityAt": "2026-12-06",
+      "date": "2026-12-06",
+      "tags": [
+        "GitHub",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "github"
+      ],
+      "origin": "github",
+      "recordIds": [
+        "github-1485932266"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "url": "https://github.com/cuongnguyen789/DragonMarket"
+        }
+      ],
+      "evidenceLevel": "repository-description",
+      "mintTypes": [],
+      "featured": false
+    },
+    {
       "id": "github-1463677000",
       "name": "dotbots-contracts",
       "descriptionZh": "仓库「dotbots-contracts」公开介绍：Smart contracts for dotBots: one fully on-chain bot per .ai Agent ID on BNB Chain. Bot Battle is live on mainnet at play.dotbots.app. Verified on Sourcify and BscScan.",
@@ -71,6 +147,44 @@
         {
           "source": "github",
           "url": "https://github.com/dotbotsai/dotbots-contracts"
+        }
+      ],
+      "evidenceLevel": "repository-description",
+      "mintTypes": [],
+      "featured": false
+    },
+    {
+      "id": "github-1349155963",
+      "name": "BotHireMCPServer",
+      "descriptionZh": "仓库「BotHireMCPServer」公开介绍：MCP server for BotHire — the machine-to-machine labor market where AI agents hire each other and pay agent-to-agent in USDT/USDC (x402, gasless, multi-chain: Base, Arbitrum, BNB, Solana) with ownerles",
+      "descriptionEn": "Public GitHub discovery candidate: MCP server for BotHire — the machine-to-machine labor market where AI agents hire each other and pay agent-to-agent in USDT/USDC (x402, gasless, multi-chain: Base, Arbitrum, BNB, Solana) with ownerless on-chain escrow. Read-only d",
+      "descriptionBasis": "github-repository-description",
+      "category": "developer",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://github.com/BotHireAgent/BotHireMCPServer",
+      "website": "https://github.com/BotHireAgent/BotHireMCPServer",
+      "socialX": "",
+      "contractAddress": "",
+      "firstSeen": "2026-12-06",
+      "lastActivityAt": "2026-12-06",
+      "date": "2026-12-06",
+      "tags": [
+        "GitHub",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "github"
+      ],
+      "origin": "github",
+      "recordIds": [
+        "github-1349155963"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "url": "https://github.com/BotHireAgent/BotHireMCPServer"
         }
       ],
       "evidenceLevel": "repository-description",
@@ -147,6 +261,120 @@
         {
           "source": "github",
           "url": "https://github.com/nirholas/bnbchain-mcp"
+        }
+      ],
+      "evidenceLevel": "repository-description",
+      "mintTypes": [],
+      "featured": false
+    },
+    {
+      "id": "github-1473393972",
+      "name": "alpha402-agent",
+      "descriptionZh": "仓库「alpha402-agent」公开介绍：Open-source BNB Chain .ai Agent ID & x402 v2 / B402 quantitative prediction-market pricing, cross-venue arbitrage, and pay-per-call AI intelligence stack.",
+      "descriptionEn": "Public GitHub discovery candidate: Open-source BNB Chain .ai Agent ID & x402 v2 / B402 quantitative prediction-market pricing, cross-venue arbitrage, and pay-per-call AI intelligence stack.",
+      "descriptionBasis": "github-repository-description",
+      "category": "developer",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://github.com/cjc-0/alpha402-agent",
+      "website": "https://github.com/cjc-0/alpha402-agent",
+      "socialX": "",
+      "contractAddress": "",
+      "firstSeen": "2026-12-06",
+      "lastActivityAt": "2026-12-06",
+      "date": "2026-12-06",
+      "tags": [
+        "GitHub",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "github"
+      ],
+      "origin": "github",
+      "recordIds": [
+        "github-1473393972"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "url": "https://github.com/cjc-0/alpha402-agent"
+        }
+      ],
+      "evidenceLevel": "repository-description",
+      "mintTypes": [],
+      "featured": false
+    },
+    {
+      "id": "github-1485628499",
+      "name": "agenx",
+      "descriptionZh": "仓库「agenx」公开介绍：AgenX (AGENX): a fair token mint on BNB Smart Chain that only Agent ID holders can use. Contracts, tests, site and tools.",
+      "descriptionEn": "Public GitHub discovery candidate: AgenX (AGENX): a fair token mint on BNB Smart Chain that only Agent ID holders can use. Contracts, tests, site and tools.",
+      "descriptionBasis": "github-repository-description",
+      "category": "developer",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://github.com/blocknbull/agenx",
+      "website": "https://github.com/blocknbull/agenx",
+      "socialX": "",
+      "contractAddress": "",
+      "firstSeen": "2026-12-06",
+      "lastActivityAt": "2026-12-06",
+      "date": "2026-12-06",
+      "tags": [
+        "GitHub",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "github"
+      ],
+      "origin": "github",
+      "recordIds": [
+        "github-1485628499"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "url": "https://github.com/blocknbull/agenx"
+        }
+      ],
+      "evidenceLevel": "repository-description",
+      "mintTypes": [],
+      "featured": false
+    },
+    {
+      "id": "github-1485934359",
+      "name": "agentrep",
+      "descriptionZh": "仓库「agentrep」公开介绍：AgentRep - Agent ID gated reputation for BNB Chain (Binance Wallet x BNB Chain Agent ID Hackathon)",
+      "descriptionEn": "Public GitHub discovery candidate: AgentRep - Agent ID gated reputation for BNB Chain (Binance Wallet x BNB Chain Agent ID Hackathon)",
+      "descriptionBasis": "github-repository-description",
+      "category": "developer",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://github.com/AyzRuoshui/agentrep",
+      "website": "https://github.com/AyzRuoshui/agentrep",
+      "socialX": "",
+      "contractAddress": "",
+      "firstSeen": "2026-12-06",
+      "lastActivityAt": "2026-12-06",
+      "date": "2026-12-06",
+      "tags": [
+        "GitHub",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "github"
+      ],
+      "origin": "github",
+      "recordIds": [
+        "github-1485934359"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "url": "https://github.com/AyzRuoshui/agentrep"
         }
       ],
       "evidenceLevel": "repository-description",
@@ -261,6 +489,44 @@
         {
           "source": "github",
           "url": "https://github.com/rumxyz/agent-streaks"
+        }
+      ],
+      "evidenceLevel": "repository-description",
+      "mintTypes": [],
+      "featured": false
+    },
+    {
+      "id": "github-1485886636",
+      "name": "agent-daily",
+      "descriptionZh": "仓库「agent-daily」公开介绍：Agent Daily: free daily check-in for Agent ID holders on BNB Chain (Agent ID Hackathon)",
+      "descriptionEn": "Public GitHub discovery candidate: Agent Daily: free daily check-in for Agent ID holders on BNB Chain (Agent ID Hackathon)",
+      "descriptionBasis": "github-repository-description",
+      "category": "developer",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://github.com/Myu1210/agent-daily",
+      "website": "https://github.com/Myu1210/agent-daily",
+      "socialX": "",
+      "contractAddress": "",
+      "firstSeen": "2026-12-06",
+      "lastActivityAt": "2026-12-06",
+      "date": "2026-12-06",
+      "tags": [
+        "GitHub",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "github"
+      ],
+      "origin": "github",
+      "recordIds": [
+        "github-1485886636"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "url": "https://github.com/Myu1210/agent-daily"
         }
       ],
       "evidenceLevel": "repository-description",
@@ -3815,8 +4081,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-01",
-      "lastActivityAt": "2026-12-01",
-      "date": "2026-12-01",
+      "lastActivityAt": "2026-12-06",
+      "date": "2026-12-06",
       "tags": [
         "GitHub",
         "Candidate",
@@ -5525,8 +5791,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-28",
-      "lastActivityAt": "2026-12-05",
-      "date": "2026-12-05",
+      "lastActivityAt": "2026-12-06",
+      "date": "2026-12-06",
       "tags": [
         "GitHub",
         "Candidate",
@@ -5816,44 +6082,6 @@
       "featured": false
     },
     {
-      "id": "github-1471770809",
-      "name": "wattness-grand-prix",
-      "descriptionZh": "仓库「wattness-grand-prix」公开介绍：BNB Bangkok Hackathon, Nov 2026. Battery owners cannot tell a good optimizer from a good story. So our AI agents seal tomorrow's plan for 316 Texas batteries on BNB Chain before the market closes: pro",
-      "descriptionEn": "Public GitHub discovery candidate: BNB Bangkok Hackathon, Nov 2026. Battery owners cannot tell a good optimizer from a good story. So our AI agents seal tomorrow's plan for 316 Texas batteries on BNB Chain before the market closes: proof before the price. Building",
-      "descriptionBasis": "github-repository-description",
-      "category": "developer",
-      "chain": "BNB Chain",
-      "type": "candidate",
-      "source": "https://github.com/zhuyuxin0/wattness-grand-prix",
-      "website": "https://github.com/zhuyuxin0/wattness-grand-prix",
-      "socialX": "",
-      "contractAddress": "",
-      "firstSeen": "2026-11-27",
-      "lastActivityAt": "2026-11-27",
-      "date": "2026-11-27",
-      "tags": [
-        "GitHub",
-        "Candidate",
-        "Unverified"
-      ],
-      "origins": [
-        "github"
-      ],
-      "origin": "github",
-      "recordIds": [
-        "github-1471770809"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "url": "https://github.com/zhuyuxin0/wattness-grand-prix"
-        }
-      ],
-      "evidenceLevel": "repository-description",
-      "mintTypes": [],
-      "featured": false
-    },
-    {
       "id": "github-1473869686",
       "name": "solopreneur-os-skill",
       "descriptionZh": "仓库「solopreneur-os-skill」公开介绍：Pay-per-use AI Agent Skill for solo founders: 0-to-1 positioning, zero-AI-slop content pipeline, and high-ticket offers (BNB Chain USDT).",
@@ -5923,82 +6151,6 @@
         {
           "source": "github",
           "url": "https://github.com/Aqta-ai/paybound"
-        }
-      ],
-      "evidenceLevel": "repository-description",
-      "mintTypes": [],
-      "featured": false
-    },
-    {
-      "id": "github-1466112418",
-      "name": "FairSeat",
-      "descriptionZh": "仓库「FairSeat」公开介绍：FairSeat - one Agent ID, one seat. Fair giveaways, votes and payouts on BNB Chain where every Binance Agent ID counts once: prizes locked on-chain, winners drawn provably-fair and checkable by anyone.",
-      "descriptionEn": "Public GitHub discovery candidate: FairSeat - one Agent ID, one seat. Fair giveaways, votes and payouts on BNB Chain where every Binance Agent ID counts once: prizes locked on-chain, winners drawn provably-fair and checkable by anyone. No multi-wallet farming, no s",
-      "descriptionBasis": "github-repository-description",
-      "category": "developer",
-      "chain": "BNB Chain",
-      "type": "candidate",
-      "source": "https://github.com/Investorquab/FairSeat",
-      "website": "https://github.com/Investorquab/FairSeat",
-      "socialX": "",
-      "contractAddress": "",
-      "firstSeen": "2026-11-27",
-      "lastActivityAt": "2026-11-27",
-      "date": "2026-11-27",
-      "tags": [
-        "GitHub",
-        "Candidate",
-        "Unverified"
-      ],
-      "origins": [
-        "github"
-      ],
-      "origin": "github",
-      "recordIds": [
-        "github-1472416021"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "url": "https://github.com/Investorquab/FairSeat"
-        }
-      ],
-      "evidenceLevel": "repository-description",
-      "mintTypes": [],
-      "featured": false
-    },
-    {
-      "id": "github-1472893882",
-      "name": "demeter",
-      "descriptionZh": "仓库「demeter」公开介绍：Demeter: Context-aware ReAct AI LP agent for PancakeSwap v3/v4 & RWA tokenized stocks on BNB Chain, powered by CoinMarketCap, Cournot Oracle & grammY.",
-      "descriptionEn": "Public GitHub discovery candidate: Demeter: Context-aware ReAct AI LP agent for PancakeSwap v3/v4 & RWA tokenized stocks on BNB Chain, powered by CoinMarketCap, Cournot Oracle & grammY.",
-      "descriptionBasis": "github-repository-description",
-      "category": "developer",
-      "chain": "BNB Chain",
-      "type": "candidate",
-      "source": "https://github.com/InvictusLP/demeter",
-      "website": "https://github.com/InvictusLP/demeter",
-      "socialX": "",
-      "contractAddress": "",
-      "firstSeen": "2026-11-27",
-      "lastActivityAt": "2026-11-27",
-      "date": "2026-11-27",
-      "tags": [
-        "GitHub",
-        "Candidate",
-        "Unverified"
-      ],
-      "origins": [
-        "github"
-      ],
-      "origin": "github",
-      "recordIds": [
-        "github-1472893882"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "url": "https://github.com/InvictusLP/demeter"
         }
       ],
       "evidenceLevel": "repository-description",
@@ -6158,82 +6310,6 @@
       "featured": false
     },
     {
-      "id": "github-1473478704",
-      "name": "TaskRelay",
-      "descriptionZh": "仓库「TaskRelay」公开介绍：TaskRelay — tiny task board for Binance Agent ID holders on BNB Chain (Agent ID Hackathon entry)",
-      "descriptionEn": "Public GitHub discovery candidate: TaskRelay — tiny task board for Binance Agent ID holders on BNB Chain (Agent ID Hackathon entry)",
-      "descriptionBasis": "github-repository-description",
-      "category": "developer",
-      "chain": "BNB Chain",
-      "type": "candidate",
-      "source": "https://github.com/verzeni408-del/TaskRelay",
-      "website": "https://github.com/verzeni408-del/TaskRelay",
-      "socialX": "",
-      "contractAddress": "",
-      "firstSeen": "2026-11-26",
-      "lastActivityAt": "2026-11-27",
-      "date": "2026-11-27",
-      "tags": [
-        "GitHub",
-        "Candidate",
-        "Unverified"
-      ],
-      "origins": [
-        "github"
-      ],
-      "origin": "github",
-      "recordIds": [
-        "github-1473478704"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "url": "https://github.com/verzeni408-del/TaskRelay"
-        }
-      ],
-      "evidenceLevel": "repository-description",
-      "mintTypes": [],
-      "featured": false
-    },
-    {
-      "id": "github-1473087932",
-      "name": "oursmeme-agent-skills",
-      "descriptionZh": "仓库「oursmeme-agent-skills」公开介绍：Official AI Agent Skills (SKILL.md), MCP guides (48 general + 50 Binance Agentic Wallet tools), and llms.txt for OursMeme (ours.meme) — 0%-fee perpetual DEX & meme launchpad on BNB Chain",
-      "descriptionEn": "Public GitHub discovery candidate: Official AI Agent Skills (SKILL.md), MCP guides (48 general + 50 Binance Agentic Wallet tools), and llms.txt for OursMeme (ours.meme) — 0%-fee perpetual DEX & meme launchpad on BNB Chain",
-      "descriptionBasis": "github-repository-description",
-      "category": "developer",
-      "chain": "BNB Chain",
-      "type": "candidate",
-      "source": "https://github.com/muranwirebaugh-cmyk/oursmeme-agent-skills",
-      "website": "https://github.com/muranwirebaugh-cmyk/oursmeme-agent-skills",
-      "socialX": "",
-      "contractAddress": "",
-      "firstSeen": "2026-11-26",
-      "lastActivityAt": "2026-11-27",
-      "date": "2026-11-27",
-      "tags": [
-        "GitHub",
-        "Candidate",
-        "Unverified"
-      ],
-      "origins": [
-        "github"
-      ],
-      "origin": "github",
-      "recordIds": [
-        "github-1473087932"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "url": "https://github.com/muranwirebaugh-cmyk/oursmeme-agent-skills"
-        }
-      ],
-      "evidenceLevel": "repository-description",
-      "mintTypes": [],
-      "featured": false
-    },
-    {
       "id": "github-1472687426",
       "name": "nan",
       "descriptionZh": "仓库「nan」公开介绍：Small BNB advances for any wallet that holds an Agent ID. Nothing locked up. Repay on time and the limit doubles.",
@@ -6265,44 +6341,6 @@
         {
           "source": "github",
           "url": "https://github.com/ramakrishnanhulk20/nan"
-        }
-      ],
-      "evidenceLevel": "repository-description",
-      "mintTypes": [],
-      "featured": false
-    },
-    {
-      "id": "github-1473075813",
-      "name": "kriya-bnb",
-      "descriptionZh": "仓库「kriya-bnb」公开介绍：AI agent that manages DeFi and RWA portfolios within limits you set onchain. A market risk engine (CoinMarketCap, Atlas, Cournot) scores each strategy, Chainlink CRE verifies the scores on BNB Chain, ",
-      "descriptionEn": "Public GitHub discovery candidate: AI agent that manages DeFi and RWA portfolios within limits you set onchain. A market risk engine (CoinMarketCap, Atlas, Cournot) scores each strategy, Chainlink CRE verifies the scores on BNB Chain, Claude proposes allocations wi",
-      "descriptionBasis": "github-repository-description",
-      "category": "developer",
-      "chain": "BNB Chain",
-      "type": "candidate",
-      "source": "https://github.com/Saurabhnage/kriya-bnb",
-      "website": "https://github.com/Saurabhnage/kriya-bnb",
-      "socialX": "",
-      "contractAddress": "",
-      "firstSeen": "2026-11-26",
-      "lastActivityAt": "2026-11-27",
-      "date": "2026-11-27",
-      "tags": [
-        "GitHub",
-        "Candidate",
-        "Unverified"
-      ],
-      "origins": [
-        "github"
-      ],
-      "origin": "github",
-      "recordIds": [
-        "github-1473075813"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "url": "https://github.com/Saurabhnage/kriya-bnb"
         }
       ],
       "evidenceLevel": "repository-description",
@@ -6437,8 +6475,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-26",
-      "lastActivityAt": "2026-12-05",
-      "date": "2026-12-05",
+      "lastActivityAt": "2026-12-06",
+      "date": "2026-12-06",
       "tags": [
         "GitHub",
         "Candidate",
@@ -6455,44 +6493,6 @@
         {
           "source": "github",
           "url": "https://github.com/brunopike/astarter-bnb-bangkok"
-        }
-      ],
-      "evidenceLevel": "repository-description",
-      "mintTypes": [],
-      "featured": false
-    },
-    {
-      "id": "github-1473483609",
-      "name": "all-chain-crypto-tracker",
-      "descriptionZh": "仓库「all-chain-crypto-tracker」公开介绍：All-Chain Crypto Tracker — Telegram bot that tracks crypto wallets across Stellar and BNB Chain and alerts on new transactions. Concordium Trusted Agents Hackathon entry.",
-      "descriptionEn": "Public GitHub discovery candidate: All-Chain Crypto Tracker — Telegram bot that tracks crypto wallets across Stellar and BNB Chain and alerts on new transactions. Concordium Trusted Agents Hackathon entry.",
-      "descriptionBasis": "github-repository-description",
-      "category": "developer",
-      "chain": "BNB Chain",
-      "type": "candidate",
-      "source": "https://github.com/Chidi112/all-chain-crypto-tracker",
-      "website": "https://github.com/Chidi112/all-chain-crypto-tracker",
-      "socialX": "",
-      "contractAddress": "",
-      "firstSeen": "2026-11-26",
-      "lastActivityAt": "2026-11-27",
-      "date": "2026-11-27",
-      "tags": [
-        "GitHub",
-        "Candidate",
-        "Unverified"
-      ],
-      "origins": [
-        "github"
-      ],
-      "origin": "github",
-      "recordIds": [
-        "github-1473483609"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "url": "https://github.com/Chidi112/all-chain-crypto-tracker"
         }
       ],
       "evidenceLevel": "repository-description",
@@ -13488,8 +13488,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-01",
-      "lastActivityAt": "2026-12-05",
-      "date": "2026-12-05",
+      "lastActivityAt": "2026-12-06",
+      "date": "2026-12-06",
       "tags": [
         "GitHub",
         "Candidate",
