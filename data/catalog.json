@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T19:16:15.171349+00:00",
+  "updatedAt": "2026-12-06T01:01:38.687982+00:00",
   "projects": [
     {
       "id": "github-1484187066",
@@ -927,8 +927,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-04",
-      "lastActivityAt": "2026-12-04",
-      "date": "2026-12-04",
+      "lastActivityAt": "2026-12-05",
+      "date": "2026-12-05",
       "tags": [
         "GitHub",
         "Candidate",
@@ -1079,8 +1079,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-04",
-      "lastActivityAt": "2026-12-04",
-      "date": "2026-12-04",
+      "lastActivityAt": "2026-12-05",
+      "date": "2026-12-05",
       "tags": [
         "GitHub",
         "Candidate",
@@ -1877,8 +1877,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-03",
-      "lastActivityAt": "2026-12-05",
-      "date": "2026-12-05",
+      "lastActivityAt": "2026-12-06",
+      "date": "2026-12-06",
       "tags": [
         "GitHub",
         "Candidate",
@@ -3663,8 +3663,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-01",
-      "lastActivityAt": "2026-12-01",
-      "date": "2026-12-01",
+      "lastActivityAt": "2026-12-06",
+      "date": "2026-12-06",
       "tags": [
         "GitHub",
         "Candidate",
@@ -7501,8 +7501,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-19",
-      "lastActivityAt": "2026-12-05",
-      "date": "2026-12-05",
+      "lastActivityAt": "2026-12-06",
+      "date": "2026-12-06",
       "tags": [
         "GitHub",
         "Candidate",
@@ -11868,8 +11868,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-06",
-      "lastActivityAt": "2026-12-05",
-      "date": "2026-12-05",
+      "lastActivityAt": "2026-12-06",
+      "date": "2026-12-06",
       "tags": [
         "GitHub",
         "Candidate",
@@ -13108,13 +13108,13 @@
       "category": "token",
       "chain": "BNB Chain",
       "type": "candidate",
-      "source": "https://dexscreener.com/bsc/0xcbc77d857d11d9a8407b6e580010540d885b0b40",
-      "website": "https://dexscreener.com/bsc/0xcbc77d857d11d9a8407b6e580010540d885b0b40",
+      "source": "https://dexscreener.com/bsc/0x85051ee2c59d748bd71da20ad686164dc440f5a04d1a61eb2ab99ba29449a9ad",
+      "website": "https://dexscreener.com/bsc/0x85051ee2c59d748bd71da20ad686164dc440f5a04d1a61eb2ab99ba29449a9ad",
       "socialX": "https://x.com/agenticinuai",
       "contractAddress": "0x7ffcf7b3b52adcc00c76f50ce2e37bf3c7e215dc",
       "firstSeen": "2026-11-03",
-      "lastActivityAt": "2026-10-20",
-      "date": "2026-10-20",
+      "lastActivityAt": "2026-10-21",
+      "date": "2026-10-21",
       "tags": [
         "DEX Screener",
         "Candidate",
@@ -13130,7 +13130,7 @@
       "sources": [
         {
           "source": "dex",
-          "url": "https://dexscreener.com/bsc/0xcbc77d857d11d9a8407b6e580010540d885b0b40"
+          "url": "https://dexscreener.com/bsc/0x85051ee2c59d748bd71da20ad686164dc440f5a04d1a61eb2ab99ba29449a9ad"
         }
       ],
       "evidenceLevel": "early-lead",
@@ -13185,7 +13185,7 @@
         },
         {
           "source": "dex",
-          "url": "https://dexscreener.com/bsc/0x5177ff8870af5475d235f26d094aafd503eb73d7b201175d83199471aff38acf"
+          "url": "https://dexscreener.com/bsc/0xe56041cddbb46db01c67b7a62684f428a04db8c6"
         }
       ],
       "evidenceLevel": "source-backed-product",
@@ -13298,8 +13298,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-01",
-      "lastActivityAt": "2026-12-05",
-      "date": "2026-12-05",
+      "lastActivityAt": "2026-12-06",
+      "date": "2026-12-06",
       "tags": [
         "GitHub",
         "Candidate",
@@ -13336,8 +13336,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-01",
-      "lastActivityAt": "2026-12-05",
-      "date": "2026-12-05",
+      "lastActivityAt": "2026-12-06",
+      "date": "2026-12-06",
       "tags": [
         "GitHub",
         "Candidate",
@@ -13374,8 +13374,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-01",
-      "lastActivityAt": "2026-12-05",
-      "date": "2026-12-05",
+      "lastActivityAt": "2026-12-06",
+      "date": "2026-12-06",
       "tags": [
         "GitHub",
         "Candidate",
