@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T17:54:16.823794+00:00",
+  "updatedAt": "2026-12-07T00:16:14.519318+00:00",
   "items": [
     {
       "id": "x-post-2121420724619575525",
@@ -1855,15 +1855,6 @@
         "github-1480592893"
       ],
       "source": "https://github.com/wellyparker/agentgate"
-    },
-    {
-      "name": "agentproof",
-      "reason": "same-name-different-identity-review",
-      "recordIds": [
-        "github-1463001939",
-        "github-1464185068"
-      ],
-      "source": "https://github.com/suprihadi23/agentproof"
     },
     {
       "name": "agentcheck",
