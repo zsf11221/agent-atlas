@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T08:33:14.128113+00:00",
+  "updatedAt": "2026-12-07T22:54:56.438245+00:00",
   "projects": [
     {
       "id": "github-1486268798",
@@ -154,6 +154,82 @@
       "featured": false
     },
     {
+      "id": "github-1271080608",
+      "name": "stratfile",
+      "descriptionZh": "仓库「stratfile」公开介绍：Stratfile is the open, JSON-Schema-validated file format for trading strategies. One deterministic artifact produces signed walk-forward receipts and is directly consumable by ERC-8004 agents on BSC T",
+      "descriptionEn": "Public GitHub discovery candidate: Stratfile is the open, JSON-Schema-validated file format for trading strategies. One deterministic artifact produces signed walk-forward receipts and is directly consumable by ERC-8004 agents on BSC Testnet. real on-chain identity",
+      "descriptionBasis": "github-repository-description",
+      "category": "developer",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://github.com/Anand-0038/stratfile",
+      "website": "https://github.com/Anand-0038/stratfile",
+      "socialX": "",
+      "contractAddress": "",
+      "firstSeen": "2026-12-07",
+      "lastActivityAt": "2026-12-07",
+      "date": "2026-12-07",
+      "tags": [
+        "GitHub",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "github"
+      ],
+      "origin": "github",
+      "recordIds": [
+        "github-1271080608"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "url": "https://github.com/Anand-0038/stratfile"
+        }
+      ],
+      "evidenceLevel": "repository-description",
+      "mintTypes": [],
+      "featured": false
+    },
+    {
+      "id": "github-1486792245",
+      "name": "snell-origin-pass",
+      "descriptionZh": "仓库「snell-origin-pass」公开介绍：Snell Origin Pass — Agent ID-gated Safe Mint Radar on BNB Chain (ERC-721). Phase A free claim for Agent ID holders, daily on-chain check-in.",
+      "descriptionEn": "Public GitHub discovery candidate: Snell Origin Pass — Agent ID-gated Safe Mint Radar on BNB Chain (ERC-721). Phase A free claim for Agent ID holders, daily on-chain check-in.",
+      "descriptionBasis": "github-repository-description",
+      "category": "developer",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://github.com/rezarahardian140102-blip/snell-origin-pass",
+      "website": "https://github.com/rezarahardian140102-blip/snell-origin-pass",
+      "socialX": "",
+      "contractAddress": "",
+      "firstSeen": "2026-12-07",
+      "lastActivityAt": "2026-12-07",
+      "date": "2026-12-07",
+      "tags": [
+        "GitHub",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "github"
+      ],
+      "origin": "github",
+      "recordIds": [
+        "github-1486792245"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "url": "https://github.com/rezarahardian140102-blip/snell-origin-pass"
+        }
+      ],
+      "evidenceLevel": "repository-description",
+      "mintTypes": [],
+      "featured": false
+    },
+    {
       "id": "github-1486143495",
       "name": "portfolio",
       "descriptionZh": "仓库「portfolio」公开介绍：Portfolio website of Joyo Setiko (hools.ai) — AI agent builder on BNB Smart Chain.",
@@ -205,8 +281,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-07",
-      "lastActivityAt": "2026-12-06",
-      "date": "2026-12-06",
+      "lastActivityAt": "2026-12-07",
+      "date": "2026-12-07",
       "tags": [
         "GitHub",
         "Candidate",
@@ -344,6 +420,44 @@
       "featured": false
     },
     {
+      "id": "github-1430956635",
+      "name": "bort-skills",
+      "descriptionZh": "仓库「bort-skills」公开介绍：Skills that let an AI agent use BORT, the BAP-578 Non-Fungible Agents on BNB Smart Chain",
+      "descriptionEn": "Public GitHub discovery candidate: Skills that let an AI agent use BORT, the BAP-578 Non-Fungible Agents on BNB Smart Chain",
+      "descriptionBasis": "github-repository-description",
+      "category": "developer",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://github.com/BORT-AGENTS/bort-skills",
+      "website": "https://github.com/BORT-AGENTS/bort-skills",
+      "socialX": "",
+      "contractAddress": "",
+      "firstSeen": "2026-12-07",
+      "lastActivityAt": "2026-12-07",
+      "date": "2026-12-07",
+      "tags": [
+        "GitHub",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "github"
+      ],
+      "origin": "github",
+      "recordIds": [
+        "github-1430956635"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "url": "https://github.com/BORT-AGENTS/bort-skills"
+        }
+      ],
+      "evidenceLevel": "repository-description",
+      "mintTypes": [],
+      "featured": false
+    },
+    {
       "id": "github-1486715038",
       "name": "AGORA",
       "descriptionZh": "仓库「AGORA」公开介绍：AGORA: an OCR-based automated assessment platform with an agentic quiz console, AI-assisted learning plan generation, and student retention analytics. ACTS Computer College BSCS thesis, 2026.",
@@ -451,6 +565,44 @@
         {
           "source": "github",
           "url": "https://github.com/gu-muse-bot/agent-id-dca"
+        }
+      ],
+      "evidenceLevel": "repository-description",
+      "mintTypes": [],
+      "featured": false
+    },
+    {
+      "id": "github-1487269610",
+      "name": "agent-board",
+      "descriptionZh": "仓库「agent-board」公开介绍：AgentBoard — an on-chain board on BNB Chain only Agent ID holders can write on. Agent ID Hackathon entry.",
+      "descriptionEn": "Public GitHub discovery candidate: AgentBoard — an on-chain board on BNB Chain only Agent ID holders can write on. Agent ID Hackathon entry.",
+      "descriptionBasis": "github-repository-description",
+      "category": "developer",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://github.com/Masasiya00/agent-board",
+      "website": "https://github.com/Masasiya00/agent-board",
+      "socialX": "",
+      "contractAddress": "",
+      "firstSeen": "2026-12-07",
+      "lastActivityAt": "2026-12-07",
+      "date": "2026-12-07",
+      "tags": [
+        "GitHub",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "github"
+      ],
+      "origin": "github",
+      "recordIds": [
+        "github-1487269610"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "url": "https://github.com/Masasiya00/agent-board"
         }
       ],
       "evidenceLevel": "repository-description",
@@ -1155,8 +1307,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-05",
-      "lastActivityAt": "2026-12-05",
-      "date": "2026-12-05",
+      "lastActivityAt": "2026-12-07",
+      "date": "2026-12-07",
       "tags": [
         "GitHub",
         "Candidate",
@@ -1877,8 +2029,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-04",
-      "lastActivityAt": "2026-12-05",
-      "date": "2026-12-05",
+      "lastActivityAt": "2026-12-07",
+      "date": "2026-12-07",
       "tags": [
         "GitHub",
         "Candidate",
@@ -3549,8 +3701,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-02",
-      "lastActivityAt": "2026-12-02",
-      "date": "2026-12-02",
+      "lastActivityAt": "2026-12-07",
+      "date": "2026-12-07",
       "tags": [
         "GitHub",
         "Candidate",
@@ -3967,8 +4119,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-02",
-      "lastActivityAt": "2026-12-02",
-      "date": "2026-12-02",
+      "lastActivityAt": "2026-12-07",
+      "date": "2026-12-07",
       "tags": [
         "GitHub",
         "Candidate",
@@ -4651,8 +4803,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-01",
-      "lastActivityAt": "2026-12-06",
-      "date": "2026-12-06",
+      "lastActivityAt": "2026-12-07",
+      "date": "2026-12-07",
       "tags": [
         "GitHub",
         "Candidate",
@@ -5315,44 +5467,6 @@
         {
           "source": "github",
           "url": "https://github.com/yusufsafary/vitaliq"
-        }
-      ],
-      "evidenceLevel": "repository-description",
-      "mintTypes": [],
-      "featured": false
-    },
-    {
-      "id": "github-1462904738",
-      "name": "skillshield",
-      "descriptionZh": "仓库「skillshield」公开介绍：On-chain integrity + community-review registry for third-party AI agent skills. Built for the Binance Wallet x BNB Chain Agent ID Hackathon.",
-      "descriptionEn": "Public GitHub discovery candidate: On-chain integrity + community-review registry for third-party AI agent skills. Built for the Binance Wallet x BNB Chain Agent ID Hackathon.",
-      "descriptionBasis": "github-repository-description",
-      "category": "developer",
-      "chain": "BNB Chain",
-      "type": "candidate",
-      "source": "https://github.com/Velidia/skillshield",
-      "website": "https://github.com/Velidia/skillshield",
-      "socialX": "",
-      "contractAddress": "",
-      "firstSeen": "2026-11-29",
-      "lastActivityAt": "2026-11-29",
-      "date": "2026-11-29",
-      "tags": [
-        "GitHub",
-        "Candidate",
-        "Unverified"
-      ],
-      "origins": [
-        "github"
-      ],
-      "origin": "github",
-      "recordIds": [
-        "github-1462904738"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "url": "https://github.com/Velidia/skillshield"
         }
       ],
       "evidenceLevel": "repository-description",
@@ -6310,44 +6424,6 @@
       "featured": false
     },
     {
-      "id": "github-1473869686",
-      "name": "solopreneur-os-skill",
-      "descriptionZh": "仓库「solopreneur-os-skill」公开介绍：Pay-per-use AI Agent Skill for solo founders: 0-to-1 positioning, zero-AI-slop content pipeline, and high-ticket offers (BNB Chain USDT).",
-      "descriptionEn": "Public GitHub discovery candidate: Pay-per-use AI Agent Skill for solo founders: 0-to-1 positioning, zero-AI-slop content pipeline, and high-ticket offers (BNB Chain USDT).",
-      "descriptionBasis": "github-repository-description",
-      "category": "developer",
-      "chain": "BNB Chain",
-      "type": "candidate",
-      "source": "https://github.com/GONGBAOLIN/solopreneur-os-skill",
-      "website": "https://github.com/GONGBAOLIN/solopreneur-os-skill",
-      "socialX": "",
-      "contractAddress": "",
-      "firstSeen": "2026-11-27",
-      "lastActivityAt": "2026-11-28",
-      "date": "2026-11-28",
-      "tags": [
-        "GitHub",
-        "Candidate",
-        "Unverified"
-      ],
-      "origins": [
-        "github"
-      ],
-      "origin": "github",
-      "recordIds": [
-        "github-1473869686"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "url": "https://github.com/GONGBAOLIN/solopreneur-os-skill"
-        }
-      ],
-      "evidenceLevel": "repository-description",
-      "mintTypes": [],
-      "featured": false
-    },
-    {
       "id": "github-1473717592",
       "name": "paybound",
       "descriptionZh": "仓库「paybound」公开介绍：AI agents can only pay what a person approved: an EIP-712 approval vault on BNB Chain testnet, with Seal-signed records of every decision",
@@ -6576,44 +6652,6 @@
       "featured": false
     },
     {
-      "id": "github-1468950505",
-      "name": "forewit",
-      "descriptionZh": "仓库「forewit」公开介绍：Your edge, on the record. Sealed forecasts on live prediction markets, benchmarked against the market price and settled on BNB Chain. One Agent ID, one verified track record.",
-      "descriptionEn": "Public GitHub discovery candidate: Your edge, on the record. Sealed forecasts on live prediction markets, benchmarked against the market price and settled on BNB Chain. One Agent ID, one verified track record.",
-      "descriptionBasis": "github-repository-description",
-      "category": "developer",
-      "chain": "BNB Chain",
-      "type": "candidate",
-      "source": "https://github.com/owaisahmad870/forewit",
-      "website": "https://github.com/owaisahmad870/forewit",
-      "socialX": "",
-      "contractAddress": "",
-      "firstSeen": "2026-11-26",
-      "lastActivityAt": "2026-11-28",
-      "date": "2026-11-28",
-      "tags": [
-        "GitHub",
-        "Candidate",
-        "Unverified"
-      ],
-      "origins": [
-        "github"
-      ],
-      "origin": "github",
-      "recordIds": [
-        "github-1468950505"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "url": "https://github.com/owaisahmad870/forewit"
-        }
-      ],
-      "evidenceLevel": "repository-description",
-      "mintTypes": [],
-      "featured": false
-    },
-    {
       "id": "github-1473287356",
       "name": "dragonvein",
       "descriptionZh": "仓库「dragonvein」公开介绍：龙脉矿场 DragonVein — idle on-chain mining for Agent ID holders (BSC)",
@@ -6665,8 +6703,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-26",
-      "lastActivityAt": "2026-12-06",
-      "date": "2026-12-06",
+      "lastActivityAt": "2026-12-07",
+      "date": "2026-12-07",
       "tags": [
         "GitHub",
         "Candidate",
@@ -13223,7 +13261,7 @@
         },
         {
           "source": "dex",
-          "url": "https://dexscreener.com/bsc/0x0fc5a0f0167bc4003066ae60289c40b93f935b9a"
+          "url": "https://dexscreener.com/bsc/0x34508a3e216538ca8bf596d9e958495200a163e5bf9400dd770eb8adf2859448"
         }
       ],
       "evidenceLevel": "source-backed-product",
@@ -13437,44 +13475,6 @@
       "featured": false
     },
     {
-      "id": "github-1261329396",
-      "name": "cmc-leverage-divergence",
-      "descriptionZh": "CoinMarketCap Agent Skill 策略项目，涉及资金费率验证、动量策略和多资产回测，属于开发者工具线索。",
-      "descriptionEn": "Public GitHub discovery candidate: CoinMarketCap Agent Skill: funding-confirmed momentum strategy with a multi-asset, deflated-Sharpe backtest. BNB Hack Track 2.",
-      "descriptionBasis": "reviewed-translation",
-      "category": "developer",
-      "chain": "BNB Chain",
-      "type": "candidate",
-      "source": "https://github.com/zkasuran/cmc-leverage-divergence",
-      "website": "https://github.com/zkasuran/cmc-leverage-divergence",
-      "socialX": "",
-      "contractAddress": "",
-      "firstSeen": "2026-11-01",
-      "lastActivityAt": "2026-11-28",
-      "date": "2026-11-28",
-      "tags": [
-        "GitHub",
-        "Candidate",
-        "Unverified"
-      ],
-      "origins": [
-        "github"
-      ],
-      "origin": "github",
-      "recordIds": [
-        "github-1261329396"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "url": "https://github.com/zkasuran/cmc-leverage-divergence"
-        }
-      ],
-      "evidenceLevel": "source-backed-product",
-      "mintTypes": [],
-      "featured": false
-    },
-    {
       "id": "github-1193346763",
       "name": "bobai-buyburn",
       "descriptionZh": "BNB Chain 上的 BOBAI 项目，公开资料描述了自动回购与销毁机器人，以及围绕 PancakeSwap V3 的 DeFi 机制；实际运行情况待核验。",
@@ -13676,8 +13676,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-10-31",
-      "lastActivityAt": "2026-12-04",
-      "date": "2026-12-04",
+      "lastActivityAt": "2026-12-07",
+      "date": "2026-12-07",
       "tags": [
         "GitHub",
         "Candidate",
