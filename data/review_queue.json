@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T05:49:18.687984+00:00",
+  "updatedAt": "2026-12-09T21:05:15.390317+00:00",
   "items": [
     {
       "id": "x-post-2121420724619575525",
@@ -1886,15 +1886,6 @@
       "source": "https://github.com/OrvynOS/Contracts"
     },
     {
-      "name": "parley",
-      "reason": "same-name-different-identity-review",
-      "recordIds": [
-        "github-1473145978",
-        "github-1475030258"
-      ],
-      "source": "https://github.com/0xCaptain888/parley"
-    },
-    {
       "name": "standing",
       "reason": "same-name-different-identity-review",
       "recordIds": [
@@ -2022,7 +2013,7 @@
         "dex-bsc-0x9a19d1ed05b04b61e8c35b7e5cb79ce94daa4444",
         "dex-bsc-0xae71fd8bacc2f17c43a01c3f4aff6deebc194444"
       ],
-      "source": "https://dexscreener.com/bsc/0x605eeaf01bd74133f982793f09fa557fe4c3b226"
+      "source": "https://dexscreener.com/bsc/0x52de42f4f3805dc46d4e0f2d012e2befcb381e983187cdc5226cbe9dc35e8fde"
     },
     {
       "name": "Praxion Agentic",

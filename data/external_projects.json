@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T05:49:16.801747+00:00",
+  "updatedAt": "2026-12-09T21:04:33.509959+00:00",
   "methodology": "DEX Screener metadata + BNB Chain official source mentions. Candidate is NOT a verified Agent, free mint, endorsement, or safety audit. firstSeen is Atlas collection time, not a launch date.",
   "sources": {
     "profiles": {
@@ -11,12 +11,12 @@
       "qualified": 0
     },
     "search-agent": {
-      "ok": true,
-      "qualified": 3
+      "ok": false,
+      "reason": "TimeoutError"
     },
     "search-agentic": {
       "ok": true,
-      "qualified": 8
+      "qualified": 6
     },
     "bnbchain-official": {
       "ok": true,
@@ -24,7 +24,7 @@
     }
   },
   "newCount": 0,
-  "changedCount": 2,
+  "changedCount": 1,
   "projects": [
     {
       "id": "bnb-official-mention-pieverse",
@@ -2218,7 +2218,7 @@
       "chain": "BNB Chain",
       "type": "candidate",
       "stage": "unverified",
-      "source": "https://dexscreener.com/bsc/0x605eeaf01bd74133f982793f09fa557fe4c3b226",
+      "source": "https://dexscreener.com/bsc/0x52de42f4f3805dc46d4e0f2d012e2befcb381e983187cdc5226cbe9dc35e8fde",
       "website": "https://agenticbnb.io/",
       "socialX": "https://x.com/agenticmoney_ai",
       "contractAddress": "0x9a19d1Ed05B04B61e8C35b7E5cb79cE94daA4444",
@@ -2231,10 +2231,10 @@
       ],
       "mint": "unknown",
       "evidence": "DEX Screener public profile or pair metadata only; token listing does not establish an AI Agent product.",
-      "date": "2026-04-29",
-      "projectCreatedAt": "2026-04-29",
+      "date": "2026-05-03",
+      "projectCreatedAt": "2026-05-03",
       "firstSeen": "2026-11-07",
-      "lastCheckedAt": "2026-11-07T08:48:58.187415+00:00",
+      "lastCheckedAt": "2026-12-09T21:04:33.509959+00:00",
       "discoverySource": "dexscreener-search-agentic",
       "verification": "token-metadata-only"
     },
