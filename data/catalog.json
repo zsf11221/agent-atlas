@@ -1,6 +1,196 @@
 {
-  "updatedAt": "2026-12-09T21:05:15.390317+00:00",
+  "updatedAt": "2026-12-10T09:41:24.322897+00:00",
   "projects": [
+    {
+      "id": "github-1478893151",
+      "name": "tronproof",
+      "descriptionZh": "仓库「tronproof」公开介绍：Pay-per-call USDT payment verification and address risk checks for AI agents. Tron, ETH, BSC, Polygon, Arbitrum, Base. x402 + MCP.",
+      "descriptionEn": "Public GitHub discovery candidate: Pay-per-call USDT payment verification and address risk checks for AI agents. Tron, ETH, BSC, Polygon, Arbitrum, Base. x402 + MCP.",
+      "descriptionBasis": "github-repository-description",
+      "category": "developer",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://github.com/dbcreater-web/tronproof",
+      "website": "https://github.com/dbcreater-web/tronproof",
+      "socialX": "",
+      "contractAddress": "",
+      "firstSeen": "2026-12-10",
+      "lastActivityAt": "2026-12-10",
+      "date": "2026-12-10",
+      "tags": [
+        "GitHub",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "github"
+      ],
+      "origin": "github",
+      "recordIds": [
+        "github-1478893151"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "url": "https://github.com/dbcreater-web/tronproof"
+        }
+      ],
+      "evidenceLevel": "repository-description",
+      "mintTypes": [],
+      "featured": false
+    },
+    {
+      "id": "dex-bsc-0xbe7025a5e70a34f2a544e9ec89412cd14cd015dc",
+      "name": "Agentic Inu",
+      "descriptionZh": "在 BSC 的 DEX 资料中发现「Agentic Inu」代币线索；代币信息本身不能证明存在可运行的 Agent 产品。",
+      "descriptionEn": "BSC agent-themed token lead from DEX Screener. Agent functionality and safety have not been independently verified.",
+      "descriptionBasis": "dex-token-metadata",
+      "category": "token",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://dexscreener.com/bsc/0x5311e65de852e46c695850d7aafd59cda569ad48",
+      "website": "https://dexscreener.com/bsc/0x5311e65de852e46c695850d7aafd59cda569ad48",
+      "socialX": "",
+      "contractAddress": "0xbe7025a5e70a34f2a544e9ec89412cd14cd015dc",
+      "firstSeen": "2026-12-10",
+      "lastActivityAt": "2026-10-21",
+      "date": "2026-10-21",
+      "tags": [
+        "DEX Screener",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "dex"
+      ],
+      "origin": "dex",
+      "recordIds": [
+        "dex-bsc-0xbe7025a5e70a34f2a544e9ec89412cd14cd015dc"
+      ],
+      "sources": [
+        {
+          "source": "dex",
+          "url": "https://dexscreener.com/bsc/0x5311e65de852e46c695850d7aafd59cda569ad48"
+        }
+      ],
+      "evidenceLevel": "early-lead",
+      "mintTypes": [],
+      "featured": false
+    },
+    {
+      "id": "dex-bsc-0xce0d279a06bdfe7616ff8323aa2a516d39407777",
+      "name": "Agentic Inu",
+      "descriptionZh": "在 BSC 的 DEX 资料中发现「Agentic Inu」代币线索；代币信息本身不能证明存在可运行的 Agent 产品。",
+      "descriptionEn": "BSC agent-themed token lead from DEX Screener. Agent functionality and safety have not been independently verified.",
+      "descriptionBasis": "dex-token-metadata",
+      "category": "token",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://dexscreener.com/bsc/0x5be0a431087270c39f723ea7f52dc12404e35f0f",
+      "website": "https://dexscreener.com/bsc/0x5be0a431087270c39f723ea7f52dc12404e35f0f",
+      "socialX": "",
+      "contractAddress": "0xce0d279a06bdfe7616ff8323aa2a516d39407777",
+      "firstSeen": "2026-12-10",
+      "lastActivityAt": "2026-10-23",
+      "date": "2026-10-23",
+      "tags": [
+        "DEX Screener",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "dex"
+      ],
+      "origin": "dex",
+      "recordIds": [
+        "dex-bsc-0xce0d279a06bdfe7616ff8323aa2a516d39407777"
+      ],
+      "sources": [
+        {
+          "source": "dex",
+          "url": "https://dexscreener.com/bsc/0x5be0a431087270c39f723ea7f52dc12404e35f0f"
+        }
+      ],
+      "evidenceLevel": "early-lead",
+      "mintTypes": [],
+      "featured": false
+    },
+    {
+      "id": "dex-bsc-0xf1de06ad57919ffe9589566bec1e80a5d46a15dc",
+      "name": "Agentic Inu",
+      "descriptionZh": "在 BSC 的 DEX 资料中发现「Agentic Inu」代币线索；代币信息本身不能证明存在可运行的 Agent 产品。",
+      "descriptionEn": "BSC agent-themed token lead from DEX Screener. Agent functionality and safety have not been independently verified.",
+      "descriptionBasis": "dex-token-metadata",
+      "category": "token",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://dexscreener.com/bsc/0x7c2cda209cb8e8282da804ee916349413cf9816f",
+      "website": "https://dexscreener.com/bsc/0x7c2cda209cb8e8282da804ee916349413cf9816f",
+      "socialX": "",
+      "contractAddress": "0xf1de06ad57919ffe9589566bec1e80a5d46a15dc",
+      "firstSeen": "2026-12-10",
+      "lastActivityAt": "2026-10-21",
+      "date": "2026-10-21",
+      "tags": [
+        "DEX Screener",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "dex"
+      ],
+      "origin": "dex",
+      "recordIds": [
+        "dex-bsc-0xf1de06ad57919ffe9589566bec1e80a5d46a15dc"
+      ],
+      "sources": [
+        {
+          "source": "dex",
+          "url": "https://dexscreener.com/bsc/0x7c2cda209cb8e8282da804ee916349413cf9816f"
+        }
+      ],
+      "evidenceLevel": "early-lead",
+      "mintTypes": [],
+      "featured": false
+    },
+    {
+      "id": "dex-bsc-0xf78f42d03e902d6056a2d8d51c51291cbc4715dc",
+      "name": "Agentic Inu",
+      "descriptionZh": "在 BSC 的 DEX 资料中发现「Agentic Inu」代币线索；代币信息本身不能证明存在可运行的 Agent 产品。",
+      "descriptionEn": "BSC agent-themed token lead from DEX Screener. Agent functionality and safety have not been independently verified.",
+      "descriptionBasis": "dex-token-metadata",
+      "category": "token",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://dexscreener.com/bsc/0x90898983024c132c142430c52af8128e17abb180",
+      "website": "https://dexscreener.com/bsc/0x90898983024c132c142430c52af8128e17abb180",
+      "socialX": "",
+      "contractAddress": "0xf78f42d03e902d6056a2d8d51c51291cbc4715dc",
+      "firstSeen": "2026-12-10",
+      "lastActivityAt": "2026-10-21",
+      "date": "2026-10-21",
+      "tags": [
+        "DEX Screener",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "dex"
+      ],
+      "origin": "dex",
+      "recordIds": [
+        "dex-bsc-0xf78f42d03e902d6056a2d8d51c51291cbc4715dc"
+      ],
+      "sources": [
+        {
+          "source": "dex",
+          "url": "https://dexscreener.com/bsc/0x90898983024c132c142430c52af8128e17abb180"
+        }
+      ],
+      "evidenceLevel": "early-lead",
+      "mintTypes": [],
+      "featured": false
+    },
     {
       "id": "github-1406193991",
       "name": "redeye",
@@ -91,8 +281,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-09",
-      "lastActivityAt": "2026-12-09",
-      "date": "2026-12-09",
+      "lastActivityAt": "2026-12-10",
+      "date": "2026-12-10",
       "tags": [
         "GitHub",
         "Candidate",
@@ -167,8 +357,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-09",
-      "lastActivityAt": "2026-12-09",
-      "date": "2026-12-09",
+      "lastActivityAt": "2026-12-10",
+      "date": "2026-12-10",
       "tags": [
         "GitHub",
         "Candidate",
@@ -205,8 +395,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-09",
-      "lastActivityAt": "2026-12-09",
-      "date": "2026-12-09",
+      "lastActivityAt": "2026-12-10",
+      "date": "2026-12-10",
       "tags": [
         "GitHub",
         "Candidate",
@@ -319,8 +509,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-09",
-      "lastActivityAt": "2026-12-09",
-      "date": "2026-12-09",
+      "lastActivityAt": "2026-12-10",
+      "date": "2026-12-10",
       "tags": [
         "GitHub",
         "Candidate",
@@ -395,8 +585,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-09",
-      "lastActivityAt": "2026-12-09",
-      "date": "2026-12-09",
+      "lastActivityAt": "2026-12-10",
+      "date": "2026-12-10",
       "tags": [
         "GitHub",
         "Candidate",
@@ -1269,8 +1459,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-07",
-      "lastActivityAt": "2026-12-09",
-      "date": "2026-12-09",
+      "lastActivityAt": "2026-12-10",
+      "date": "2026-12-10",
       "tags": [
         "GitHub",
         "Candidate",
@@ -1307,8 +1497,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-07",
-      "lastActivityAt": "2026-12-09",
-      "date": "2026-12-09",
+      "lastActivityAt": "2026-12-10",
+      "date": "2026-12-10",
       "tags": [
         "GitHub",
         "Candidate",
@@ -2105,8 +2295,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-06",
-      "lastActivityAt": "2026-12-06",
-      "date": "2026-12-06",
+      "lastActivityAt": "2026-12-10",
+      "date": "2026-12-10",
       "tags": [
         "GitHub",
         "Candidate",
@@ -3511,8 +3701,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-04",
-      "lastActivityAt": "2026-12-09",
-      "date": "2026-12-09",
+      "lastActivityAt": "2026-12-10",
+      "date": "2026-12-10",
       "tags": [
         "GitHub",
         "Candidate",
@@ -5854,44 +6044,6 @@
       "featured": false
     },
     {
-      "id": "github-1477934165",
-      "name": "agent-signal-board-x402",
-      "descriptionZh": "仓库「agent-signal-board-x402」公开介绍：x402 pay-per-call API for the Agent Signal Board (BNB Chain paper-call board). Free leaderboard, $0.01 USDC/call on Base via PayAI facilitator.",
-      "descriptionEn": "Public GitHub discovery candidate: x402 pay-per-call API for the Agent Signal Board (BNB Chain paper-call board). Free leaderboard, $0.01 USDC/call on Base via PayAI facilitator.",
-      "descriptionBasis": "github-repository-description",
-      "category": "developer",
-      "chain": "BNB Chain",
-      "type": "candidate",
-      "source": "https://github.com/Thabiiey411beta/agent-signal-board-x402",
-      "website": "https://github.com/Thabiiey411beta/agent-signal-board-x402",
-      "socialX": "",
-      "contractAddress": "",
-      "firstSeen": "2026-12-01",
-      "lastActivityAt": "2026-12-01",
-      "date": "2026-12-01",
-      "tags": [
-        "GitHub",
-        "Candidate",
-        "Unverified"
-      ],
-      "origins": [
-        "github"
-      ],
-      "origin": "github",
-      "recordIds": [
-        "github-1477934165"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "url": "https://github.com/Thabiiey411beta/agent-signal-board-x402"
-        }
-      ],
-      "evidenceLevel": "repository-description",
-      "mintTypes": [],
-      "featured": false
-    },
-    {
       "id": "github-1249312853",
       "name": "vike-data-cli",
       "descriptionZh": "面向 Polymarket 与 Hyperliquid 数据查询的命令行和 Agent Skill 工具，BSC 关联待进一步核实。",
@@ -7007,8 +7159,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-26",
-      "lastActivityAt": "2026-12-08",
-      "date": "2026-12-08",
+      "lastActivityAt": "2026-12-09",
+      "date": "2026-12-09",
       "tags": [
         "GitHub",
         "Candidate",
@@ -7387,8 +7539,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-23",
-      "lastActivityAt": "2026-12-08",
-      "date": "2026-12-08",
+      "lastActivityAt": "2026-12-10",
+      "date": "2026-12-10",
       "tags": [
         "GitHub",
         "Candidate",
@@ -7425,8 +7577,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-22",
-      "lastActivityAt": "2026-12-09",
-      "date": "2026-12-09",
+      "lastActivityAt": "2026-12-10",
+      "date": "2026-12-10",
       "tags": [
         "GitHub",
         "Candidate",
@@ -7767,8 +7919,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-20",
-      "lastActivityAt": "2026-12-02",
-      "date": "2026-12-02",
+      "lastActivityAt": "2026-12-10",
+      "date": "2026-12-10",
       "tags": [
         "GitHub",
         "Candidate",
@@ -7805,8 +7957,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-19",
-      "lastActivityAt": "2026-12-09",
-      "date": "2026-12-09",
+      "lastActivityAt": "2026-12-10",
+      "date": "2026-12-10",
       "tags": [
         "GitHub",
         "Candidate",
@@ -7919,8 +8071,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-19",
-      "lastActivityAt": "2026-12-09",
-      "date": "2026-12-09",
+      "lastActivityAt": "2026-12-10",
+      "date": "2026-12-10",
       "tags": [
         "GitHub",
         "Candidate",
@@ -7957,8 +8109,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-18",
-      "lastActivityAt": "2026-12-09",
-      "date": "2026-12-09",
+      "lastActivityAt": "2026-12-10",
+      "date": "2026-12-10",
       "tags": [
         "GitHub",
         "Candidate",
@@ -10620,8 +10772,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-08",
-      "lastActivityAt": "2026-12-09",
-      "date": "2026-12-09",
+      "lastActivityAt": "2026-12-10",
+      "date": "2026-12-10",
       "tags": [
         "GitHub",
         "Candidate",
@@ -13451,7 +13603,7 @@
         },
         {
           "source": "dex",
-          "url": "https://dexscreener.com/bsc/0x34508a3e216538ca8bf596d9e958495200a163e5bf9400dd770eb8adf2859448"
+          "url": "https://dexscreener.com/bsc/0xf62f1b4e7118890b4652ce8fa756012a8f9b2ae3"
         }
       ],
       "evidenceLevel": "source-backed-product",
@@ -13564,8 +13716,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-01",
-      "lastActivityAt": "2026-12-09",
-      "date": "2026-12-09",
+      "lastActivityAt": "2026-12-10",
+      "date": "2026-12-10",
       "tags": [
         "GitHub",
         "Candidate",
@@ -13602,8 +13754,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-01",
-      "lastActivityAt": "2026-12-09",
-      "date": "2026-12-09",
+      "lastActivityAt": "2026-12-10",
+      "date": "2026-12-10",
       "tags": [
         "GitHub",
         "Candidate",
@@ -13640,8 +13792,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-01",
-      "lastActivityAt": "2026-12-09",
-      "date": "2026-12-09",
+      "lastActivityAt": "2026-12-10",
+      "date": "2026-12-10",
       "tags": [
         "GitHub",
         "Candidate",
@@ -13678,8 +13830,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-01",
-      "lastActivityAt": "2026-12-09",
-      "date": "2026-12-09",
+      "lastActivityAt": "2026-12-10",
+      "date": "2026-12-10",
       "tags": [
         "GitHub",
         "Candidate",
@@ -14122,12 +14274,12 @@
   ],
   "inputCounts": {
     "projects": 192,
-    "external": 102,
+    "external": 106,
     "x": 408,
     "mint": 25
   },
-  "candidateRecords": 415,
-  "mergedGroups": 359,
+  "candidateRecords": 419,
+  "mergedGroups": 363,
   "reviewCount": 325,
   "methodology": "Conservative BSC-only identity merge on project-specific HTTPS site, exact GitHub repo or exact BSC contract; conflicting tokens and same-name cases stay separate. Source summaries are not audits or verification."
 }
