@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-11",
+  "generatedAt": "2026-12-11T14:56:24.003568+08:00",
+  "timezone": "Asia/Shanghai",
+  "summaryZh": "目录新增 4 个；X 无新线索；Mint 线索 70 条（免费 28、付费 3）；链上最近一轮扫描 1 个新对、0 个候选。",
+  "catalog": {
+    "total": 363,
+    "newTodayCount": 4,
+    "newToday": [
+      {
+        "name": "bsc-degree-thesis-angelo-polito",
+        "source": "https://github.com/angpolito/bsc-degree-thesis-angelo-polito"
+      },
+      {
+        "name": "ibiti-epk-core",
+        "source": "https://github.com/VOVAN1980/ibiti-epk-core"
+      },
+      {
+        "name": "kosmo-skills",
+        "source": "https://github.com/Kosmo-Protocol/kosmo-skills"
+      },
+      {
+        "name": "oursmeme-agent-skills",
+        "source": "https://github.com/muranwirebaugh-cmyk/oursmeme-agent-skills"
+      }
+    ],
+    "newLast7DaysCount": 112
+  },
+  "x": {
+    "newTodayCount": 0,
+    "bySource": {},
+    "newToday": [],
+    "reservedReadsThisMonth": 160,
+    "monthlyCap": 2400,
+    "state": "error"
+  },
+  "mint": {
+    "total": 70,
+    "freeClaims": 28,
+    "paidClaims": 3,
+    "costUnknown": 39,
+    "newTodayCount": 0,
+    "newToday": [],
+    "verifiedChecks": [],
+    "verifiedNote": "已登记核验的 Mint 合约 0 个，铸造量只写链上核验数；未登记的只写来源声称，不写进已铸数量。"
+  },
+  "chain": {
+    "available": true,
+    "lastScan": {
+      "id": 9498,
+      "started_at": "2026-12-11T06:55:16.646Z",
+      "finished_at": "2026-12-11T06:55:17.389Z",
+      "ok": 1,
+      "from_block": 138677897,
+      "to_block": 138677937,
+      "pairs_seen": 1,
+      "candidates": 0,
+      "error": null
+    },
+    "candidateCount": 236,
+    "leadsToday": [
+      {
+        "name": "AI Jaguar",
+        "source": "https://bscscan.com/token/0x7dfe09783f69727d7581558e1bc28c0c75149290"
+      }
+    ],
+    "note": "数据来自链上扫描 Worker（只读）。当日新对总数未单独统计，只列最近一轮扫描与今日候选。"
+  },
+  "notes": [
+    "首次收录日期不代表项目创建日期；X 线索未经核实，不等于项目发布或安全背书。",
+    "Mint 免费/付费是来源声称，未经链上核验前不作为费用结论。"
+  ]
+}
