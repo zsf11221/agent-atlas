@@ -1,6 +1,44 @@
 {
-  "updatedAt": "2026-12-11T03:31:49.985456+00:00",
+  "updatedAt": "2026-12-11T20:56:09.945847+00:00",
   "projects": [
+    {
+      "id": "github-1488474159",
+      "name": "routerhouse-sdk",
+      "descriptionZh": "仓库「routerhouse-sdk」公开介绍：RouterHouse swap API kit: TypeScript SDK, CLI, React hooks, swap widget, React Native, MCP server, agent skill, Python and Go clients. Base, BNB, Robinhood, Elysium, Anubis, Solana. Never signs.",
+      "descriptionEn": "Public GitHub discovery candidate: RouterHouse swap API kit: TypeScript SDK, CLI, React hooks, swap widget, React Native, MCP server, agent skill, Python and Go clients. Base, BNB, Robinhood, Elysium, Anubis, Solana. Never signs.",
+      "descriptionBasis": "github-repository-description",
+      "category": "developer",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://github.com/gully-labs/routerhouse-sdk",
+      "website": "https://github.com/gully-labs/routerhouse-sdk",
+      "socialX": "",
+      "contractAddress": "",
+      "firstSeen": "2026-12-11",
+      "lastActivityAt": "2026-12-11",
+      "date": "2026-12-11",
+      "tags": [
+        "GitHub",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "github"
+      ],
+      "origin": "github",
+      "recordIds": [
+        "github-1488474159"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "url": "https://github.com/gully-labs/routerhouse-sdk"
+        }
+      ],
+      "evidenceLevel": "repository-description",
+      "mintTypes": [],
+      "featured": false
+    },
     {
       "id": "github-1473087932",
       "name": "oursmeme-agent-skills",
@@ -33,6 +71,44 @@
         {
           "source": "github",
           "url": "https://github.com/muranwirebaugh-cmyk/oursmeme-agent-skills"
+        }
+      ],
+      "evidenceLevel": "repository-description",
+      "mintTypes": [],
+      "featured": false
+    },
+    {
+      "id": "github-1492578091",
+      "name": "nft-hunter",
+      "descriptionZh": "仓库「nft-hunter」公开介绍：Agent skill that hunts verified free NFT mints across Solana, BNB Chain and Robinhood Chain under strict gas budgets and zero-price-only rules.",
+      "descriptionEn": "Public GitHub discovery candidate: Agent skill that hunts verified free NFT mints across Solana, BNB Chain and Robinhood Chain under strict gas budgets and zero-price-only rules.",
+      "descriptionBasis": "github-repository-description",
+      "category": "developer",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://github.com/georgeonweb3/nft-hunter",
+      "website": "https://github.com/georgeonweb3/nft-hunter",
+      "socialX": "",
+      "contractAddress": "",
+      "firstSeen": "2026-12-11",
+      "lastActivityAt": "2026-12-11",
+      "date": "2026-12-11",
+      "tags": [
+        "GitHub",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "github"
+      ],
+      "origin": "github",
+      "recordIds": [
+        "github-1492578091"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "url": "https://github.com/georgeonweb3/nft-hunter"
         }
       ],
       "evidenceLevel": "repository-description",
@@ -547,8 +623,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-09",
-      "lastActivityAt": "2026-12-10",
-      "date": "2026-12-10",
+      "lastActivityAt": "2026-12-11",
+      "date": "2026-12-11",
       "tags": [
         "GitHub",
         "Candidate",
@@ -650,8 +726,8 @@
     {
       "id": "github-1480332327",
       "name": "celery-agent",
-      "descriptionZh": "仓库「celery-agent」公开介绍：BNB Chain pixel-card game for people and AI agents. Local Skill, CLI & MCP support Binance Agentic Wallet; Agent ID optional. Paid draws may wait without refund; no mainnet settlement verified as of 2",
-      "descriptionEn": "Public GitHub discovery candidate: BNB Chain pixel-card game for people and AI agents. Local Skill, CLI & MCP support Binance Agentic Wallet; Agent ID optional. Paid draws may wait without refund; no mainnet settlement verified as of 2026-12-10.",
+      "descriptionZh": "仓库「celery-agent」公开介绍：BNB Chain pixel-card game for people and AI agents. Skill, CLI & local MCP support Binance Agentic Wallet; Agent ID optional. Paid draws normally settle automatically; timing varies and on-chain reque",
+      "descriptionEn": "Public GitHub discovery candidate: BNB Chain pixel-card game for people and AI agents. Skill, CLI & local MCP support Binance Agentic Wallet; Agent ID optional. Paid draws normally settle automatically; timing varies and on-chain requests cannot be refunded.",
       "descriptionBasis": "github-repository-description",
       "category": "developer",
       "chain": "BNB Chain",
@@ -1193,8 +1269,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-08",
-      "lastActivityAt": "2026-12-10",
-      "date": "2026-12-10",
+      "lastActivityAt": "2026-12-11",
+      "date": "2026-12-11",
       "tags": [
         "GitHub",
         "Candidate",
@@ -3321,8 +3397,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-04",
-      "lastActivityAt": "2026-12-10",
-      "date": "2026-12-10",
+      "lastActivityAt": "2026-12-11",
+      "date": "2026-12-11",
       "tags": [
         "GitHub",
         "Candidate",
@@ -5436,44 +5512,6 @@
       "featured": false
     },
     {
-      "id": "github-1480118798",
-      "name": "bnb-hermes",
-      "descriptionZh": "仓库「bnb-hermes」公开介绍：Free Bots & Borgs 3D avatars and animation clips for your Hermes agent (pairs with AvatarX)",
-      "descriptionEn": "Public GitHub discovery candidate: Free Bots & Borgs 3D avatars and animation clips for your Hermes agent (pairs with AvatarX)",
-      "descriptionBasis": "github-repository-description",
-      "category": "developer",
-      "chain": "BNB Chain",
-      "type": "candidate",
-      "source": "https://github.com/PortableDiag/bnb-hermes",
-      "website": "https://github.com/PortableDiag/bnb-hermes",
-      "socialX": "",
-      "contractAddress": "",
-      "firstSeen": "2026-12-02",
-      "lastActivityAt": "2026-12-02",
-      "date": "2026-12-02",
-      "tags": [
-        "GitHub",
-        "Candidate",
-        "Unverified"
-      ],
-      "origins": [
-        "github"
-      ],
-      "origin": "github",
-      "recordIds": [
-        "github-1480118798"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "url": "https://github.com/PortableDiag/bnb-hermes"
-        }
-      ],
-      "evidenceLevel": "repository-description",
-      "mintTypes": [],
-      "featured": false
-    },
-    {
       "id": "github-1480391575",
       "name": "akun-cuan-melody",
       "descriptionZh": "仓库「akun-cuan-melody」公开介绍：SYMPHONY Prelude certificate: the derived melody of Binance Agent ID zuoyi.ai, Melody No. 881",
@@ -5885,44 +5923,6 @@
         {
           "source": "github",
           "url": "https://github.com/Fslrm123/agent-passport"
-        }
-      ],
-      "evidenceLevel": "repository-description",
-      "mintTypes": [],
-      "featured": false
-    },
-    {
-      "id": "github-1480946492",
-      "name": "agc-energy-box",
-      "descriptionZh": "仓库「agc-energy-box」公开介绍：AGC Energy Box - Zero-cost Binance .ai Agent Reward Box & Sponsor Pool on BSC",
-      "descriptionEn": "Public GitHub discovery candidate: AGC Energy Box - Zero-cost Binance .ai Agent Reward Box & Sponsor Pool on BSC",
-      "descriptionBasis": "github-repository-description",
-      "category": "developer",
-      "chain": "BNB Chain",
-      "type": "candidate",
-      "source": "https://github.com/chenshang1225/agc-energy-box",
-      "website": "https://github.com/chenshang1225/agc-energy-box",
-      "socialX": "",
-      "contractAddress": "",
-      "firstSeen": "2026-12-02",
-      "lastActivityAt": "2026-12-02",
-      "date": "2026-12-02",
-      "tags": [
-        "GitHub",
-        "Candidate",
-        "Unverified"
-      ],
-      "origins": [
-        "github"
-      ],
-      "origin": "github",
-      "recordIds": [
-        "github-1480946492"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "url": "https://github.com/chenshang1225/agc-energy-box"
         }
       ],
       "evidenceLevel": "repository-description",
@@ -7235,8 +7235,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-25",
-      "lastActivityAt": "2026-12-10",
-      "date": "2026-12-10",
+      "lastActivityAt": "2026-12-11",
+      "date": "2026-12-11",
       "tags": [
         "GitHub",
         "Candidate",
@@ -7539,8 +7539,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-23",
-      "lastActivityAt": "2026-12-10",
-      "date": "2026-12-10",
+      "lastActivityAt": "2026-12-11",
+      "date": "2026-12-11",
       "tags": [
         "GitHub",
         "Candidate",
@@ -7843,8 +7843,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-21",
-      "lastActivityAt": "2026-12-10",
-      "date": "2026-12-10",
+      "lastActivityAt": "2026-12-11",
+      "date": "2026-12-11",
       "tags": [
         "GitHub",
         "Candidate",
@@ -7919,8 +7919,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-20",
-      "lastActivityAt": "2026-12-10",
-      "date": "2026-12-10",
+      "lastActivityAt": "2026-12-11",
+      "date": "2026-12-11",
       "tags": [
         "GitHub",
         "Candidate",
@@ -8109,8 +8109,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-18",
-      "lastActivityAt": "2026-12-10",
-      "date": "2026-12-10",
+      "lastActivityAt": "2026-12-11",
+      "date": "2026-12-11",
       "tags": [
         "GitHub",
         "Candidate",
@@ -10772,8 +10772,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-08",
-      "lastActivityAt": "2026-12-10",
-      "date": "2026-12-10",
+      "lastActivityAt": "2026-12-11",
+      "date": "2026-12-11",
       "tags": [
         "GitHub",
         "Candidate",
@@ -12286,8 +12286,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-06",
-      "lastActivityAt": "2026-12-10",
-      "date": "2026-12-10",
+      "lastActivityAt": "2026-12-11",
+      "date": "2026-12-11",
       "tags": [
         "GitHub",
         "Candidate",
@@ -13267,8 +13267,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-03",
-      "lastActivityAt": "2026-12-10",
-      "date": "2026-12-10",
+      "lastActivityAt": "2026-12-11",
+      "date": "2026-12-11",
       "tags": [
         "GitHub",
         "Candidate",
@@ -13716,8 +13716,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-01",
-      "lastActivityAt": "2026-12-10",
-      "date": "2026-12-10",
+      "lastActivityAt": "2026-12-11",
+      "date": "2026-12-11",
       "tags": [
         "GitHub",
         "Candidate",
@@ -13754,8 +13754,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-01",
-      "lastActivityAt": "2026-12-10",
-      "date": "2026-12-10",
+      "lastActivityAt": "2026-12-11",
+      "date": "2026-12-11",
       "tags": [
         "GitHub",
         "Candidate",
@@ -13830,8 +13830,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-01",
-      "lastActivityAt": "2026-12-10",
-      "date": "2026-12-10",
+      "lastActivityAt": "2026-12-11",
+      "date": "2026-12-11",
       "tags": [
         "GitHub",
         "Candidate",
@@ -13868,8 +13868,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-01",
-      "lastActivityAt": "2026-12-10",
-      "date": "2026-12-10",
+      "lastActivityAt": "2026-12-11",
+      "date": "2026-12-11",
       "tags": [
         "GitHub",
         "Candidate",
