@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T09:41:20.442558+00:00",
+  "updatedAt": "2026-12-11T03:31:48.297319+00:00",
   "methodology": "DEX Screener metadata + BNB Chain official source mentions. Candidate is NOT a verified Agent, free mint, endorsement, or safety audit. firstSeen is Atlas collection time, not a launch date.",
   "sources": {
     "profiles": {
@@ -12,7 +12,7 @@
     },
     "search-agent": {
       "ok": true,
-      "qualified": 3
+      "qualified": 2
     },
     "search-agentic": {
       "ok": true,
@@ -23,7 +23,7 @@
       "qualified": 7
     }
   },
-  "newCount": 4,
+  "newCount": 0,
   "changedCount": 1,
   "projects": [
     {
@@ -2386,8 +2386,8 @@
       "chain": "BNB Chain",
       "type": "candidate",
       "stage": "unverified",
-      "source": "https://dexscreener.com/bsc/0x3ce4d4deaf5149891bf4dd13b36d8112006c9b5f81dd6ab6bb6750dc140677d9",
-      "website": "https://dexscreener.com/bsc/0x3ce4d4deaf5149891bf4dd13b36d8112006c9b5f81dd6ab6bb6750dc140677d9",
+      "source": "https://dexscreener.com/bsc/0xc53a49ef8f47352ea59c485fb440bf453bbfae9c",
+      "website": "https://dexscreener.com/bsc/0xc53a49ef8f47352ea59c485fb440bf453bbfae9c",
       "socialX": "",
       "contractAddress": "0x2778875994fAA223B2EE526601f8d956A276a878",
       "descriptionZh": "DEX Screener 发现的 BSC Agent 主题代币线索。项目的 AI Agent 功能及安全性未经独立核验。",
@@ -2402,7 +2402,7 @@
       "date": "2026-11-06",
       "projectCreatedAt": "2026-11-06",
       "firstSeen": "2026-11-07",
-      "lastCheckedAt": "2026-12-04T19:06:13.623695+00:00",
+      "lastCheckedAt": "2026-12-11T03:31:48.297319+00:00",
       "discoverySource": "dexscreener-search-agentic",
       "verification": "token-metadata-only"
     },

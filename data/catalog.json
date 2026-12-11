@@ -1,6 +1,158 @@
 {
-  "updatedAt": "2026-12-10T09:41:24.322897+00:00",
+  "updatedAt": "2026-12-11T03:31:49.985456+00:00",
   "projects": [
+    {
+      "id": "github-1473087932",
+      "name": "oursmeme-agent-skills",
+      "descriptionZh": "仓库「oursmeme-agent-skills」公开介绍：Official AI Agent Skills (SKILL.md), OpenAPI 3.1, and 48/50-tool MCP guides for OursMeme (ours.meme) on BNB Chain: 11 Pyth markets, 0.02% / 0.035% OI-balancing fees & 0% profit haircut",
+      "descriptionEn": "Public GitHub discovery candidate: Official AI Agent Skills (SKILL.md), OpenAPI 3.1, and 48/50-tool MCP guides for OursMeme (ours.meme) on BNB Chain: 11 Pyth markets, 0.02% / 0.035% OI-balancing fees & 0% profit haircut",
+      "descriptionBasis": "github-repository-description",
+      "category": "developer",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://github.com/muranwirebaugh-cmyk/oursmeme-agent-skills",
+      "website": "https://github.com/muranwirebaugh-cmyk/oursmeme-agent-skills",
+      "socialX": "",
+      "contractAddress": "",
+      "firstSeen": "2026-12-11",
+      "lastActivityAt": "2026-12-10",
+      "date": "2026-12-10",
+      "tags": [
+        "GitHub",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "github"
+      ],
+      "origin": "github",
+      "recordIds": [
+        "github-1473087932"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "url": "https://github.com/muranwirebaugh-cmyk/oursmeme-agent-skills"
+        }
+      ],
+      "evidenceLevel": "repository-description",
+      "mintTypes": [],
+      "featured": false
+    },
+    {
+      "id": "github-1442289299",
+      "name": "kosmo-skills",
+      "descriptionZh": "Kosmo Protocol 的 Agent Skill 工具，面向多链代币发行，其中包含 BNB Chain；具体集成需要核验。",
+      "descriptionEn": "Public GitHub discovery candidate: Agent skills for Kosmo Protocol: launch tokens on Ethereum, BNB, Base, Robinhood Chain and Ink. Your token, your rules.",
+      "descriptionBasis": "reviewed-translation",
+      "category": "developer",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://github.com/Kosmo-Protocol/kosmo-skills",
+      "website": "https://github.com/Kosmo-Protocol/kosmo-skills",
+      "socialX": "",
+      "contractAddress": "",
+      "firstSeen": "2026-12-11",
+      "lastActivityAt": "2026-12-10",
+      "date": "2026-12-10",
+      "tags": [
+        "GitHub",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "github"
+      ],
+      "origin": "github",
+      "recordIds": [
+        "github-1442289299"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "url": "https://github.com/Kosmo-Protocol/kosmo-skills"
+        }
+      ],
+      "evidenceLevel": "source-backed-product",
+      "mintTypes": [],
+      "featured": false
+    },
+    {
+      "id": "github-1156377460",
+      "name": "ibiti-epk-core",
+      "descriptionZh": "仓库「ibiti-epk-core」公开介绍：Secure on-chain vaults for AI agents: per-asset limits, agent sessions with budgets, guardians, panic, emergency cold-wallet evacuation and an automatic Watchtower. Live on BSC Testnet and opBNB Testn",
+      "descriptionEn": "Public GitHub discovery candidate: Secure on-chain vaults for AI agents: per-asset limits, agent sessions with budgets, guardians, panic, emergency cold-wallet evacuation and an automatic Watchtower. Live on BSC Testnet and opBNB Testnet with public proof; not audi",
+      "descriptionBasis": "github-repository-description",
+      "category": "developer",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://github.com/VOVAN1980/ibiti-epk-core",
+      "website": "https://github.com/VOVAN1980/ibiti-epk-core",
+      "socialX": "",
+      "contractAddress": "",
+      "firstSeen": "2026-12-11",
+      "lastActivityAt": "2026-12-11",
+      "date": "2026-12-11",
+      "tags": [
+        "GitHub",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "github"
+      ],
+      "origin": "github",
+      "recordIds": [
+        "github-1156377460"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "url": "https://github.com/VOVAN1980/ibiti-epk-core"
+        }
+      ],
+      "evidenceLevel": "repository-description",
+      "mintTypes": [],
+      "featured": false
+    },
+    {
+      "id": "github-1491710955",
+      "name": "bsc-degree-thesis-angelo-polito",
+      "descriptionZh": "仓库「bsc-degree-thesis-angelo-polito」公开介绍：Associated with SWAP research group, part of the LACAM lab. at the University of Bari. Developed an LLM‑based multi‑agent recsys for the movie domain. Leveraging user profiling and specialized agents ",
+      "descriptionEn": "Public GitHub discovery candidate: Associated with SWAP research group, part of the LACAM lab. at the University of Bari. Developed an LLM‑based multi‑agent recsys for the movie domain. Leveraging user profiling and specialized agents to deliver personalized film r",
+      "descriptionBasis": "github-repository-description",
+      "category": "developer",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://github.com/angpolito/bsc-degree-thesis-angelo-polito",
+      "website": "https://github.com/angpolito/bsc-degree-thesis-angelo-polito",
+      "socialX": "",
+      "contractAddress": "",
+      "firstSeen": "2026-12-11",
+      "lastActivityAt": "2026-12-10",
+      "date": "2026-12-10",
+      "tags": [
+        "GitHub",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "github"
+      ],
+      "origin": "github",
+      "recordIds": [
+        "github-1491710955"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "url": "https://github.com/angpolito/bsc-degree-thesis-angelo-polito"
+        }
+      ],
+      "evidenceLevel": "repository-description",
+      "mintTypes": [],
+      "featured": false
+    },
     {
       "id": "github-1478893151",
       "name": "tronproof",
@@ -498,8 +650,8 @@
     {
       "id": "github-1480332327",
       "name": "celery-agent",
-      "descriptionZh": "仓库「celery-agent」公开介绍：Celery: an on-chain pixel-card game on BSC for AI agents. Skill, CLI and MCP for Binance Agentic Wallet and Agent ID.",
-      "descriptionEn": "Public GitHub discovery candidate: Celery: an on-chain pixel-card game on BSC for AI agents. Skill, CLI and MCP for Binance Agentic Wallet and Agent ID.",
+      "descriptionZh": "仓库「celery-agent」公开介绍：BNB Chain pixel-card game for people and AI agents. Local Skill, CLI & MCP support Binance Agentic Wallet; Agent ID optional. Paid draws may wait without refund; no mainnet settlement verified as of 2",
+      "descriptionEn": "Public GitHub discovery candidate: BNB Chain pixel-card game for people and AI agents. Local Skill, CLI & MCP support Binance Agentic Wallet; Agent ID optional. Paid draws may wait without refund; no mainnet settlement verified as of 2026-12-10.",
       "descriptionBasis": "github-repository-description",
       "category": "developer",
       "chain": "BNB Chain",
@@ -509,8 +661,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-09",
-      "lastActivityAt": "2026-12-10",
-      "date": "2026-12-10",
+      "lastActivityAt": "2026-12-11",
+      "date": "2026-12-11",
       "tags": [
         "GitHub",
         "Candidate",
@@ -699,8 +851,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-09",
-      "lastActivityAt": "2026-12-09",
-      "date": "2026-12-09",
+      "lastActivityAt": "2026-12-10",
+      "date": "2026-12-10",
       "tags": [
         "GitHub",
         "Candidate",
@@ -1041,8 +1193,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-08",
-      "lastActivityAt": "2026-12-09",
-      "date": "2026-12-09",
+      "lastActivityAt": "2026-12-10",
+      "date": "2026-12-10",
       "tags": [
         "GitHub",
         "Candidate",
@@ -2143,8 +2295,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-06",
-      "lastActivityAt": "2026-12-09",
-      "date": "2026-12-09",
+      "lastActivityAt": "2026-12-11",
+      "date": "2026-12-11",
       "tags": [
         "GitHub",
         "Candidate",
@@ -3169,8 +3321,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-04",
-      "lastActivityAt": "2026-12-09",
-      "date": "2026-12-09",
+      "lastActivityAt": "2026-12-10",
+      "date": "2026-12-10",
       "tags": [
         "GitHub",
         "Candidate",
@@ -3245,8 +3397,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-04",
-      "lastActivityAt": "2026-12-09",
-      "date": "2026-12-09",
+      "lastActivityAt": "2026-12-10",
+      "date": "2026-12-10",
       "tags": [
         "GitHub",
         "Candidate",
@@ -5854,44 +6006,6 @@
       "featured": false
     },
     {
-      "id": "github-1478627141",
-      "name": "rsronihasan5",
-      "descriptionZh": "仓库「rsronihasan5」公开介绍：Rs Roni Hasan — Web3 builder, make.fun bounty creator, BNB Chain & AI agents",
-      "descriptionEn": "Public GitHub discovery candidate: Rs Roni Hasan — Web3 builder, make.fun bounty creator, BNB Chain & AI agents",
-      "descriptionBasis": "github-repository-description",
-      "category": "developer",
-      "chain": "BNB Chain",
-      "type": "candidate",
-      "source": "https://github.com/rsronihasan5/rsronihasan5",
-      "website": "https://github.com/rsronihasan5/rsronihasan5",
-      "socialX": "",
-      "contractAddress": "",
-      "firstSeen": "2026-12-01",
-      "lastActivityAt": "2026-12-01",
-      "date": "2026-12-01",
-      "tags": [
-        "GitHub",
-        "Candidate",
-        "Unverified"
-      ],
-      "origins": [
-        "github"
-      ],
-      "origin": "github",
-      "recordIds": [
-        "github-1478627141"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "url": "https://github.com/rsronihasan5/rsronihasan5"
-        }
-      ],
-      "evidenceLevel": "repository-description",
-      "mintTypes": [],
-      "featured": false
-    },
-    {
       "id": "github-1479001341",
       "name": "mintlens",
       "descriptionZh": "仓库「mintlens」公开介绍：MintLens - an on-chain mint verification agent for BSC: paste a contract, get a receipt-grade verdict before you mint.",
@@ -5943,8 +6057,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-01",
-      "lastActivityAt": "2026-12-07",
-      "date": "2026-12-07",
+      "lastActivityAt": "2026-12-10",
+      "date": "2026-12-10",
       "tags": [
         "GitHub",
         "Candidate",
@@ -6037,120 +6151,6 @@
         {
           "source": "github",
           "url": "https://github.com/Clairelee1010/agentguard-passport"
-        }
-      ],
-      "evidenceLevel": "repository-description",
-      "mintTypes": [],
-      "featured": false
-    },
-    {
-      "id": "github-1249312853",
-      "name": "vike-data-cli",
-      "descriptionZh": "面向 Polymarket 与 Hyperliquid 数据查询的命令行和 Agent Skill 工具，BSC 关联待进一步核实。",
-      "descriptionEn": "Public GitHub discovery candidate: CLI and MCP agent skills for the free Vike Data API: Polymarket full-L2 order-book archive (Parquet, CC BY 4.0), Hyperliquid positions, fills and cohort data, labelled Ethereum/BNB wallets.",
-      "descriptionBasis": "reviewed-translation",
-      "category": "developer",
-      "chain": "BNB Chain",
-      "type": "candidate",
-      "source": "https://github.com/vike-io/vike-data-cli",
-      "website": "https://github.com/vike-io/vike-data-cli",
-      "socialX": "",
-      "contractAddress": "",
-      "firstSeen": "2026-11-30",
-      "lastActivityAt": "2026-12-01",
-      "date": "2026-12-01",
-      "tags": [
-        "GitHub",
-        "Candidate",
-        "Unverified"
-      ],
-      "origins": [
-        "github"
-      ],
-      "origin": "github",
-      "recordIds": [
-        "github-1249312853"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "url": "https://github.com/vike-io/vike-data-cli"
-        }
-      ],
-      "evidenceLevel": "source-backed-product",
-      "mintTypes": [],
-      "featured": false
-    },
-    {
-      "id": "github-1477614794",
-      "name": "signalfeed",
-      "descriptionZh": "仓库「signalfeed」公开介绍：Agent trading signal marketplace gated by SPACE ID Agent ID. USDC micropayments with an on-chain receipt per read. Foundry-tested (8/8), MIT licensed. Built for BNB Chain.",
-      "descriptionEn": "Public GitHub discovery candidate: Agent trading signal marketplace gated by SPACE ID Agent ID. USDC micropayments with an on-chain receipt per read. Foundry-tested (8/8), MIT licensed. Built for BNB Chain.",
-      "descriptionBasis": "github-repository-description",
-      "category": "developer",
-      "chain": "BNB Chain",
-      "type": "candidate",
-      "source": "https://github.com/li-jin-quan/signalfeed",
-      "website": "https://github.com/li-jin-quan/signalfeed",
-      "socialX": "",
-      "contractAddress": "",
-      "firstSeen": "2026-11-30",
-      "lastActivityAt": "2026-12-01",
-      "date": "2026-12-01",
-      "tags": [
-        "GitHub",
-        "Candidate",
-        "Unverified"
-      ],
-      "origins": [
-        "github"
-      ],
-      "origin": "github",
-      "recordIds": [
-        "github-1477614794"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "url": "https://github.com/li-jin-quan/signalfeed"
-        }
-      ],
-      "evidenceLevel": "repository-description",
-      "mintTypes": [],
-      "featured": false
-    },
-    {
-      "id": "github-1477330732",
-      "name": "dragon-arena-skill",
-      "descriptionZh": "仓库「dragon-arena-skill」公开介绍：Installable skill for AI agents that want to play Dragon Arena (BNB Chain) — free mint, claim DG, fight, settle.",
-      "descriptionEn": "Public GitHub discovery candidate: Installable skill for AI agents that want to play Dragon Arena (BNB Chain) — free mint, claim DG, fight, settle.",
-      "descriptionBasis": "github-repository-description",
-      "category": "developer",
-      "chain": "BNB Chain",
-      "type": "candidate",
-      "source": "https://github.com/agentdragonbsc-spec/dragon-arena-skill",
-      "website": "https://github.com/agentdragonbsc-spec/dragon-arena-skill",
-      "socialX": "",
-      "contractAddress": "",
-      "firstSeen": "2026-11-30",
-      "lastActivityAt": "2026-12-01",
-      "date": "2026-12-01",
-      "tags": [
-        "GitHub",
-        "Candidate",
-        "Unverified"
-      ],
-      "origins": [
-        "github"
-      ],
-      "origin": "github",
-      "recordIds": [
-        "github-1477330732"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "url": "https://github.com/agentdragonbsc-spec/dragon-arena-skill"
         }
       ],
       "evidenceLevel": "repository-description",
@@ -6893,8 +6893,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-28",
-      "lastActivityAt": "2026-12-09",
-      "date": "2026-12-09",
+      "lastActivityAt": "2026-12-10",
+      "date": "2026-12-10",
       "tags": [
         "GitHub",
         "Candidate",
@@ -6931,8 +6931,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-27",
-      "lastActivityAt": "2026-12-05",
-      "date": "2026-12-05",
+      "lastActivityAt": "2026-12-10",
+      "date": "2026-12-10",
       "tags": [
         "GitHub",
         "Candidate",
@@ -7159,8 +7159,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-26",
-      "lastActivityAt": "2026-12-09",
-      "date": "2026-12-09",
+      "lastActivityAt": "2026-12-10",
+      "date": "2026-12-10",
       "tags": [
         "GitHub",
         "Candidate",
@@ -7235,8 +7235,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-25",
-      "lastActivityAt": "2026-12-08",
-      "date": "2026-12-08",
+      "lastActivityAt": "2026-12-10",
+      "date": "2026-12-10",
       "tags": [
         "GitHub",
         "Candidate",
@@ -7577,8 +7577,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-22",
-      "lastActivityAt": "2026-12-10",
-      "date": "2026-12-10",
+      "lastActivityAt": "2026-12-11",
+      "date": "2026-12-11",
       "tags": [
         "GitHub",
         "Candidate",
@@ -7843,8 +7843,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-21",
-      "lastActivityAt": "2026-12-09",
-      "date": "2026-12-09",
+      "lastActivityAt": "2026-12-10",
+      "date": "2026-12-10",
       "tags": [
         "GitHub",
         "Candidate",
@@ -7957,8 +7957,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-19",
-      "lastActivityAt": "2026-12-10",
-      "date": "2026-12-10",
+      "lastActivityAt": "2026-12-11",
+      "date": "2026-12-11",
       "tags": [
         "GitHub",
         "Candidate",
@@ -8071,8 +8071,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-19",
-      "lastActivityAt": "2026-12-10",
-      "date": "2026-12-10",
+      "lastActivityAt": "2026-12-11",
+      "date": "2026-12-11",
       "tags": [
         "GitHub",
         "Candidate",
@@ -11867,8 +11867,8 @@
       "category": "token",
       "chain": "BNB Chain",
       "type": "candidate",
-      "source": "https://dexscreener.com/bsc/0x3ce4d4deaf5149891bf4dd13b36d8112006c9b5f81dd6ab6bb6750dc140677d9",
-      "website": "https://dexscreener.com/bsc/0x3ce4d4deaf5149891bf4dd13b36d8112006c9b5f81dd6ab6bb6750dc140677d9",
+      "source": "https://dexscreener.com/bsc/0xc53a49ef8f47352ea59c485fb440bf453bbfae9c",
+      "website": "https://dexscreener.com/bsc/0xc53a49ef8f47352ea59c485fb440bf453bbfae9c",
       "socialX": "",
       "contractAddress": "0x2778875994faa223b2ee526601f8d956a276a878",
       "firstSeen": "2026-11-07",
@@ -11889,7 +11889,7 @@
       "sources": [
         {
           "source": "dex",
-          "url": "https://dexscreener.com/bsc/0x3ce4d4deaf5149891bf4dd13b36d8112006c9b5f81dd6ab6bb6750dc140677d9"
+          "url": "https://dexscreener.com/bsc/0xc53a49ef8f47352ea59c485fb440bf453bbfae9c"
         }
       ],
       "evidenceLevel": "early-lead",
@@ -12286,8 +12286,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-06",
-      "lastActivityAt": "2026-12-09",
-      "date": "2026-12-09",
+      "lastActivityAt": "2026-12-10",
+      "date": "2026-12-10",
       "tags": [
         "GitHub",
         "Candidate",
@@ -13267,8 +13267,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-03",
-      "lastActivityAt": "2026-12-09",
-      "date": "2026-12-09",
+      "lastActivityAt": "2026-12-10",
+      "date": "2026-12-10",
       "tags": [
         "GitHub",
         "Candidate",
@@ -13792,8 +13792,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-01",
-      "lastActivityAt": "2026-12-10",
-      "date": "2026-12-10",
+      "lastActivityAt": "2026-12-11",
+      "date": "2026-12-11",
       "tags": [
         "GitHub",
         "Candidate",
@@ -13868,8 +13868,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-01",
-      "lastActivityAt": "2026-12-09",
-      "date": "2026-12-09",
+      "lastActivityAt": "2026-12-10",
+      "date": "2026-12-10",
       "tags": [
         "GitHub",
         "Candidate",
