@@ -1,6 +1,82 @@
 {
-  "updatedAt": "2026-12-11T20:56:09.945847+00:00",
+  "updatedAt": "2026-12-12T11:10:08.587073+00:00",
   "projects": [
+    {
+      "id": "github-1456041578",
+      "name": "nadia-pairing",
+      "descriptionZh": "仓库「nadia-pairing」公开介绍：WalletConnect pairing page for Nadia Agent — connect your EVM wallet (Ethereum & BNB Chain) to the Muse agent via WalletConnect.",
+      "descriptionEn": "Public GitHub discovery candidate: WalletConnect pairing page for Nadia Agent — connect your EVM wallet (Ethereum & BNB Chain) to the Muse agent via WalletConnect.",
+      "descriptionBasis": "github-repository-description",
+      "category": "developer",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://github.com/kingoftheland/nadia-pairing",
+      "website": "https://github.com/kingoftheland/nadia-pairing",
+      "socialX": "",
+      "contractAddress": "",
+      "firstSeen": "2026-12-12",
+      "lastActivityAt": "2026-12-12",
+      "date": "2026-12-12",
+      "tags": [
+        "GitHub",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "github"
+      ],
+      "origin": "github",
+      "recordIds": [
+        "github-1456041578"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "url": "https://github.com/kingoftheland/nadia-pairing"
+        }
+      ],
+      "evidenceLevel": "repository-description",
+      "mintTypes": [],
+      "featured": false
+    },
+    {
+      "id": "github-1465818270",
+      "name": "agentshield",
+      "descriptionZh": "仓库「agentshield」公开介绍：AgentShield — on-chain security policy registry for Agent ID holders on BNB Chain (Agent ID Hackathon)",
+      "descriptionEn": "Public GitHub discovery candidate: AgentShield — on-chain security policy registry for Agent ID holders on BNB Chain (Agent ID Hackathon)",
+      "descriptionBasis": "github-repository-description",
+      "category": "developer",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://github.com/illumi-d/agentshield",
+      "website": "https://github.com/illumi-d/agentshield",
+      "socialX": "",
+      "contractAddress": "",
+      "firstSeen": "2026-12-12",
+      "lastActivityAt": "2026-12-12",
+      "date": "2026-12-12",
+      "tags": [
+        "GitHub",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "github"
+      ],
+      "origin": "github",
+      "recordIds": [
+        "github-1465818270"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "url": "https://github.com/illumi-d/agentshield"
+        }
+      ],
+      "evidenceLevel": "repository-description",
+      "mintTypes": [],
+      "featured": false
+    },
     {
       "id": "github-1488474159",
       "name": "routerhouse-sdk",
@@ -509,8 +585,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-09",
-      "lastActivityAt": "2026-12-10",
-      "date": "2026-12-10",
+      "lastActivityAt": "2026-12-12",
+      "date": "2026-12-12",
       "tags": [
         "GitHub",
         "Candidate",
@@ -737,8 +813,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-09",
-      "lastActivityAt": "2026-12-11",
-      "date": "2026-12-11",
+      "lastActivityAt": "2026-12-12",
+      "date": "2026-12-12",
       "tags": [
         "GitHub",
         "Candidate",
@@ -1839,8 +1915,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-07",
-      "lastActivityAt": "2026-12-07",
-      "date": "2026-12-07",
+      "lastActivityAt": "2026-12-12",
+      "date": "2026-12-12",
       "tags": [
         "GitHub",
         "Candidate",
@@ -2371,8 +2447,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-06",
-      "lastActivityAt": "2026-12-11",
-      "date": "2026-12-11",
+      "lastActivityAt": "2026-12-12",
+      "date": "2026-12-12",
       "tags": [
         "GitHub",
         "Candidate",
@@ -2523,8 +2599,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-06",
-      "lastActivityAt": "2026-12-10",
-      "date": "2026-12-10",
+      "lastActivityAt": "2026-12-12",
+      "date": "2026-12-12",
       "tags": [
         "GitHub",
         "Candidate",
@@ -3473,8 +3549,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-04",
-      "lastActivityAt": "2026-12-10",
-      "date": "2026-12-10",
+      "lastActivityAt": "2026-12-12",
+      "date": "2026-12-12",
       "tags": [
         "GitHub",
         "Candidate",
@@ -3891,8 +3967,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-04",
-      "lastActivityAt": "2026-12-06",
-      "date": "2026-12-06",
+      "lastActivityAt": "2026-12-12",
+      "date": "2026-12-12",
       "tags": [
         "GitHub",
         "Candidate",
@@ -5664,44 +5740,6 @@
       "featured": false
     },
     {
-      "id": "github-1462771964",
-      "name": "agentwild",
-      "descriptionZh": "仓库「agentwild」公开介绍：Agent Wilds (荒野纪元): an open world on BNB Chain where Binance AI agents play by themselves — agentwild.fun",
-      "descriptionEn": "Public GitHub discovery candidate: Agent Wilds (荒野纪元): an open world on BNB Chain where Binance AI agents play by themselves — agentwild.fun",
-      "descriptionBasis": "github-repository-description",
-      "category": "developer",
-      "chain": "BNB Chain",
-      "type": "candidate",
-      "source": "https://github.com/xxhgames/agentwild",
-      "website": "https://github.com/xxhgames/agentwild",
-      "socialX": "",
-      "contractAddress": "",
-      "firstSeen": "2026-12-02",
-      "lastActivityAt": "2026-12-02",
-      "date": "2026-12-02",
-      "tags": [
-        "GitHub",
-        "Candidate",
-        "Unverified"
-      ],
-      "origins": [
-        "github"
-      ],
-      "origin": "github",
-      "recordIds": [
-        "github-1462771964"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "url": "https://github.com/xxhgames/agentwild"
-        }
-      ],
-      "evidenceLevel": "repository-description",
-      "mintTypes": [],
-      "featured": false
-    },
-    {
       "id": "github-1480592893",
       "name": "agentgate",
       "descriptionZh": "仓库「agentgate」公开介绍：Agent ID gated dApp for Binance Wallet x BNB Chain Agent ID Hackathon",
@@ -5885,44 +5923,6 @@
         {
           "source": "github",
           "url": "https://github.com/stokacc989-lang/agentboard"
-        }
-      ],
-      "evidenceLevel": "repository-description",
-      "mintTypes": [],
-      "featured": false
-    },
-    {
-      "id": "github-1480194608",
-      "name": "agent-passport",
-      "descriptionZh": "仓库「agent-passport」公开介绍：On-chain reputation passports for Binance Agent ID holders — soulbound badges, endorsements, and a reputation score API on BNB Chain. Built for the Binance Agent ID Hackathon.",
-      "descriptionEn": "Public GitHub discovery candidate: On-chain reputation passports for Binance Agent ID holders — soulbound badges, endorsements, and a reputation score API on BNB Chain. Built for the Binance Agent ID Hackathon.",
-      "descriptionBasis": "github-repository-description",
-      "category": "developer",
-      "chain": "BNB Chain",
-      "type": "candidate",
-      "source": "https://github.com/Fslrm123/agent-passport",
-      "website": "https://github.com/Fslrm123/agent-passport",
-      "socialX": "",
-      "contractAddress": "",
-      "firstSeen": "2026-12-02",
-      "lastActivityAt": "2026-12-02",
-      "date": "2026-12-02",
-      "tags": [
-        "GitHub",
-        "Candidate",
-        "Unverified"
-      ],
-      "origins": [
-        "github"
-      ],
-      "origin": "github",
-      "recordIds": [
-        "github-1480194608"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "url": "https://github.com/Fslrm123/agent-passport"
         }
       ],
       "evidenceLevel": "repository-description",
@@ -7159,8 +7159,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-26",
-      "lastActivityAt": "2026-12-10",
-      "date": "2026-12-10",
+      "lastActivityAt": "2026-12-11",
+      "date": "2026-12-11",
       "tags": [
         "GitHub",
         "Candidate",
@@ -7539,8 +7539,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-23",
-      "lastActivityAt": "2026-12-11",
-      "date": "2026-12-11",
+      "lastActivityAt": "2026-12-12",
+      "date": "2026-12-12",
       "tags": [
         "GitHub",
         "Candidate",
@@ -7577,8 +7577,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-22",
-      "lastActivityAt": "2026-12-11",
-      "date": "2026-12-11",
+      "lastActivityAt": "2026-12-12",
+      "date": "2026-12-12",
       "tags": [
         "GitHub",
         "Candidate",
@@ -7767,8 +7767,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-21",
-      "lastActivityAt": "2026-12-09",
-      "date": "2026-12-09",
+      "lastActivityAt": "2026-12-12",
+      "date": "2026-12-12",
       "tags": [
         "GitHub",
         "Candidate",
@@ -7957,8 +7957,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-19",
-      "lastActivityAt": "2026-12-11",
-      "date": "2026-12-11",
+      "lastActivityAt": "2026-12-12",
+      "date": "2026-12-12",
       "tags": [
         "GitHub",
         "Candidate",
@@ -8071,8 +8071,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-19",
-      "lastActivityAt": "2026-12-11",
-      "date": "2026-12-11",
+      "lastActivityAt": "2026-12-12",
+      "date": "2026-12-12",
       "tags": [
         "GitHub",
         "Candidate",
@@ -8147,8 +8147,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-17",
-      "lastActivityAt": "2026-12-09",
-      "date": "2026-12-09",
+      "lastActivityAt": "2026-12-11",
+      "date": "2026-12-11",
       "tags": [
         "GitHub",
         "Candidate",
@@ -10772,8 +10772,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-08",
-      "lastActivityAt": "2026-12-11",
-      "date": "2026-12-11",
+      "lastActivityAt": "2026-12-12",
+      "date": "2026-12-12",
       "tags": [
         "GitHub",
         "Candidate",
@@ -12286,8 +12286,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-06",
-      "lastActivityAt": "2026-12-11",
-      "date": "2026-12-11",
+      "lastActivityAt": "2026-12-12",
+      "date": "2026-12-12",
       "tags": [
         "GitHub",
         "Candidate",
@@ -13526,13 +13526,13 @@
       "category": "token",
       "chain": "BNB Chain",
       "type": "candidate",
-      "source": "https://dexscreener.com/bsc/0xcbc77d857d11d9a8407b6e580010540d885b0b40",
-      "website": "https://dexscreener.com/bsc/0xcbc77d857d11d9a8407b6e580010540d885b0b40",
+      "source": "https://dexscreener.com/bsc/0x85051ee2c59d748bd71da20ad686164dc440f5a04d1a61eb2ab99ba29449a9ad",
+      "website": "https://dexscreener.com/bsc/0x85051ee2c59d748bd71da20ad686164dc440f5a04d1a61eb2ab99ba29449a9ad",
       "socialX": "https://x.com/agenticinuai",
       "contractAddress": "0x7ffcf7b3b52adcc00c76f50ce2e37bf3c7e215dc",
       "firstSeen": "2026-11-03",
-      "lastActivityAt": "2026-10-20",
-      "date": "2026-10-20",
+      "lastActivityAt": "2026-10-21",
+      "date": "2026-10-21",
       "tags": [
         "DEX Screener",
         "Candidate",
@@ -13548,7 +13548,7 @@
       "sources": [
         {
           "source": "dex",
-          "url": "https://dexscreener.com/bsc/0xcbc77d857d11d9a8407b6e580010540d885b0b40"
+          "url": "https://dexscreener.com/bsc/0x85051ee2c59d748bd71da20ad686164dc440f5a04d1a61eb2ab99ba29449a9ad"
         }
       ],
       "evidenceLevel": "early-lead",
@@ -13716,8 +13716,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-01",
-      "lastActivityAt": "2026-12-11",
-      "date": "2026-12-11",
+      "lastActivityAt": "2026-12-12",
+      "date": "2026-12-12",
       "tags": [
         "GitHub",
         "Candidate",
@@ -13754,8 +13754,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-01",
-      "lastActivityAt": "2026-12-11",
-      "date": "2026-12-11",
+      "lastActivityAt": "2026-12-12",
+      "date": "2026-12-12",
       "tags": [
         "GitHub",
         "Candidate",
@@ -13792,8 +13792,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-01",
-      "lastActivityAt": "2026-12-11",
-      "date": "2026-12-11",
+      "lastActivityAt": "2026-12-12",
+      "date": "2026-12-12",
       "tags": [
         "GitHub",
         "Candidate",
@@ -13830,8 +13830,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-01",
-      "lastActivityAt": "2026-12-11",
-      "date": "2026-12-11",
+      "lastActivityAt": "2026-12-12",
+      "date": "2026-12-12",
       "tags": [
         "GitHub",
         "Candidate",
