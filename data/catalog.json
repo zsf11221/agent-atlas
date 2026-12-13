@@ -1,6 +1,82 @@
 {
-  "updatedAt": "2026-12-12T11:10:08.587073+00:00",
+  "updatedAt": "2026-12-13T02:57:28.653449+00:00",
   "projects": [
+    {
+      "id": "github-1493899719",
+      "name": "skverity-x402-compliance",
+      "descriptionZh": "仓库「skverity-x402-compliance」公开介绍：SKVerity v3.4.2 — Multi-Chain Stablecoin Wire-Preflight (TRON TRC-20 USDT, Ethereum L1, BNB Chain, Base), OFAC/KYB Gatekeeper, ERC-8004 (#1234430) & x402 v2 OpenAPI/Bazaar Schemas + Node/Python Agent ",
+      "descriptionEn": "Public GitHub discovery candidate: SKVerity v3.4.2 — Multi-Chain Stablecoin Wire-Preflight (TRON TRC-20 USDT, Ethereum L1, BNB Chain, Base), OFAC/KYB Gatekeeper, ERC-8004 (#1234430) & x402 v2 OpenAPI/Bazaar Schemas + Node/Python Agent SDKs.",
+      "descriptionBasis": "github-repository-description",
+      "category": "developer",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://github.com/Stayfinmatch/skverity-x402-compliance",
+      "website": "https://github.com/Stayfinmatch/skverity-x402-compliance",
+      "socialX": "",
+      "contractAddress": "",
+      "firstSeen": "2026-12-13",
+      "lastActivityAt": "2026-12-12",
+      "date": "2026-12-12",
+      "tags": [
+        "GitHub",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "github"
+      ],
+      "origin": "github",
+      "recordIds": [
+        "github-1493899719"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "url": "https://github.com/Stayfinmatch/skverity-x402-compliance"
+        }
+      ],
+      "evidenceLevel": "repository-description",
+      "mintTypes": [],
+      "featured": false
+    },
+    {
+      "id": "github-1026813430",
+      "name": "aiochainscan",
+      "descriptionZh": "面向 Python 与 AI Agent 的异步区块链浏览器客户端，支持 Etherscan、Blockscout 等多个服务。",
+      "descriptionEn": "Public GitHub discovery candidate: Async multi-provider blockchain explorer client for Python & AI agents — Etherscan, Blockscout, NodeReal (BSC) and more",
+      "descriptionBasis": "reviewed-translation",
+      "category": "developer",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://github.com/VaitaR/aiochainscan",
+      "website": "https://github.com/VaitaR/aiochainscan",
+      "socialX": "",
+      "contractAddress": "",
+      "firstSeen": "2026-12-13",
+      "lastActivityAt": "2026-12-12",
+      "date": "2026-12-12",
+      "tags": [
+        "GitHub",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "github"
+      ],
+      "origin": "github",
+      "recordIds": [
+        "github-1026813430"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "url": "https://github.com/VaitaR/aiochainscan"
+        }
+      ],
+      "evidenceLevel": "source-backed-product",
+      "mintTypes": [],
+      "featured": false
+    },
     {
       "id": "github-1456041578",
       "name": "nadia-pairing",
@@ -509,8 +585,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-09",
-      "lastActivityAt": "2026-12-09",
-      "date": "2026-12-09",
+      "lastActivityAt": "2026-12-13",
+      "date": "2026-12-13",
       "tags": [
         "GitHub",
         "Candidate",
@@ -813,8 +889,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-09",
-      "lastActivityAt": "2026-12-12",
-      "date": "2026-12-12",
+      "lastActivityAt": "2026-12-13",
+      "date": "2026-12-13",
       "tags": [
         "GitHub",
         "Candidate",
@@ -1763,8 +1839,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-07",
-      "lastActivityAt": "2026-12-10",
-      "date": "2026-12-10",
+      "lastActivityAt": "2026-12-13",
+      "date": "2026-12-13",
       "tags": [
         "GitHub",
         "Candidate",
@@ -2447,8 +2523,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-06",
-      "lastActivityAt": "2026-12-12",
-      "date": "2026-12-12",
+      "lastActivityAt": "2026-12-13",
+      "date": "2026-12-13",
       "tags": [
         "GitHub",
         "Candidate",
@@ -3473,8 +3549,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-04",
-      "lastActivityAt": "2026-12-11",
-      "date": "2026-12-11",
+      "lastActivityAt": "2026-12-12",
+      "date": "2026-12-12",
       "tags": [
         "GitHub",
         "Candidate",
@@ -5740,44 +5816,6 @@
       "featured": false
     },
     {
-      "id": "github-1480592893",
-      "name": "agentgate",
-      "descriptionZh": "仓库「agentgate」公开介绍：Agent ID gated dApp for Binance Wallet x BNB Chain Agent ID Hackathon",
-      "descriptionEn": "Public GitHub discovery candidate: Agent ID gated dApp for Binance Wallet x BNB Chain Agent ID Hackathon",
-      "descriptionBasis": "github-repository-description",
-      "category": "developer",
-      "chain": "BNB Chain",
-      "type": "candidate",
-      "source": "https://github.com/akwesalem-sk/agentgate",
-      "website": "https://github.com/akwesalem-sk/agentgate",
-      "socialX": "",
-      "contractAddress": "",
-      "firstSeen": "2026-12-02",
-      "lastActivityAt": "2026-12-02",
-      "date": "2026-12-02",
-      "tags": [
-        "GitHub",
-        "Candidate",
-        "Unverified"
-      ],
-      "origins": [
-        "github"
-      ],
-      "origin": "github",
-      "recordIds": [
-        "github-1480592893"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "url": "https://github.com/akwesalem-sk/agentgate"
-        }
-      ],
-      "evidenceLevel": "repository-description",
-      "mintTypes": [],
-      "featured": false
-    },
-    {
       "id": "github-1480957443",
       "name": "agentduel-web",
       "descriptionZh": "仓库「agentduel-web」公开介绍：AgentDuel web app: 1v1 duels for Agent ID holders on BNB Chain",
@@ -5809,44 +5847,6 @@
         {
           "source": "github",
           "url": "https://github.com/DaveTech2/agentduel-web"
-        }
-      ],
-      "evidenceLevel": "repository-description",
-      "mintTypes": [],
-      "featured": false
-    },
-    {
-      "id": "github-1480525692",
-      "name": "agentcapsule",
-      "descriptionZh": "仓库「agentcapsule」公开介绍：AgentCapsule — Time Capsules for Binance Agent ID holders (BNB Chain)",
-      "descriptionEn": "Public GitHub discovery candidate: AgentCapsule — Time Capsules for Binance Agent ID holders (BNB Chain)",
-      "descriptionBasis": "github-repository-description",
-      "category": "developer",
-      "chain": "BNB Chain",
-      "type": "candidate",
-      "source": "https://github.com/dargo007/agentcapsule",
-      "website": "https://github.com/dargo007/agentcapsule",
-      "socialX": "",
-      "contractAddress": "",
-      "firstSeen": "2026-12-02",
-      "lastActivityAt": "2026-12-02",
-      "date": "2026-12-02",
-      "tags": [
-        "GitHub",
-        "Candidate",
-        "Unverified"
-      ],
-      "origins": [
-        "github"
-      ],
-      "origin": "github",
-      "recordIds": [
-        "github-1480525692"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "url": "https://github.com/dargo007/agentcapsule"
         }
       ],
       "evidenceLevel": "repository-description",
@@ -7159,8 +7159,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-26",
-      "lastActivityAt": "2026-12-11",
-      "date": "2026-12-11",
+      "lastActivityAt": "2026-12-12",
+      "date": "2026-12-12",
       "tags": [
         "GitHub",
         "Candidate",
@@ -7577,8 +7577,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-22",
-      "lastActivityAt": "2026-12-12",
-      "date": "2026-12-12",
+      "lastActivityAt": "2026-12-13",
+      "date": "2026-12-13",
       "tags": [
         "GitHub",
         "Candidate",
@@ -7843,8 +7843,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-21",
-      "lastActivityAt": "2026-12-11",
-      "date": "2026-12-11",
+      "lastActivityAt": "2026-12-12",
+      "date": "2026-12-12",
       "tags": [
         "GitHub",
         "Candidate",
@@ -7957,8 +7957,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-19",
-      "lastActivityAt": "2026-12-12",
-      "date": "2026-12-12",
+      "lastActivityAt": "2026-12-13",
+      "date": "2026-12-13",
       "tags": [
         "GitHub",
         "Candidate",
@@ -8071,8 +8071,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-19",
-      "lastActivityAt": "2026-12-12",
-      "date": "2026-12-12",
+      "lastActivityAt": "2026-12-13",
+      "date": "2026-12-13",
       "tags": [
         "GitHub",
         "Candidate",
@@ -8109,8 +8109,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-18",
-      "lastActivityAt": "2026-12-11",
-      "date": "2026-12-11",
+      "lastActivityAt": "2026-12-12",
+      "date": "2026-12-12",
       "tags": [
         "GitHub",
         "Candidate",
@@ -13267,8 +13267,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-03",
-      "lastActivityAt": "2026-12-11",
-      "date": "2026-12-11",
+      "lastActivityAt": "2026-12-12",
+      "date": "2026-12-12",
       "tags": [
         "GitHub",
         "Candidate",
@@ -13792,8 +13792,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-01",
-      "lastActivityAt": "2026-12-12",
-      "date": "2026-12-12",
+      "lastActivityAt": "2026-12-13",
+      "date": "2026-12-13",
       "tags": [
         "GitHub",
         "Candidate",
@@ -13868,8 +13868,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-01",
-      "lastActivityAt": "2026-12-11",
-      "date": "2026-12-11",
+      "lastActivityAt": "2026-12-12",
+      "date": "2026-12-12",
       "tags": [
         "GitHub",
         "Candidate",
