@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T17:48:38.281108+00:00",
+  "updatedAt": "2026-12-14T07:57:42.390555+00:00",
   "methodology": "DEX Screener metadata + BNB Chain official source mentions. Candidate is NOT a verified Agent, free mint, endorsement, or safety audit. firstSeen is Atlas collection time, not a launch date.",
   "sources": {
     "profiles": {
@@ -16,15 +16,15 @@
     },
     "search-agentic": {
       "ok": true,
-      "qualified": 3
+      "qualified": 5
     },
     "bnbchain-official": {
       "ok": true,
       "qualified": 7
     }
   },
-  "newCount": 0,
-  "changedCount": 2,
+  "newCount": 1,
+  "changedCount": 1,
   "projects": [
     {
       "id": "bnb-official-mention-pieverse",
@@ -193,6 +193,34 @@
       "lastCheckedAt": "2026-11-16T11:23:46.943726+00:00",
       "discoverySource": "bnbchain-ecosystem-page",
       "verification": "official-mention-only"
+    },
+    {
+      "id": "dex-bsc-0x49a10119864bde6a2ce1c25e69eaaa3894494543",
+      "name": "Agentic",
+      "symbol": "AGENTIC",
+      "category": "token",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "stage": "unverified",
+      "source": "https://dexscreener.com/bsc/0xbb9414a6b8881ec040f9abf7faae5e4bdb027f7c",
+      "website": "https://dexscreener.com/bsc/0xbb9414a6b8881ec040f9abf7faae5e4bdb027f7c",
+      "socialX": "",
+      "contractAddress": "0x49A10119864BDe6a2Ce1c25E69eAAA3894494543",
+      "descriptionZh": "DEX Screener 发现的 BSC Agent 主题代币线索。项目的 AI Agent 功能及安全性未经独立核验。",
+      "descriptionEn": "BSC agent-themed token lead from DEX Screener. Agent functionality and safety have not been independently verified.",
+      "tags": [
+        "DEX Screener",
+        "Candidate",
+        "Unverified"
+      ],
+      "mint": "unknown",
+      "evidence": "DEX Screener public profile or pair metadata only; token listing does not establish an AI Agent product.",
+      "date": "2026-03-14",
+      "projectCreatedAt": "2026-03-14",
+      "firstSeen": "2026-12-14",
+      "lastCheckedAt": "2026-12-14T07:57:42.390555+00:00",
+      "discoverySource": "dexscreener-search-agentic",
+      "verification": "token-metadata-only"
     },
     {
       "id": "dex-bsc-0xf1de06ad57919ffe9589566bec1e80a5d46a15dc",
@@ -2918,7 +2946,7 @@
       "chain": "BNB Chain",
       "type": "candidate",
       "stage": "unverified",
-      "source": "https://dexscreener.com/bsc/0xe56041cddbb46db01c67b7a62684f428a04db8c6",
+      "source": "https://dexscreener.com/bsc/0xf62f1b4e7118890b4652ce8fa756012a8f9b2ae3",
       "website": "https://agcc.fun/",
       "socialX": "https://x.com/Agentic_coin",
       "contractAddress": "0x63dea5aCdbE1F27c968907D08610A5f0A0284bA6",
@@ -2934,7 +2962,7 @@
       "date": "2026-11-02",
       "projectCreatedAt": "2026-11-02",
       "firstSeen": "2026-11-03",
-      "lastCheckedAt": "2026-12-13T17:48:38.281108+00:00",
+      "lastCheckedAt": "2026-12-14T07:57:42.390555+00:00",
       "discoverySource": "dexscreener-search-agentic",
       "verification": "token-metadata-only"
     },

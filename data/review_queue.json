@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T17:48:40.382428+00:00",
+  "updatedAt": "2026-12-14T07:57:43.855374+00:00",
   "items": [
     {
       "id": "x-post-2121420724619575525",
@@ -1895,15 +1895,6 @@
       "source": "https://github.com/devynchi/standing"
     },
     {
-      "name": "makefun-agentquest-badge",
-      "reason": "same-name-different-identity-review",
-      "recordIds": [
-        "github-1482602083",
-        "github-1482641791"
-      ],
-      "source": "https://github.com/DadayXz-code/makefun-agentquest-badge"
-    },
-    {
       "name": "agentdrop",
       "reason": "same-name-different-identity-review",
       "recordIds": [
@@ -1911,6 +1902,15 @@
         "github-1487977853"
       ],
       "source": "https://github.com/CriZt89/agentdrop"
+    },
+    {
+      "name": "binance_agentic_bsc_operations",
+      "reason": "same-name-different-identity-review",
+      "recordIds": [
+        "github-1495414137",
+        "github-1495532485"
+      ],
+      "source": "https://github.com/blocktruthdao/binance_agentic_bsc_operations"
     },
     {
       "name": "Agentic X402",
@@ -1966,11 +1966,11 @@
       "reason": "same-name-different-identity-review",
       "recordIds": [
         "dex-bsc-0x248aeba76efcbd68da157629e6cc8bdc5037ffff",
+        "dex-bsc-0x49a10119864bde6a2ce1c25e69eaaa3894494543",
         "dex-bsc-0x5f09a25e71e6a243e3d99df4d4ceee66f1357777",
         "dex-bsc-0x98b9b24777d6adbb3af778a8cebe2a92feea7777",
         "dex-bsc-0xc61873307be142b3ef6afa2e13086c720bd57777",
-        "dex-bsc-0xc9f14ae3cc40716554f837800f92344c4c237777",
-        "dex-bsc-0xd52c2e672aadfeae66624e692c501659c7e67777"
+        "dex-bsc-0xc9f14ae3cc40716554f837800f92344c4c237777"
       ],
       "source": "https://dexscreener.com/bsc/0x248aeba76efcbd68da157629e6cc8bdc5037ffff:4meme"
     },

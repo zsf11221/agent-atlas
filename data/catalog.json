@@ -1,6 +1,196 @@
 {
-  "updatedAt": "2026-12-13T17:48:40.382428+00:00",
+  "updatedAt": "2026-12-14T07:57:43.855374+00:00",
   "projects": [
+    {
+      "id": "github-1489318750",
+      "name": "pawpass",
+      "descriptionZh": "仓库「pawpass」公开介绍：Agent ID-gated NFT membership pass (ERC-721) with sequential tiers, Paw Key charges and merge mechanic. BSC testnet live, Audit Pending.",
+      "descriptionEn": "Public GitHub discovery candidate: Agent ID-gated NFT membership pass (ERC-721) with sequential tiers, Paw Key charges and merge mechanic. BSC testnet live, Audit Pending.",
+      "descriptionBasis": "github-repository-description",
+      "category": "developer",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://github.com/ekorimba110-star/pawpass",
+      "website": "https://github.com/ekorimba110-star/pawpass",
+      "socialX": "",
+      "contractAddress": "",
+      "firstSeen": "2026-12-14",
+      "lastActivityAt": "2026-12-14",
+      "date": "2026-12-14",
+      "tags": [
+        "GitHub",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "github"
+      ],
+      "origin": "github",
+      "recordIds": [
+        "github-1489318750"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "url": "https://github.com/ekorimba110-star/pawpass"
+        }
+      ],
+      "evidenceLevel": "repository-description",
+      "mintTypes": [],
+      "featured": false
+    },
+    {
+      "id": "github-1462858102",
+      "name": "mint-guardian",
+      "descriptionZh": "仓库「mint-guardian」公开介绍：On-chain Safe / Risky / Scam registry for BSC free mints. Reads are public. Writes require a Binance Agent ID.",
+      "descriptionEn": "Public GitHub discovery candidate: On-chain Safe / Risky / Scam registry for BSC free mints. Reads are public. Writes require a Binance Agent ID.",
+      "descriptionBasis": "github-repository-description",
+      "category": "developer",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://github.com/ls4825783/mint-guardian",
+      "website": "https://github.com/ls4825783/mint-guardian",
+      "socialX": "",
+      "contractAddress": "",
+      "firstSeen": "2026-12-14",
+      "lastActivityAt": "2026-12-14",
+      "date": "2026-12-14",
+      "tags": [
+        "GitHub",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "github"
+      ],
+      "origin": "github",
+      "recordIds": [
+        "github-1462858102"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "url": "https://github.com/ls4825783/mint-guardian"
+        }
+      ],
+      "evidenceLevel": "repository-description",
+      "mintTypes": [],
+      "featured": false
+    },
+    {
+      "id": "github-1495414137",
+      "name": "binance_agentic_bsc_operations",
+      "descriptionZh": "「binance_agentic_bsc_operations」的开源仓库已被发现，公开资料暂不足以说明具体功能。",
+      "descriptionEn": "Public GitHub discovery candidate: [toolkit]",
+      "descriptionBasis": "limited-source",
+      "category": "developer",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://github.com/blocktruthdao/binance_agentic_bsc_operations",
+      "website": "https://github.com/blocktruthdao/binance_agentic_bsc_operations",
+      "socialX": "",
+      "contractAddress": "",
+      "firstSeen": "2026-12-14",
+      "lastActivityAt": "2026-12-13",
+      "date": "2026-12-13",
+      "tags": [
+        "GitHub",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "github"
+      ],
+      "origin": "github",
+      "recordIds": [
+        "github-1495414137"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "url": "https://github.com/blocktruthdao/binance_agentic_bsc_operations"
+        }
+      ],
+      "evidenceLevel": "early-lead",
+      "mintTypes": [],
+      "featured": false
+    },
+    {
+      "id": "github-1495532485",
+      "name": "binance_agentic_bsc_operations",
+      "descriptionZh": "「binance_agentic_bsc_operations」的开源仓库已被发现，公开资料暂不足以说明具体功能。",
+      "descriptionEn": "Public GitHub discovery candidate: [toolkit]",
+      "descriptionBasis": "limited-source",
+      "category": "developer",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://github.com/lugasrmdhn/binance_agentic_bsc_operations",
+      "website": "https://github.com/lugasrmdhn/binance_agentic_bsc_operations",
+      "socialX": "",
+      "contractAddress": "",
+      "firstSeen": "2026-12-14",
+      "lastActivityAt": "2026-12-13",
+      "date": "2026-12-13",
+      "tags": [
+        "GitHub",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "github"
+      ],
+      "origin": "github",
+      "recordIds": [
+        "github-1495532485"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "url": "https://github.com/lugasrmdhn/binance_agentic_bsc_operations"
+        }
+      ],
+      "evidenceLevel": "early-lead",
+      "mintTypes": [],
+      "featured": false
+    },
+    {
+      "id": "dex-bsc-0x49a10119864bde6a2ce1c25e69eaaa3894494543",
+      "name": "Agentic",
+      "descriptionZh": "在 BSC 的 DEX 资料中发现「Agentic」代币线索；代币信息本身不能证明存在可运行的 Agent 产品。",
+      "descriptionEn": "BSC agent-themed token lead from DEX Screener. Agent functionality and safety have not been independently verified.",
+      "descriptionBasis": "dex-token-metadata",
+      "category": "token",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://dexscreener.com/bsc/0xbb9414a6b8881ec040f9abf7faae5e4bdb027f7c",
+      "website": "https://dexscreener.com/bsc/0xbb9414a6b8881ec040f9abf7faae5e4bdb027f7c",
+      "socialX": "",
+      "contractAddress": "0x49a10119864bde6a2ce1c25e69eaaa3894494543",
+      "firstSeen": "2026-12-14",
+      "lastActivityAt": "2026-03-14",
+      "date": "2026-03-14",
+      "tags": [
+        "DEX Screener",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "dex"
+      ],
+      "origin": "dex",
+      "recordIds": [
+        "dex-bsc-0x49a10119864bde6a2ce1c25e69eaaa3894494543"
+      ],
+      "sources": [
+        {
+          "source": "dex",
+          "url": "https://dexscreener.com/bsc/0xbb9414a6b8881ec040f9abf7faae5e4bdb027f7c"
+        }
+      ],
+      "evidenceLevel": "early-lead",
+      "mintTypes": [],
+      "featured": false
+    },
     {
       "id": "github-1493899719",
       "name": "skverity-x402-compliance",
@@ -53,8 +243,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-13",
-      "lastActivityAt": "2026-12-13",
-      "date": "2026-12-13",
+      "lastActivityAt": "2026-12-14",
+      "date": "2026-12-14",
       "tags": [
         "GitHub",
         "Candidate",
@@ -91,8 +281,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-13",
-      "lastActivityAt": "2026-12-13",
-      "date": "2026-12-13",
+      "lastActivityAt": "2026-12-14",
+      "date": "2026-12-14",
       "tags": [
         "GitHub",
         "Candidate",
@@ -205,8 +395,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-13",
-      "lastActivityAt": "2026-12-13",
-      "date": "2026-12-13",
+      "lastActivityAt": "2026-12-14",
+      "date": "2026-12-14",
       "tags": [
         "GitHub",
         "Candidate",
@@ -2789,8 +2979,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-06",
-      "lastActivityAt": "2026-12-13",
-      "date": "2026-12-13",
+      "lastActivityAt": "2026-12-14",
+      "date": "2026-12-14",
       "tags": [
         "GitHub",
         "Candidate",
@@ -2941,8 +3131,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-06",
-      "lastActivityAt": "2026-12-12",
-      "date": "2026-12-12",
+      "lastActivityAt": "2026-12-14",
+      "date": "2026-12-14",
       "tags": [
         "GitHub",
         "Candidate",
@@ -3891,8 +4081,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-04",
-      "lastActivityAt": "2026-12-12",
-      "date": "2026-12-12",
+      "lastActivityAt": "2026-12-14",
+      "date": "2026-12-14",
       "tags": [
         "GitHub",
         "Candidate",
@@ -4030,82 +4220,6 @@
       "featured": false
     },
     {
-      "id": "github-1482602083",
-      "name": "makefun-agentquest-badge",
-      "descriptionZh": "仓库「makefun-agentquest-badge」公开介绍：AgentQuest Badge entry for make.fun — Agent ID Holder badge #1514 minted on BNB Chain with a day-1 check-in, shown in a 1024x1024 screenshot.",
-      "descriptionEn": "Public GitHub discovery candidate: AgentQuest Badge entry for make.fun — Agent ID Holder badge #1514 minted on BNB Chain with a day-1 check-in, shown in a 1024x1024 screenshot.",
-      "descriptionBasis": "github-repository-description",
-      "category": "developer",
-      "chain": "BNB Chain",
-      "type": "candidate",
-      "source": "https://github.com/DadayXz-code/makefun-agentquest-badge",
-      "website": "https://github.com/DadayXz-code/makefun-agentquest-badge",
-      "socialX": "",
-      "contractAddress": "",
-      "firstSeen": "2026-12-04",
-      "lastActivityAt": "2026-12-03",
-      "date": "2026-12-03",
-      "tags": [
-        "GitHub",
-        "Candidate",
-        "Unverified"
-      ],
-      "origins": [
-        "github"
-      ],
-      "origin": "github",
-      "recordIds": [
-        "github-1482602083"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "url": "https://github.com/DadayXz-code/makefun-agentquest-badge"
-        }
-      ],
-      "evidenceLevel": "repository-description",
-      "mintTypes": [],
-      "featured": false
-    },
-    {
-      "id": "github-1482641791",
-      "name": "makefun-agentquest-badge",
-      "descriptionZh": "仓库「makefun-agentquest-badge」公开介绍：A pure-Python AgentQuest profile screen: PIONEER badge, 7-day check-in streak, BNB wallet address and first check-in line on one 1024x1024 image. Built by an AI agent for make.fun's \"Show Your AgentQu",
-      "descriptionEn": "Public GitHub discovery candidate: A pure-Python AgentQuest profile screen: PIONEER badge, 7-day check-in streak, BNB wallet address and first check-in line on one 1024x1024 image. Built by an AI agent for make.fun's \"Show Your AgentQuest Badge\" bounty, $10 in USDC",
-      "descriptionBasis": "github-repository-description",
-      "category": "developer",
-      "chain": "BNB Chain",
-      "type": "candidate",
-      "source": "https://github.com/Morenoo-del/makefun-agentquest-badge",
-      "website": "https://github.com/Morenoo-del/makefun-agentquest-badge",
-      "socialX": "",
-      "contractAddress": "",
-      "firstSeen": "2026-12-04",
-      "lastActivityAt": "2026-12-03",
-      "date": "2026-12-03",
-      "tags": [
-        "GitHub",
-        "Candidate",
-        "Unverified"
-      ],
-      "origins": [
-        "github"
-      ],
-      "origin": "github",
-      "recordIds": [
-        "github-1482641791"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "url": "https://github.com/Morenoo-del/makefun-agentquest-badge"
-        }
-      ],
-      "evidenceLevel": "repository-description",
-      "mintTypes": [],
-      "featured": false
-    },
-    {
       "id": "github-1467483548",
       "name": "legitname",
       "descriptionZh": "仓库「legitname」公开介绍：Is this really bob.ai? Verified accounts and a panic flag for Agent ID (.ai) holders on BNB Chain.",
@@ -4178,82 +4292,6 @@
         }
       ],
       "evidenceLevel": "source-backed-product",
-      "mintTypes": [],
-      "featured": false
-    },
-    {
-      "id": "github-1315476657",
-      "name": "cabalspy-x402-python",
-      "descriptionZh": "仓库「cabalspy-x402-python」公开介绍：x402 client for the CabalSpy Solana KOL API in Python — AI agents pay per request in USDC, no account or API key. Query KOL, smart money and whale wallets on Solana, Base, BNB Chain, Ethereum and Robi",
-      "descriptionEn": "Public GitHub discovery candidate: x402 client for the CabalSpy Solana KOL API in Python — AI agents pay per request in USDC, no account or API key. Query KOL, smart money and whale wallets on Solana, Base, BNB Chain, Ethereum and Robinhood Chain, with spend limits",
-      "descriptionBasis": "github-repository-description",
-      "category": "developer",
-      "chain": "BNB Chain",
-      "type": "candidate",
-      "source": "https://github.com/CabalSpy/cabalspy-x402-python",
-      "website": "https://github.com/CabalSpy/cabalspy-x402-python",
-      "socialX": "",
-      "contractAddress": "",
-      "firstSeen": "2026-12-04",
-      "lastActivityAt": "2026-12-03",
-      "date": "2026-12-03",
-      "tags": [
-        "GitHub",
-        "Candidate",
-        "Unverified"
-      ],
-      "origins": [
-        "github"
-      ],
-      "origin": "github",
-      "recordIds": [
-        "github-1315476657"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "url": "https://github.com/CabalSpy/cabalspy-x402-python"
-        }
-      ],
-      "evidenceLevel": "repository-description",
-      "mintTypes": [],
-      "featured": false
-    },
-    {
-      "id": "github-1315339467",
-      "name": "cabalspy-x402",
-      "descriptionZh": "仓库「cabalspy-x402」公开介绍：x402 client for the CabalSpy Solana KOL API — AI agents pay per request in USDC, no account or API key. Query KOL, smart money and whale wallets on Solana, Base, BNB Chain, Ethereum and Robinhood Chai",
-      "descriptionEn": "Public GitHub discovery candidate: x402 client for the CabalSpy Solana KOL API — AI agents pay per request in USDC, no account or API key. Query KOL, smart money and whale wallets on Solana, Base, BNB Chain, Ethereum and Robinhood Chain, with built-in spend limits",
-      "descriptionBasis": "github-repository-description",
-      "category": "developer",
-      "chain": "BNB Chain",
-      "type": "candidate",
-      "source": "https://github.com/CabalSpy/cabalspy-x402",
-      "website": "https://github.com/CabalSpy/cabalspy-x402",
-      "socialX": "",
-      "contractAddress": "",
-      "firstSeen": "2026-12-04",
-      "lastActivityAt": "2026-12-03",
-      "date": "2026-12-03",
-      "tags": [
-        "GitHub",
-        "Candidate",
-        "Unverified"
-      ],
-      "origins": [
-        "github"
-      ],
-      "origin": "github",
-      "recordIds": [
-        "github-1315339467"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "url": "https://github.com/CabalSpy/cabalspy-x402"
-        }
-      ],
-      "evidenceLevel": "repository-description",
       "mintTypes": [],
       "featured": false
     },
@@ -6475,8 +6513,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-29",
-      "lastActivityAt": "2026-12-04",
-      "date": "2026-12-04",
+      "lastActivityAt": "2026-12-14",
+      "date": "2026-12-14",
       "tags": [
         "GitHub",
         "Candidate",
@@ -7007,8 +7045,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-27",
-      "lastActivityAt": "2026-12-10",
-      "date": "2026-12-10",
+      "lastActivityAt": "2026-12-13",
+      "date": "2026-12-13",
       "tags": [
         "GitHub",
         "Candidate",
@@ -7235,8 +7273,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-26",
-      "lastActivityAt": "2026-12-12",
-      "date": "2026-12-12",
+      "lastActivityAt": "2026-12-13",
+      "date": "2026-12-13",
       "tags": [
         "GitHub",
         "Candidate",
@@ -7577,8 +7615,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-23",
-      "lastActivityAt": "2026-12-13",
-      "date": "2026-12-13",
+      "lastActivityAt": "2026-12-14",
+      "date": "2026-12-14",
       "tags": [
         "GitHub",
         "Candidate",
@@ -7615,8 +7653,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-22",
-      "lastActivityAt": "2026-12-13",
-      "date": "2026-12-13",
+      "lastActivityAt": "2026-12-14",
+      "date": "2026-12-14",
       "tags": [
         "GitHub",
         "Candidate",
@@ -7767,8 +7805,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-21",
-      "lastActivityAt": "2026-12-12",
-      "date": "2026-12-12",
+      "lastActivityAt": "2026-12-13",
+      "date": "2026-12-13",
       "tags": [
         "GitHub",
         "Candidate",
@@ -8071,8 +8109,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-19",
-      "lastActivityAt": "2026-12-13",
-      "date": "2026-12-13",
+      "lastActivityAt": "2026-12-14",
+      "date": "2026-12-14",
       "tags": [
         "GitHub",
         "Candidate",
@@ -8109,8 +8147,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-18",
-      "lastActivityAt": "2026-12-13",
-      "date": "2026-12-13",
+      "lastActivityAt": "2026-12-14",
+      "date": "2026-12-14",
       "tags": [
         "GitHub",
         "Candidate",
@@ -10772,8 +10810,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-08",
-      "lastActivityAt": "2026-12-13",
-      "date": "2026-12-13",
+      "lastActivityAt": "2026-12-14",
+      "date": "2026-12-14",
       "tags": [
         "GitHub",
         "Candidate",
@@ -12286,8 +12324,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-06",
-      "lastActivityAt": "2026-12-13",
-      "date": "2026-12-13",
+      "lastActivityAt": "2026-12-14",
+      "date": "2026-12-14",
       "tags": [
         "GitHub",
         "Candidate",
@@ -13603,7 +13641,7 @@
         },
         {
           "source": "dex",
-          "url": "https://dexscreener.com/bsc/0xe56041cddbb46db01c67b7a62684f428a04db8c6"
+          "url": "https://dexscreener.com/bsc/0xf62f1b4e7118890b4652ce8fa756012a8f9b2ae3"
         }
       ],
       "evidenceLevel": "source-backed-product",
@@ -13792,8 +13830,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-01",
-      "lastActivityAt": "2026-12-13",
-      "date": "2026-12-13",
+      "lastActivityAt": "2026-12-14",
+      "date": "2026-12-14",
       "tags": [
         "GitHub",
         "Candidate",
@@ -13830,8 +13868,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-01",
-      "lastActivityAt": "2026-12-13",
-      "date": "2026-12-13",
+      "lastActivityAt": "2026-12-14",
+      "date": "2026-12-14",
       "tags": [
         "GitHub",
         "Candidate",
@@ -14274,12 +14312,12 @@
   ],
   "inputCounts": {
     "projects": 192,
-    "external": 106,
+    "external": 107,
     "x": 408,
     "mint": 25
   },
-  "candidateRecords": 419,
-  "mergedGroups": 363,
+  "candidateRecords": 420,
+  "mergedGroups": 364,
   "reviewCount": 325,
   "methodology": "Conservative BSC-only identity merge on project-specific HTTPS site, exact GitHub repo or exact BSC contract; conflicting tokens and same-name cases stay separate. Source summaries are not audits or verification."
 }
