@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T01:15:01.754123+00:00",
+  "updatedAt": "2026-12-16T12:30:46.091307+00:00",
   "items": [
     {
       "id": "x-post-2121420724619575525",
@@ -1860,7 +1860,6 @@
       "reason": "same-name-different-identity-review",
       "recordIds": [
         "github-1463778975",
-        "github-1480405363",
         "github-1480479823",
         "github-1487269610",
         "github-1488057799"
@@ -1868,13 +1867,13 @@
       "source": "https://github.com/qazzk13/agentboard"
     },
     {
-      "name": "agenttips",
+      "name": "oursmeme-agent-skills",
       "reason": "same-name-different-identity-review",
       "recordIds": [
-        "github-1463916405",
-        "github-1483865143"
+        "github-1473087932",
+        "github-1498989722"
       ],
-      "source": "https://github.com/aygal01/agenttips"
+      "source": "https://github.com/muranwirebaugh-cmyk/oursmeme-agent-skills"
     },
     {
       "name": "Contracts",
