@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T12:30:46.091307+00:00",
+  "updatedAt": "2026-12-16T21:46:00.224922+00:00",
   "projects": [
     {
       "id": "github-1495878446",
@@ -261,6 +261,44 @@
         {
           "source": "github",
           "url": "https://github.com/briantrivo/shieldintent-bnb-privacy"
+        }
+      ],
+      "evidenceLevel": "repository-description",
+      "mintTypes": [],
+      "featured": false
+    },
+    {
+      "id": "github-1499636295",
+      "name": "shadowdesk-privacy",
+      "descriptionZh": "仓库「shadowdesk-privacy」公开介绍：Confidential AI execution terminal & anti-MEV agent on BNB Chain combining 5-hop Nym Mixnet routing (fail-closed kill-switch) with randomized TWAP swaps via NEAR Intents 1Click.",
+      "descriptionEn": "Public GitHub discovery candidate: Confidential AI execution terminal & anti-MEV agent on BNB Chain combining 5-hop Nym Mixnet routing (fail-closed kill-switch) with randomized TWAP swaps via NEAR Intents 1Click.",
+      "descriptionBasis": "github-repository-description",
+      "category": "developer",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://github.com/MoonRoadx/shadowdesk-privacy",
+      "website": "https://github.com/MoonRoadx/shadowdesk-privacy",
+      "socialX": "",
+      "contractAddress": "",
+      "firstSeen": "2026-12-16",
+      "lastActivityAt": "2026-12-16",
+      "date": "2026-12-16",
+      "tags": [
+        "GitHub",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "github"
+      ],
+      "origin": "github",
+      "recordIds": [
+        "github-1499636295"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "url": "https://github.com/MoonRoadx/shadowdesk-privacy"
         }
       ],
       "evidenceLevel": "repository-description",
@@ -4195,8 +4233,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-06",
-      "lastActivityAt": "2026-12-06",
-      "date": "2026-12-06",
+      "lastActivityAt": "2026-12-16",
+      "date": "2026-12-16",
       "tags": [
         "GitHub",
         "Candidate",
@@ -6120,44 +6158,6 @@
       "featured": false
     },
     {
-      "id": "github-1473206377",
-      "name": "Torntine",
-      "descriptionZh": "仓库「Torntine」公开介绍：Savings circles on BNB Smart Chain where trust follows a person's Agent ID, not a wallet. No owner, no admin, MIT licensed.",
-      "descriptionEn": "Public GitHub discovery candidate: Savings circles on BNB Smart Chain where trust follows a person's Agent ID, not a wallet. No owner, no admin, MIT licensed.",
-      "descriptionBasis": "github-repository-description",
-      "category": "developer",
-      "chain": "BNB Chain",
-      "type": "candidate",
-      "source": "https://github.com/0xAceBit/Torntine",
-      "website": "https://github.com/0xAceBit/Torntine",
-      "socialX": "",
-      "contractAddress": "",
-      "firstSeen": "2026-12-02",
-      "lastActivityAt": "2026-12-04",
-      "date": "2026-12-04",
-      "tags": [
-        "GitHub",
-        "Candidate",
-        "Unverified"
-      ],
-      "origins": [
-        "github"
-      ],
-      "origin": "github",
-      "recordIds": [
-        "github-1473206377"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "url": "https://github.com/0xAceBit/Torntine"
-        }
-      ],
-      "evidenceLevel": "repository-description",
-      "mintTypes": [],
-      "featured": false
-    },
-    {
       "id": "github-1179404554",
       "name": "gmgn-skills",
       "descriptionZh": "为 AI Agent 提供 GMGN 接口能力的工具集合，涵盖代币、钱包、市场信息查询及部分链上操作。",
@@ -7311,8 +7311,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-26",
-      "lastActivityAt": "2026-12-14",
-      "date": "2026-12-14",
+      "lastActivityAt": "2026-12-16",
+      "date": "2026-12-16",
       "tags": [
         "GitHub",
         "Candidate",
@@ -7957,8 +7957,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-20",
-      "lastActivityAt": "2026-12-11",
-      "date": "2026-12-11",
+      "lastActivityAt": "2026-12-16",
+      "date": "2026-12-16",
       "tags": [
         "GitHub",
         "Candidate",
@@ -7995,8 +7995,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-19",
-      "lastActivityAt": "2026-12-15",
-      "date": "2026-12-15",
+      "lastActivityAt": "2026-12-16",
+      "date": "2026-12-16",
       "tags": [
         "GitHub",
         "Candidate",
@@ -13564,13 +13564,13 @@
       "category": "token",
       "chain": "BNB Chain",
       "type": "candidate",
-      "source": "https://dexscreener.com/bsc/0x85051ee2c59d748bd71da20ad686164dc440f5a04d1a61eb2ab99ba29449a9ad",
-      "website": "https://dexscreener.com/bsc/0x85051ee2c59d748bd71da20ad686164dc440f5a04d1a61eb2ab99ba29449a9ad",
+      "source": "https://dexscreener.com/bsc/0xcbc77d857d11d9a8407b6e580010540d885b0b40",
+      "website": "https://dexscreener.com/bsc/0xcbc77d857d11d9a8407b6e580010540d885b0b40",
       "socialX": "https://x.com/agenticinuai",
       "contractAddress": "0x7ffcf7b3b52adcc00c76f50ce2e37bf3c7e215dc",
       "firstSeen": "2026-11-03",
-      "lastActivityAt": "2026-10-21",
-      "date": "2026-10-21",
+      "lastActivityAt": "2026-10-20",
+      "date": "2026-10-20",
       "tags": [
         "DEX Screener",
         "Candidate",
@@ -13586,7 +13586,7 @@
       "sources": [
         {
           "source": "dex",
-          "url": "https://dexscreener.com/bsc/0x85051ee2c59d748bd71da20ad686164dc440f5a04d1a61eb2ab99ba29449a9ad"
+          "url": "https://dexscreener.com/bsc/0xcbc77d857d11d9a8407b6e580010540d885b0b40"
         }
       ],
       "evidenceLevel": "early-lead",
@@ -13641,7 +13641,7 @@
         },
         {
           "source": "dex",
-          "url": "https://dexscreener.com/bsc/0xe013ed0da9e0e8776f7d29494e0d3cf4f29bd60e01c71974c6421930587e011d"
+          "url": "https://dexscreener.com/bsc/0x5177ff8870af5475d235f26d094aafd503eb73d7b201175d83199471aff38acf"
         }
       ],
       "evidenceLevel": "source-backed-product",
