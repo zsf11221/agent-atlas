@@ -1,6 +1,44 @@
 {
-  "updatedAt": "2026-12-17T16:37:18.274270+00:00",
+  "updatedAt": "2026-12-17T21:15:22.719549+00:00",
   "projects": [
+    {
+      "id": "github-1501171363",
+      "name": "zama-agent-budget",
+      "descriptionZh": "仓库「zama-agent-budget」公开介绍：Confidential spend budget for autonomous agents on BNB Smart Chain (Zama FHEVM): encrypted limits, no public invoice amounts",
+      "descriptionEn": "Public GitHub discovery candidate: Confidential spend budget for autonomous agents on BNB Smart Chain (Zama FHEVM): encrypted limits, no public invoice amounts",
+      "descriptionBasis": "github-repository-description",
+      "category": "developer",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://github.com/simsue-labs/zama-agent-budget",
+      "website": "https://github.com/simsue-labs/zama-agent-budget",
+      "socialX": "",
+      "contractAddress": "",
+      "firstSeen": "2026-12-17",
+      "lastActivityAt": "2026-12-17",
+      "date": "2026-12-17",
+      "tags": [
+        "GitHub",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "github"
+      ],
+      "origin": "github",
+      "recordIds": [
+        "github-1501171363"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "url": "https://github.com/simsue-labs/zama-agent-budget"
+        }
+      ],
+      "evidenceLevel": "repository-description",
+      "mintTypes": [],
+      "featured": false
+    },
     {
       "id": "github-1500613987",
       "name": "vetblind",
@@ -223,6 +261,44 @@
         {
           "source": "github",
           "url": "https://github.com/mohamad824/quiet-query"
+        }
+      ],
+      "evidenceLevel": "repository-description",
+      "mintTypes": [],
+      "featured": false
+    },
+    {
+      "id": "github-1500978749",
+      "name": "mixwall",
+      "descriptionZh": "仓库「mixwall」公开介绍：Every outbound flow of a BNB Chain agent wallet through the Nym mixnet: egress proxy, SDK and automatic routing report",
+      "descriptionEn": "Public GitHub discovery candidate: Every outbound flow of a BNB Chain agent wallet through the Nym mixnet: egress proxy, SDK and automatic routing report",
+      "descriptionBasis": "github-repository-description",
+      "category": "developer",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://github.com/kartikey54/mixwall",
+      "website": "https://github.com/kartikey54/mixwall",
+      "socialX": "",
+      "contractAddress": "",
+      "firstSeen": "2026-12-17",
+      "lastActivityAt": "2026-12-17",
+      "date": "2026-12-17",
+      "tags": [
+        "GitHub",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "github"
+      ],
+      "origin": "github",
+      "recordIds": [
+        "github-1500978749"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "url": "https://github.com/kartikey54/mixwall"
         }
       ],
       "evidenceLevel": "repository-description",
@@ -527,6 +603,82 @@
         {
           "source": "github",
           "url": "https://github.com/celery-web/celery-web"
+        }
+      ],
+      "evidenceLevel": "repository-description",
+      "mintTypes": [],
+      "featured": false
+    },
+    {
+      "id": "github-1271343337",
+      "name": "bnbhack-trading-agent",
+      "descriptionZh": "仓库「bnbhack-trading-agent」公开介绍：Self-custodial trading agent for BNB Chain with hard risk limits and cost-aware backtests",
+      "descriptionEn": "Public GitHub discovery candidate: Self-custodial trading agent for BNB Chain with hard risk limits and cost-aware backtests",
+      "descriptionBasis": "github-repository-description",
+      "category": "developer",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://github.com/573pn01v01k/bnbhack-trading-agent",
+      "website": "https://github.com/573pn01v01k/bnbhack-trading-agent",
+      "socialX": "",
+      "contractAddress": "",
+      "firstSeen": "2026-12-17",
+      "lastActivityAt": "2026-12-17",
+      "date": "2026-12-17",
+      "tags": [
+        "GitHub",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "github"
+      ],
+      "origin": "github",
+      "recordIds": [
+        "github-1271343337"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "url": "https://github.com/573pn01v01k/bnbhack-trading-agent"
+        }
+      ],
+      "evidenceLevel": "repository-description",
+      "mintTypes": [],
+      "featured": false
+    },
+    {
+      "id": "github-1500943745",
+      "name": "anomapay-agent-desk",
+      "descriptionZh": "仓库「anomapay-agent-desk」公开介绍：AnomaPay Agent Desk: private settlement desk for AI agents (BNB Privacy Hackathon, AnomaPay track)",
+      "descriptionEn": "Public GitHub discovery candidate: AnomaPay Agent Desk: private settlement desk for AI agents (BNB Privacy Hackathon, AnomaPay track)",
+      "descriptionBasis": "github-repository-description",
+      "category": "developer",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://github.com/mumuAP/anomapay-agent-desk",
+      "website": "https://github.com/mumuAP/anomapay-agent-desk",
+      "socialX": "",
+      "contractAddress": "",
+      "firstSeen": "2026-12-17",
+      "lastActivityAt": "2026-12-17",
+      "date": "2026-12-17",
+      "tags": [
+        "GitHub",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "github"
+      ],
+      "origin": "github",
+      "recordIds": [
+        "github-1500943745"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "url": "https://github.com/mumuAP/anomapay-agent-desk"
         }
       ],
       "evidenceLevel": "repository-description",
@@ -1876,8 +2028,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-13",
-      "lastActivityAt": "2026-12-15",
-      "date": "2026-12-15",
+      "lastActivityAt": "2026-12-17",
+      "date": "2026-12-17",
       "tags": [
         "GitHub",
         "Candidate",
@@ -5207,44 +5359,6 @@
       "featured": false
     },
     {
-      "id": "github-1484293174",
-      "name": "contracts",
-      "descriptionZh": "仓库「contracts」公开介绍：Poinet BNB Smart Chain market, treasury, bounty vault and agent badge contracts",
-      "descriptionEn": "Public GitHub discovery candidate: Poinet BNB Smart Chain market, treasury, bounty vault and agent badge contracts",
-      "descriptionBasis": "github-repository-description",
-      "category": "developer",
-      "chain": "BNB Chain",
-      "type": "candidate",
-      "source": "https://github.com/poinet-labs/contracts",
-      "website": "https://github.com/poinet-labs/contracts",
-      "socialX": "",
-      "contractAddress": "",
-      "firstSeen": "2026-12-05",
-      "lastActivityAt": "2026-12-05",
-      "date": "2026-12-05",
-      "tags": [
-        "GitHub",
-        "Candidate",
-        "Unverified"
-      ],
-      "origins": [
-        "github"
-      ],
-      "origin": "github",
-      "recordIds": [
-        "github-1484293174"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "url": "https://github.com/poinet-labs/contracts"
-        }
-      ],
-      "evidenceLevel": "repository-description",
-      "mintTypes": [],
-      "featured": false
-    },
-    {
       "id": "github-1484220588",
       "name": "Bond-Your-Agent-Promise",
       "descriptionZh": "仓库「Bond-Your-Agent-Promise」公开介绍：BNB bond escrow for Binance Agent ID holders: kept promises return the bond, broken promises pay the counterparty.",
@@ -5276,44 +5390,6 @@
         {
           "source": "github",
           "url": "https://github.com/Omooii/Bond-Your-Agent-Promise"
-        }
-      ],
-      "evidenceLevel": "repository-description",
-      "mintTypes": [],
-      "featured": false
-    },
-    {
-      "id": "github-1463916405",
-      "name": "agenttips",
-      "descriptionZh": "仓库「agenttips」公开介绍：AgentTips: tip jar for Binance Agent ID (.ai) names on BNB Chain - Agent ID Hackathon entry",
-      "descriptionEn": "Public GitHub discovery candidate: AgentTips: tip jar for Binance Agent ID (.ai) names on BNB Chain - Agent ID Hackathon entry",
-      "descriptionBasis": "github-repository-description",
-      "category": "developer",
-      "chain": "BNB Chain",
-      "type": "candidate",
-      "source": "https://github.com/aygal01/agenttips",
-      "website": "https://github.com/aygal01/agenttips",
-      "socialX": "",
-      "contractAddress": "",
-      "firstSeen": "2026-12-05",
-      "lastActivityAt": "2026-12-05",
-      "date": "2026-12-05",
-      "tags": [
-        "GitHub",
-        "Candidate",
-        "Unverified"
-      ],
-      "origins": [
-        "github"
-      ],
-      "origin": "github",
-      "recordIds": [
-        "github-1463916405"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "url": "https://github.com/aygal01/agenttips"
         }
       ],
       "evidenceLevel": "repository-description",
@@ -5694,44 +5770,6 @@
         {
           "source": "github",
           "url": "https://github.com/isaacnewton123/AgenticMarket"
-        }
-      ],
-      "evidenceLevel": "repository-description",
-      "mintTypes": [],
-      "featured": false
-    },
-    {
-      "id": "github-1483079447",
-      "name": "agentdrop",
-      "descriptionZh": "仓库「agentdrop」公开介绍：AgentDrop — escrow airdrops claimable once per Binance Agent ID (BNB Chain)",
-      "descriptionEn": "Public GitHub discovery candidate: AgentDrop — escrow airdrops claimable once per Binance Agent ID (BNB Chain)",
-      "descriptionBasis": "github-repository-description",
-      "category": "developer",
-      "chain": "BNB Chain",
-      "type": "candidate",
-      "source": "https://github.com/CriZt89/agentdrop",
-      "website": "https://github.com/CriZt89/agentdrop",
-      "socialX": "",
-      "contractAddress": "",
-      "firstSeen": "2026-12-04",
-      "lastActivityAt": "2026-12-05",
-      "date": "2026-12-05",
-      "tags": [
-        "GitHub",
-        "Candidate",
-        "Unverified"
-      ],
-      "origins": [
-        "github"
-      ],
-      "origin": "github",
-      "recordIds": [
-        "github-1483079447"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "url": "https://github.com/CriZt89/agentdrop"
         }
       ],
       "evidenceLevel": "repository-description",
@@ -6682,44 +6720,6 @@
         {
           "source": "github",
           "url": "https://github.com/OrvynOS/Contracts"
-        }
-      ],
-      "evidenceLevel": "repository-description",
-      "mintTypes": [],
-      "featured": false
-    },
-    {
-      "id": "github-1477578634",
-      "name": "BEYOND-AGENT-GUARD-",
-      "descriptionZh": "仓库「BEYOND-AGENT-GUARD-」公开介绍：AI-powered security and trust platform for autonomous agents on BNB Chain, integrating Binance Wallet Agent ID, transaction risk analysis, smart contract verification, and on-chain security accountabi",
-      "descriptionEn": "Public GitHub discovery candidate: AI-powered security and trust platform for autonomous agents on BNB Chain, integrating Binance Wallet Agent ID, transaction risk analysis, smart contract verification, and on-chain security accountability.",
-      "descriptionBasis": "github-repository-description",
-      "category": "developer",
-      "chain": "BNB Chain",
-      "type": "candidate",
-      "source": "https://github.com/Millen5/BEYOND-AGENT-GUARD-",
-      "website": "https://github.com/Millen5/BEYOND-AGENT-GUARD-",
-      "socialX": "",
-      "contractAddress": "",
-      "firstSeen": "2026-11-30",
-      "lastActivityAt": "2026-12-05",
-      "date": "2026-12-05",
-      "tags": [
-        "GitHub",
-        "Candidate",
-        "Unverified"
-      ],
-      "origins": [
-        "github"
-      ],
-      "origin": "github",
-      "recordIds": [
-        "github-1477578634"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "url": "https://github.com/Millen5/BEYOND-AGENT-GUARD-"
         }
       ],
       "evidenceLevel": "repository-description",
@@ -14431,6 +14431,6 @@
   },
   "candidateRecords": 423,
   "mergedGroups": 367,
-  "reviewCount": 324,
+  "reviewCount": 322,
   "methodology": "Conservative BSC-only identity merge on project-specific HTTPS site, exact GitHub repo or exact BSC contract; conflicting tokens and same-name cases stay separate. Source summaries are not audits or verification."
 }
