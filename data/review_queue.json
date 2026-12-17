@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T09:54:28.271344+00:00",
+  "updatedAt": "2026-12-17T16:37:18.274270+00:00",
   "items": [
     {
       "id": "x-post-2121420724619575525",
@@ -1845,15 +1845,6 @@
         "github-1171523055"
       ],
       "source": "https://github.com/nirholas/bnbchain-mcp"
-    },
-    {
-      "name": "agentcheck",
-      "reason": "same-name-different-identity-review",
-      "recordIds": [
-        "github-1463716181",
-        "github-1483005916"
-      ],
-      "source": "https://github.com/Jansryo/agentcheck"
     },
     {
       "name": "agentboard",
