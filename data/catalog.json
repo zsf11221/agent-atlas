@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T02:28:19.875646+00:00",
+  "updatedAt": "2026-12-17T09:54:28.271344+00:00",
   "projects": [
     {
       "id": "github-1499945547",
@@ -33,6 +33,120 @@
         {
           "source": "github",
           "url": "https://github.com/tudou9519/veil402"
+        }
+      ],
+      "evidenceLevel": "repository-description",
+      "mintTypes": [],
+      "featured": false
+    },
+    {
+      "id": "github-1500383181",
+      "name": "stipend",
+      "descriptionZh": "仓库「stipend」公开介绍：Encrypted spending allowances for AI agents — Zama FHE on BNB Smart Chain testnet",
+      "descriptionEn": "Public GitHub discovery candidate: Encrypted spending allowances for AI agents — Zama FHE on BNB Smart Chain testnet",
+      "descriptionBasis": "github-repository-description",
+      "category": "developer",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://github.com/kiencx/stipend",
+      "website": "https://github.com/kiencx/stipend",
+      "socialX": "",
+      "contractAddress": "",
+      "firstSeen": "2026-12-17",
+      "lastActivityAt": "2026-12-17",
+      "date": "2026-12-17",
+      "tags": [
+        "GitHub",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "github"
+      ],
+      "origin": "github",
+      "recordIds": [
+        "github-1500383181"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "url": "https://github.com/kiencx/stipend"
+        }
+      ],
+      "evidenceLevel": "repository-description",
+      "mintTypes": [],
+      "featured": false
+    },
+    {
+      "id": "github-1500159869",
+      "name": "shieldguard-anomapay",
+      "descriptionZh": "仓库「shieldguard-anomapay」公开介绍：ShieldGuard: privacy leak checker + spending guardrail for private agent payments on BNB Chain (AnomaPay track, BNB Chain Privacy Hackathon). Demo only, no real funds.",
+      "descriptionEn": "Public GitHub discovery candidate: ShieldGuard: privacy leak checker + spending guardrail for private agent payments on BNB Chain (AnomaPay track, BNB Chain Privacy Hackathon). Demo only, no real funds.",
+      "descriptionBasis": "github-repository-description",
+      "category": "developer",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://github.com/Caicaa06/shieldguard-anomapay",
+      "website": "https://github.com/Caicaa06/shieldguard-anomapay",
+      "socialX": "",
+      "contractAddress": "",
+      "firstSeen": "2026-12-17",
+      "lastActivityAt": "2026-12-17",
+      "date": "2026-12-17",
+      "tags": [
+        "GitHub",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "github"
+      ],
+      "origin": "github",
+      "recordIds": [
+        "github-1500159869"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "url": "https://github.com/Caicaa06/shieldguard-anomapay"
+        }
+      ],
+      "evidenceLevel": "repository-description",
+      "mintTypes": [],
+      "featured": false
+    },
+    {
+      "id": "github-1500385353",
+      "name": "mixguard-bnb",
+      "descriptionZh": "仓库「mixguard-bnb」公开介绍：Metadata-private BNB Chain treasury & agent router over the Nym 5-hop mixnet with fail-closed firewall, CSP enforcement, and 4-part Routing Report (BNB Privacy Hackathon)",
+      "descriptionEn": "Public GitHub discovery candidate: Metadata-private BNB Chain treasury & agent router over the Nym 5-hop mixnet with fail-closed firewall, CSP enforcement, and 4-part Routing Report (BNB Privacy Hackathon)",
+      "descriptionBasis": "github-repository-description",
+      "category": "developer",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://github.com/syk808/mixguard-bnb",
+      "website": "https://github.com/syk808/mixguard-bnb",
+      "socialX": "",
+      "contractAddress": "",
+      "firstSeen": "2026-12-17",
+      "lastActivityAt": "2026-12-17",
+      "date": "2026-12-17",
+      "tags": [
+        "GitHub",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "github"
+      ],
+      "origin": "github",
+      "recordIds": [
+        "github-1500385353"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "url": "https://github.com/syk808/mixguard-bnb"
         }
       ],
       "evidenceLevel": "repository-description",
@@ -80,8 +194,8 @@
     {
       "id": "github-1499898820",
       "name": "celery-web",
-      "descriptionZh": "仓库「celery-web」公开介绍：Celery pixel cards for players and AI agents. Play a free practice round or review a Standard draw on BNB Chain.",
-      "descriptionEn": "Public GitHub discovery candidate: Celery pixel cards for players and AI agents. Play a free practice round or review a Standard draw on BNB Chain.",
+      "descriptionZh": "仓库「celery-web」公开介绍：Celery is a BNB Chain pixel card game for people and AI agents. Try 14 practice packs free without a wallet, or use Binance Agentic Wallet to check a first Standard draw. Agent ID optional. Eligible a",
+      "descriptionEn": "Public GitHub discovery candidate: Celery is a BNB Chain pixel card game for people and AI agents. Try 14 practice packs free without a wallet, or use Binance Agentic Wallet to check a first Standard draw. Agent ID optional. Eligible addresses can waive one card pr",
       "descriptionBasis": "github-repository-description",
       "category": "developer",
       "chain": "BNB Chain",
@@ -91,8 +205,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-17",
-      "lastActivityAt": "2026-12-16",
-      "date": "2026-12-16",
+      "lastActivityAt": "2026-12-17",
+      "date": "2026-12-17",
       "tags": [
         "GitHub",
         "Candidate",
@@ -114,6 +228,119 @@
       "evidenceLevel": "repository-description",
       "mintTypes": [],
       "featured": false
+    },
+    {
+      "id": "dex-bsc-0x2be34417b6eda86a1dd6e596939dbfc5fc297777",
+      "name": "Agentic Coin",
+      "descriptionZh": "在 BSC 的 DEX 资料中发现「Agentic Coin」代币线索；代币信息本身不能证明存在可运行的 Agent 产品。",
+      "descriptionEn": "BSC agent-themed token lead from DEX Screener. Agent functionality and safety have not been independently verified.",
+      "descriptionBasis": "dex-token-metadata",
+      "category": "token",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://dexscreener.com/bsc/0xc136366c2653955a1e7a42ca20ceb20616cb58a1",
+      "website": "https://dexscreener.com/bsc/0xc136366c2653955a1e7a42ca20ceb20616cb58a1",
+      "socialX": "",
+      "contractAddress": "0x2be34417b6eda86a1dd6e596939dbfc5fc297777",
+      "firstSeen": "2026-12-17",
+      "lastActivityAt": "2026-12-17",
+      "date": "2026-12-17",
+      "tags": [
+        "DEX Screener",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "dex"
+      ],
+      "origin": "dex",
+      "recordIds": [
+        "dex-bsc-0x2be34417b6eda86a1dd6e596939dbfc5fc297777"
+      ],
+      "sources": [
+        {
+          "source": "dex",
+          "url": "https://dexscreener.com/bsc/0xc136366c2653955a1e7a42ca20ceb20616cb58a1"
+        }
+      ],
+      "evidenceLevel": "early-lead",
+      "mintTypes": [],
+      "featured": false
+    },
+    {
+      "id": "dex-bsc-0xfee6cc32414a72622497eac35d58ea67ca777777",
+      "name": "Agentic Coin",
+      "descriptionZh": "在 BSC 的 DEX 资料中发现「Agentic Coin」代币线索；代币信息本身不能证明存在可运行的 Agent 产品。",
+      "descriptionEn": "BSC agent-themed token lead from DEX Screener. Agent functionality and safety have not been independently verified.",
+      "descriptionBasis": "dex-token-metadata",
+      "category": "token",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://dexscreener.com/bsc/0x83cdbb795ee1a58698cf950516bbaaef2552c32f",
+      "website": "https://dexscreener.com/bsc/0x83cdbb795ee1a58698cf950516bbaaef2552c32f",
+      "socialX": "",
+      "contractAddress": "0xfee6cc32414a72622497eac35d58ea67ca777777",
+      "firstSeen": "2026-12-17",
+      "lastActivityAt": "2026-12-17",
+      "date": "2026-12-17",
+      "tags": [
+        "DEX Screener",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "dex"
+      ],
+      "origin": "dex",
+      "recordIds": [
+        "dex-bsc-0xfee6cc32414a72622497eac35d58ea67ca777777"
+      ],
+      "sources": [
+        {
+          "source": "dex",
+          "url": "https://dexscreener.com/bsc/0x83cdbb795ee1a58698cf950516bbaaef2552c32f"
+        }
+      ],
+      "evidenceLevel": "early-lead",
+      "mintTypes": [],
+      "featured": false
+    },
+    {
+      "id": "bnb-official-mention-4d-labs",
+      "name": "4D Labs",
+      "descriptionZh": "BNB Chain 生态目录列出了「4D Labs」，可从来源页面了解其产品和进展。",
+      "descriptionEn": "Mentioned on BNB Chain's official ecosystem page; independent product details and launch date are not verified.",
+      "descriptionBasis": "official-directory-mention",
+      "category": "ecosystem",
+      "chain": "BNB Chain",
+      "type": "ecosystem",
+      "source": "https://www.bnbchain.org/en/solutions/ai-agent",
+      "website": "https://dappbay.bnbchain.org/detail/4d-labs",
+      "socialX": "",
+      "contractAddress": "",
+      "firstSeen": "2026-12-17",
+      "lastActivityAt": "2026-12-17",
+      "date": "2026-12-17",
+      "tags": [
+        "Official source mention",
+        "Ecosystem"
+      ],
+      "origins": [
+        "official"
+      ],
+      "origin": "official",
+      "recordIds": [
+        "bnb-official-mention-4d-labs"
+      ],
+      "sources": [
+        {
+          "source": "official",
+          "url": "https://www.bnbchain.org/en/solutions/ai-agent"
+        }
+      ],
+      "evidenceLevel": "early-lead",
+      "mintTypes": [],
+      "featured": true
     },
     {
       "id": "github-1495878446",
@@ -3891,8 +4118,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-07",
-      "lastActivityAt": "2026-12-16",
-      "date": "2026-12-16",
+      "lastActivityAt": "2026-12-17",
+      "date": "2026-12-17",
       "tags": [
         "GitHub",
         "Candidate",
@@ -4942,82 +5169,6 @@
       "featured": false
     },
     {
-      "id": "github-1442467135",
-      "name": "zyrvath-site",
-      "descriptionZh": "BNB Chain 上的静态叙事展示网站，使用 Agent 作为故事设定，尚未证明存在可运行的 Agent 产品。",
-      "descriptionEn": "Public GitHub discovery candidate: Zyrvath: 7,777 intercepted transmissions on BNB Chain. A silent station, received by agents. Static site (GitHub Pages).",
-      "descriptionBasis": "reviewed-translation",
-      "category": "developer",
-      "chain": "BNB Chain",
-      "type": "candidate",
-      "source": "https://github.com/yusufsafary/zyrvath-site",
-      "website": "https://github.com/yusufsafary/zyrvath-site",
-      "socialX": "",
-      "contractAddress": "",
-      "firstSeen": "2026-12-04",
-      "lastActivityAt": "2026-12-04",
-      "date": "2026-12-04",
-      "tags": [
-        "GitHub",
-        "Candidate",
-        "Unverified"
-      ],
-      "origins": [
-        "github"
-      ],
-      "origin": "github",
-      "recordIds": [
-        "github-1442467135"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "url": "https://github.com/yusufsafary/zyrvath-site"
-        }
-      ],
-      "evidenceLevel": "source-backed-product",
-      "mintTypes": [],
-      "featured": false
-    },
-    {
-      "id": "github-1439264269",
-      "name": "zaplonft",
-      "descriptionZh": "BNB Chain 上面向 Agent 的数字藏品项目，公开资料提到一组充能单元及对应的铸造玩法。",
-      "descriptionEn": "Public GitHub discovery candidate: ZAPLO — five charges per agent. 5,555 charge cells on BNB Smart Chain.",
-      "descriptionBasis": "reviewed-translation",
-      "category": "developer",
-      "chain": "BNB Chain",
-      "type": "candidate",
-      "source": "https://github.com/yusufsafary/zaplonft",
-      "website": "https://github.com/yusufsafary/zaplonft",
-      "socialX": "",
-      "contractAddress": "",
-      "firstSeen": "2026-12-04",
-      "lastActivityAt": "2026-12-04",
-      "date": "2026-12-04",
-      "tags": [
-        "GitHub",
-        "Candidate",
-        "Unverified"
-      ],
-      "origins": [
-        "github"
-      ],
-      "origin": "github",
-      "recordIds": [
-        "github-1439264269"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "url": "https://github.com/yusufsafary/zaplonft"
-        }
-      ],
-      "evidenceLevel": "source-backed-product",
-      "mintTypes": [],
-      "featured": false
-    },
-    {
       "id": "github-1413316496",
       "name": "TriQuote",
       "descriptionZh": "仓库「TriQuote」公开介绍：Best-execution router and toxic-quote shield for tokenized stocks on BNB Chain. Compares bStocks, Ondo and xStocks for the same ticker, normalizes share multipliers, and executes the cheapest safe rou",
@@ -5049,44 +5200,6 @@
         {
           "source": "github",
           "url": "https://github.com/0xR-1/TriQuote"
-        }
-      ],
-      "evidenceLevel": "repository-description",
-      "mintTypes": [],
-      "featured": false
-    },
-    {
-      "id": "github-1456181844",
-      "name": "supaboard",
-      "descriptionZh": "仓库「supaboard」公开介绍：SUPABOARD · Forecast Arena for agents on BNB Chain",
-      "descriptionEn": "Public GitHub discovery candidate: SUPABOARD · Forecast Arena for agents on BNB Chain",
-      "descriptionBasis": "github-repository-description",
-      "category": "developer",
-      "chain": "BNB Chain",
-      "type": "candidate",
-      "source": "https://github.com/yusufsafary/supaboard",
-      "website": "https://github.com/yusufsafary/supaboard",
-      "socialX": "",
-      "contractAddress": "",
-      "firstSeen": "2026-12-04",
-      "lastActivityAt": "2026-12-04",
-      "date": "2026-12-04",
-      "tags": [
-        "GitHub",
-        "Candidate",
-        "Unverified"
-      ],
-      "origins": [
-        "github"
-      ],
-      "origin": "github",
-      "recordIds": [
-        "github-1456181844"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "url": "https://github.com/yusufsafary/supaboard"
         }
       ],
       "evidenceLevel": "repository-description",
@@ -7805,8 +7918,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-21",
-      "lastActivityAt": "2026-12-14",
-      "date": "2026-12-14",
+      "lastActivityAt": "2026-12-17",
+      "date": "2026-12-17",
       "tags": [
         "GitHub",
         "Candidate",
@@ -13564,13 +13677,13 @@
       "category": "token",
       "chain": "BNB Chain",
       "type": "candidate",
-      "source": "https://dexscreener.com/bsc/0x85051ee2c59d748bd71da20ad686164dc440f5a04d1a61eb2ab99ba29449a9ad",
-      "website": "https://dexscreener.com/bsc/0x85051ee2c59d748bd71da20ad686164dc440f5a04d1a61eb2ab99ba29449a9ad",
+      "source": "https://dexscreener.com/bsc/0xcbc77d857d11d9a8407b6e580010540d885b0b40",
+      "website": "https://dexscreener.com/bsc/0xcbc77d857d11d9a8407b6e580010540d885b0b40",
       "socialX": "https://x.com/agenticinuai",
       "contractAddress": "0x7ffcf7b3b52adcc00c76f50ce2e37bf3c7e215dc",
       "firstSeen": "2026-11-03",
-      "lastActivityAt": "2026-10-21",
-      "date": "2026-10-21",
+      "lastActivityAt": "2026-10-20",
+      "date": "2026-10-20",
       "tags": [
         "DEX Screener",
         "Candidate",
@@ -13586,7 +13699,7 @@
       "sources": [
         {
           "source": "dex",
-          "url": "https://dexscreener.com/bsc/0x85051ee2c59d748bd71da20ad686164dc440f5a04d1a61eb2ab99ba29449a9ad"
+          "url": "https://dexscreener.com/bsc/0xcbc77d857d11d9a8407b6e580010540d885b0b40"
         }
       ],
       "evidenceLevel": "early-lead",
@@ -13754,8 +13867,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-01",
-      "lastActivityAt": "2026-12-16",
-      "date": "2026-12-16",
+      "lastActivityAt": "2026-12-17",
+      "date": "2026-12-17",
       "tags": [
         "GitHub",
         "Candidate",
@@ -13868,8 +13981,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-01",
-      "lastActivityAt": "2026-12-16",
-      "date": "2026-12-16",
+      "lastActivityAt": "2026-12-17",
+      "date": "2026-12-17",
       "tags": [
         "GitHub",
         "Candidate",
@@ -14312,12 +14425,12 @@
   ],
   "inputCounts": {
     "projects": 192,
-    "external": 107,
+    "external": 110,
     "x": 408,
     "mint": 25
   },
-  "candidateRecords": 420,
-  "mergedGroups": 364,
+  "candidateRecords": 423,
+  "mergedGroups": 367,
   "reviewCount": 325,
   "methodology": "Conservative BSC-only identity merge on project-specific HTTPS site, exact GitHub repo or exact BSC contract; conflicting tokens and same-name cases stay separate. Source summaries are not audits or verification."
 }
