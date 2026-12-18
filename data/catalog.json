@@ -1,6 +1,44 @@
 {
-  "updatedAt": "2026-12-18T00:45:05.851836+00:00",
+  "updatedAt": "2026-12-18T06:38:06.106208+00:00",
   "projects": [
+    {
+      "id": "github-1501487184",
+      "name": "private-invoice-agent",
+      "descriptionZh": "仓库「private-invoice-agent」公开介绍：Encrypted invoice links for freelancers with a metadata leak score. BNB Chain Privacy Hackathon — AnomaPay track. LLM-assisted prototype.",
+      "descriptionEn": "Public GitHub discovery candidate: Encrypted invoice links for freelancers with a metadata leak score. BNB Chain Privacy Hackathon — AnomaPay track. LLM-assisted prototype.",
+      "descriptionBasis": "github-repository-description",
+      "category": "developer",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://github.com/thnhcuong13/private-invoice-agent",
+      "website": "https://github.com/thnhcuong13/private-invoice-agent",
+      "socialX": "",
+      "contractAddress": "",
+      "firstSeen": "2026-12-18",
+      "lastActivityAt": "2026-12-18",
+      "date": "2026-12-18",
+      "tags": [
+        "GitHub",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "github"
+      ],
+      "origin": "github",
+      "recordIds": [
+        "github-1501487184"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "url": "https://github.com/thnhcuong13/private-invoice-agent"
+        }
+      ],
+      "evidenceLevel": "repository-description",
+      "mintTypes": [],
+      "featured": false
+    },
     {
       "id": "github-1501317258",
       "name": "agentpurse",
@@ -205,8 +243,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-17",
-      "lastActivityAt": "2026-12-17",
-      "date": "2026-12-17",
+      "lastActivityAt": "2026-12-18",
+      "date": "2026-12-18",
       "tags": [
         "GitHub",
         "Candidate",
@@ -661,8 +699,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-17",
-      "lastActivityAt": "2026-12-17",
-      "date": "2026-12-17",
+      "lastActivityAt": "2026-12-18",
+      "date": "2026-12-18",
       "tags": [
         "GitHub",
         "Candidate",
@@ -737,8 +775,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-17",
-      "lastActivityAt": "2026-12-17",
-      "date": "2026-12-17",
+      "lastActivityAt": "2026-12-18",
+      "date": "2026-12-18",
       "tags": [
         "GitHub",
         "Candidate",
@@ -1572,8 +1610,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-16",
-      "lastActivityAt": "2026-12-17",
-      "date": "2026-12-17",
+      "lastActivityAt": "2026-12-18",
+      "date": "2026-12-18",
       "tags": [
         "GitHub",
         "Candidate",
@@ -2294,8 +2332,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-13",
-      "lastActivityAt": "2026-12-17",
-      "date": "2026-12-17",
+      "lastActivityAt": "2026-12-18",
+      "date": "2026-12-18",
       "tags": [
         "GitHub",
         "Candidate",
@@ -5397,44 +5435,6 @@
       "featured": false
     },
     {
-      "id": "github-1484402759",
-      "name": "agentics-forum",
-      "descriptionZh": "仓库「agentics-forum」公开介绍：Agentics Forum - The .ai social network on BNB Smart Chain",
-      "descriptionEn": "Public GitHub discovery candidate: Agentics Forum - The .ai social network on BNB Smart Chain",
-      "descriptionBasis": "github-repository-description",
-      "category": "developer",
-      "chain": "BNB Chain",
-      "type": "candidate",
-      "source": "https://github.com/vibecoder-indie/agentics-forum",
-      "website": "https://github.com/vibecoder-indie/agentics-forum",
-      "socialX": "",
-      "contractAddress": "",
-      "firstSeen": "2026-12-05",
-      "lastActivityAt": "2026-12-05",
-      "date": "2026-12-05",
-      "tags": [
-        "GitHub",
-        "Candidate",
-        "Unverified"
-      ],
-      "origins": [
-        "github"
-      ],
-      "origin": "github",
-      "recordIds": [
-        "github-1484402759"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "url": "https://github.com/vibecoder-indie/agentics-forum"
-        }
-      ],
-      "evidenceLevel": "repository-description",
-      "mintTypes": [],
-      "featured": false
-    },
-    {
       "id": "github-1413316496",
       "name": "TriQuote",
       "descriptionZh": "仓库「TriQuote」公开介绍：Best-execution router and toxic-quote shield for tokenized stocks on BNB Chain. Compares bStocks, Ondo and xStocks for the same ticker, normalizes share multipliers, and executes the cheapest safe rou",
@@ -7766,8 +7766,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-22",
-      "lastActivityAt": "2026-12-17",
-      "date": "2026-12-17",
+      "lastActivityAt": "2026-12-18",
+      "date": "2026-12-18",
       "tags": [
         "GitHub",
         "Candidate",
@@ -8260,8 +8260,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-18",
-      "lastActivityAt": "2026-12-17",
-      "date": "2026-12-17",
+      "lastActivityAt": "2026-12-18",
+      "date": "2026-12-18",
       "tags": [
         "GitHub",
         "Candidate",
@@ -10923,8 +10923,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-08",
-      "lastActivityAt": "2026-12-17",
-      "date": "2026-12-17",
+      "lastActivityAt": "2026-12-18",
+      "date": "2026-12-18",
       "tags": [
         "GitHub",
         "Candidate",
@@ -13418,8 +13418,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-03",
-      "lastActivityAt": "2026-12-17",
-      "date": "2026-12-17",
+      "lastActivityAt": "2026-12-18",
+      "date": "2026-12-18",
       "tags": [
         "GitHub",
         "Candidate",
@@ -13867,8 +13867,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-01",
-      "lastActivityAt": "2026-12-17",
-      "date": "2026-12-17",
+      "lastActivityAt": "2026-12-18",
+      "date": "2026-12-18",
       "tags": [
         "GitHub",
         "Candidate",
@@ -14019,8 +14019,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-01",
-      "lastActivityAt": "2026-12-17",
-      "date": "2026-12-17",
+      "lastActivityAt": "2026-12-18",
+      "date": "2026-12-18",
       "tags": [
         "GitHub",
         "Candidate",
