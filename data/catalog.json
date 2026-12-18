@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T18:57:00.918954+00:00",
+  "updatedAt": "2026-12-18T22:49:40.965434+00:00",
   "projects": [
     {
       "id": "github-1501921480",
@@ -71,6 +71,44 @@
         {
           "source": "github",
           "url": "https://github.com/wwwaang3/veil-treasury"
+        }
+      ],
+      "evidenceLevel": "repository-description",
+      "mintTypes": [],
+      "featured": false
+    },
+    {
+      "id": "github-1502504570",
+      "name": "tirai-bnb",
+      "descriptionZh": "仓库「tirai-bnb」公开介绍：Privacy preflight for AI-agent payments on BNB Chain, AnomaPay track",
+      "descriptionEn": "Public GitHub discovery candidate: Privacy preflight for AI-agent payments on BNB Chain, AnomaPay track",
+      "descriptionBasis": "github-repository-description",
+      "category": "developer",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://github.com/dogsme/tirai-bnb",
+      "website": "https://github.com/dogsme/tirai-bnb",
+      "socialX": "",
+      "contractAddress": "",
+      "firstSeen": "2026-12-18",
+      "lastActivityAt": "2026-12-18",
+      "date": "2026-12-18",
+      "tags": [
+        "GitHub",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "github"
+      ],
+      "origin": "github",
+      "recordIds": [
+        "github-1502504570"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "url": "https://github.com/dogsme/tirai-bnb"
         }
       ],
       "evidenceLevel": "repository-description",
@@ -261,6 +299,44 @@
         {
           "source": "github",
           "url": "https://github.com/thnhcuong13/private-invoice-agent"
+        }
+      ],
+      "evidenceLevel": "repository-description",
+      "mintTypes": [],
+      "featured": false
+    },
+    {
+      "id": "github-1466490182",
+      "name": "mintdesk",
+      "descriptionZh": "仓库「mintdesk」公开介绍：MintDesk — Frankenstein BSC mint-triage console for Kiroween 2026. Deterministic contract verification + triage tickets + Kiro Crew watch agent. Read-only, no wallet, no signing.",
+      "descriptionEn": "Public GitHub discovery candidate: MintDesk — Frankenstein BSC mint-triage console for Kiroween 2026. Deterministic contract verification + triage tickets + Kiro Crew watch agent. Read-only, no wallet, no signing.",
+      "descriptionBasis": "github-repository-description",
+      "category": "developer",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://github.com/adenragilnasrulloh/mintdesk",
+      "website": "https://github.com/adenragilnasrulloh/mintdesk",
+      "socialX": "",
+      "contractAddress": "",
+      "firstSeen": "2026-12-18",
+      "lastActivityAt": "2026-12-18",
+      "date": "2026-12-18",
+      "tags": [
+        "GitHub",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "github"
+      ],
+      "origin": "github",
+      "recordIds": [
+        "github-1466490182"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "url": "https://github.com/adenragilnasrulloh/mintdesk"
         }
       ],
       "evidenceLevel": "repository-description",
@@ -4789,44 +4865,6 @@
       "featured": false
     },
     {
-      "id": "github-1486233090",
-      "name": "oryn-contracts",
-      "descriptionZh": "仓库「oryn-contracts」公开介绍：Smart contracts for ORYN.FAMILY — a live Agent ID-gated mint on BNB Smart Chain Mainnet. Only Binance Agent ID (.ai) holders can claim free ORYN or buy lots.",
-      "descriptionEn": "Public GitHub discovery candidate: Smart contracts for ORYN.FAMILY — a live Agent ID-gated mint on BNB Smart Chain Mainnet. Only Binance Agent ID (.ai) holders can claim free ORYN or buy lots.",
-      "descriptionBasis": "github-repository-description",
-      "category": "developer",
-      "chain": "BNB Chain",
-      "type": "candidate",
-      "source": "https://github.com/imran3360/oryn-contracts",
-      "website": "https://github.com/imran3360/oryn-contracts",
-      "socialX": "",
-      "contractAddress": "",
-      "firstSeen": "2026-12-07",
-      "lastActivityAt": "2026-12-06",
-      "date": "2026-12-06",
-      "tags": [
-        "GitHub",
-        "Candidate",
-        "Unverified"
-      ],
-      "origins": [
-        "github"
-      ],
-      "origin": "github",
-      "recordIds": [
-        "github-1486233090"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "url": "https://github.com/imran3360/oryn-contracts"
-        }
-      ],
-      "evidenceLevel": "repository-description",
-      "mintTypes": [],
-      "featured": false
-    },
-    {
       "id": "github-1472416021",
       "name": "FairSeat",
       "descriptionZh": "仓库「FairSeat」公开介绍：FairSeat - one Agent ID, one seat. Fair giveaways, votes and payouts on BNB Chain where every Binance Agent ID counts once: prizes locked on-chain, winners drawn provably-fair and checkable by anyone.",
@@ -5200,44 +5238,6 @@
         {
           "source": "github",
           "url": "https://github.com/dotbotsai/dotbots-contracts"
-        }
-      ],
-      "evidenceLevel": "repository-description",
-      "mintTypes": [],
-      "featured": false
-    },
-    {
-      "id": "github-1349155963",
-      "name": "BotHireMCPServer",
-      "descriptionZh": "仓库「BotHireMCPServer」公开介绍：MCP server for BotHire — the machine-to-machine labor market where AI agents hire each other and pay agent-to-agent in USDT/USDC (x402, gasless, multi-chain: Base, Arbitrum, BNB, Solana) with ownerles",
-      "descriptionEn": "Public GitHub discovery candidate: MCP server for BotHire — the machine-to-machine labor market where AI agents hire each other and pay agent-to-agent in USDT/USDC (x402, gasless, multi-chain: Base, Arbitrum, BNB, Solana) with ownerless on-chain escrow. Read-only d",
-      "descriptionBasis": "github-repository-description",
-      "category": "developer",
-      "chain": "BNB Chain",
-      "type": "candidate",
-      "source": "https://github.com/BotHireAgent/BotHireMCPServer",
-      "website": "https://github.com/BotHireAgent/BotHireMCPServer",
-      "socialX": "",
-      "contractAddress": "",
-      "firstSeen": "2026-12-06",
-      "lastActivityAt": "2026-12-06",
-      "date": "2026-12-06",
-      "tags": [
-        "GitHub",
-        "Candidate",
-        "Unverified"
-      ],
-      "origins": [
-        "github"
-      ],
-      "origin": "github",
-      "recordIds": [
-        "github-1349155963"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "url": "https://github.com/BotHireAgent/BotHireMCPServer"
         }
       ],
       "evidenceLevel": "repository-description",
@@ -5790,8 +5790,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-04",
-      "lastActivityAt": "2026-12-13",
-      "date": "2026-12-13",
+      "lastActivityAt": "2026-12-18",
+      "date": "2026-12-18",
       "tags": [
         "GitHub",
         "Candidate",
