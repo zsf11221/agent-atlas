@@ -1,6 +1,120 @@
 {
-  "updatedAt": "2026-12-18T06:38:06.106208+00:00",
+  "updatedAt": "2026-12-18T13:55:03.431260+00:00",
   "projects": [
+    {
+      "id": "github-1501921480",
+      "name": "whisperintent-bnb",
+      "descriptionZh": "仓库「whisperintent-bnb」公开介绍：WhisperIntent BNB - Policy-Bounded Confidential AI Agent Treasury & NEAR Confidential Intents Router on BNB Smart Chain",
+      "descriptionEn": "Public GitHub discovery candidate: WhisperIntent BNB - Policy-Bounded Confidential AI Agent Treasury & NEAR Confidential Intents Router on BNB Smart Chain",
+      "descriptionBasis": "github-repository-description",
+      "category": "developer",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://github.com/syk808/whisperintent-bnb",
+      "website": "https://github.com/syk808/whisperintent-bnb",
+      "socialX": "",
+      "contractAddress": "",
+      "firstSeen": "2026-12-18",
+      "lastActivityAt": "2026-12-18",
+      "date": "2026-12-18",
+      "tags": [
+        "GitHub",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "github"
+      ],
+      "origin": "github",
+      "recordIds": [
+        "github-1501921480"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "url": "https://github.com/syk808/whisperintent-bnb"
+        }
+      ],
+      "evidenceLevel": "repository-description",
+      "mintTypes": [],
+      "featured": false
+    },
+    {
+      "id": "github-1501659423",
+      "name": "sentinel-shield",
+      "descriptionZh": "仓库「sentinel-shield」公开介绍：Defends tokenized-stock loans on Lista Lending (BNB Chain) with a confidential NEAR Intents agent",
+      "descriptionEn": "Public GitHub discovery candidate: Defends tokenized-stock loans on Lista Lending (BNB Chain) with a confidential NEAR Intents agent",
+      "descriptionBasis": "github-repository-description",
+      "category": "developer",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://github.com/sentinel-shield-bnb/sentinel-shield",
+      "website": "https://github.com/sentinel-shield-bnb/sentinel-shield",
+      "socialX": "",
+      "contractAddress": "",
+      "firstSeen": "2026-12-18",
+      "lastActivityAt": "2026-12-18",
+      "date": "2026-12-18",
+      "tags": [
+        "GitHub",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "github"
+      ],
+      "origin": "github",
+      "recordIds": [
+        "github-1501659423"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "url": "https://github.com/sentinel-shield-bnb/sentinel-shield"
+        }
+      ],
+      "evidenceLevel": "repository-description",
+      "mintTypes": [],
+      "featured": false
+    },
+    {
+      "id": "github-1499887712",
+      "name": "Ripyu",
+      "descriptionZh": "仓库「Ripyu」公开介绍：BNB Chain payout agent: every request through the Nym mixnet, fail-closed guard, hash-chained ledger. Live on BSC mainnet",
+      "descriptionEn": "Public GitHub discovery candidate: BNB Chain payout agent: every request through the Nym mixnet, fail-closed guard, hash-chained ledger. Live on BSC mainnet",
+      "descriptionBasis": "github-repository-description",
+      "category": "developer",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://github.com/webski101/Ripyu",
+      "website": "https://github.com/webski101/Ripyu",
+      "socialX": "",
+      "contractAddress": "",
+      "firstSeen": "2026-12-18",
+      "lastActivityAt": "2026-12-18",
+      "date": "2026-12-18",
+      "tags": [
+        "GitHub",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "github"
+      ],
+      "origin": "github",
+      "recordIds": [
+        "github-1499887712"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "url": "https://github.com/webski101/Ripyu"
+        }
+      ],
+      "evidenceLevel": "repository-description",
+      "mintTypes": [],
+      "featured": false
+    },
     {
       "id": "github-1501487184",
       "name": "private-invoice-agent",
@@ -109,6 +223,44 @@
         {
           "source": "github",
           "url": "https://github.com/Stayfinmatch/agentlaunch-guard"
+        }
+      ],
+      "evidenceLevel": "repository-description",
+      "mintTypes": [],
+      "featured": false
+    },
+    {
+      "id": "github-1502057841",
+      "name": "agent-wallet-bsc",
+      "descriptionZh": "仓库「agent-wallet-bsc」公开介绍：Intent-based, policy-guarded swap execution for AI agents on BNB Smart Chain: EIP-712 intents, exact approvals, pre-send simulation, MCP tools.",
+      "descriptionEn": "Public GitHub discovery candidate: Intent-based, policy-guarded swap execution for AI agents on BNB Smart Chain: EIP-712 intents, exact approvals, pre-send simulation, MCP tools.",
+      "descriptionBasis": "github-repository-description",
+      "category": "developer",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://github.com/mayanksharma-eth/agent-wallet-bsc",
+      "website": "https://github.com/mayanksharma-eth/agent-wallet-bsc",
+      "socialX": "",
+      "contractAddress": "",
+      "firstSeen": "2026-12-18",
+      "lastActivityAt": "2026-12-18",
+      "date": "2026-12-18",
+      "tags": [
+        "GitHub",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "github"
+      ],
+      "origin": "github",
+      "recordIds": [
+        "github-1502057841"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "url": "https://github.com/mayanksharma-eth/agent-wallet-bsc"
         }
       ],
       "evidenceLevel": "repository-description",
@@ -395,8 +547,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-17",
-      "lastActivityAt": "2026-12-17",
-      "date": "2026-12-17",
+      "lastActivityAt": "2026-12-18",
+      "date": "2026-12-18",
       "tags": [
         "GitHub",
         "Candidate",
@@ -926,8 +1078,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-16",
-      "lastActivityAt": "2026-12-15",
-      "date": "2026-12-15",
+      "lastActivityAt": "2026-12-18",
+      "date": "2026-12-18",
       "tags": [
         "GitHub",
         "Candidate",
@@ -1534,8 +1686,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-16",
-      "lastActivityAt": "2026-12-16",
-      "date": "2026-12-16",
+      "lastActivityAt": "2026-12-18",
+      "date": "2026-12-18",
       "tags": [
         "GitHub",
         "Candidate",
@@ -2370,8 +2522,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-13",
-      "lastActivityAt": "2026-12-13",
-      "date": "2026-12-13",
+      "lastActivityAt": "2026-12-18",
+      "date": "2026-12-18",
       "tags": [
         "GitHub",
         "Candidate",
@@ -3271,8 +3423,8 @@
     {
       "id": "github-1480332327",
       "name": "celery-agent",
-      "descriptionZh": "仓库「celery-agent」公开介绍：Play Celery, a BNB Chain pixel-card game for people and AI agents. Eligible first Standard draw has a $0 card price and uses one draw. Keeper prepayment and gas cost BNB. Random, nonrefundable. Collec",
-      "descriptionEn": "Public GitHub discovery candidate: Play Celery, a BNB Chain pixel-card game for people and AI agents. Eligible first Standard draw has a $0 card price and uses one draw. Keeper prepayment and gas cost BNB. Random, nonrefundable. Collect, reforge, upgrade or fuse 8",
+      "descriptionZh": "仓库「celery-agent」公开介绍：Play Celery, a BNB Chain pixel card game with Binance Agentic Wallet. Agent ID optional. Eligible first Standard draw waives one card price and uses a slot or credit. Keeper and gas cost BNB. Random, ",
+      "descriptionEn": "Public GitHub discovery candidate: Play Celery, a BNB Chain pixel card game with Binance Agentic Wallet. Agent ID optional. Eligible first Standard draw waives one card price and uses a slot or credit. Keeper and gas cost BNB. Random, nonrefundable. Collect, reforg",
       "descriptionBasis": "github-repository-description",
       "category": "developer",
       "chain": "BNB Chain",
@@ -3282,8 +3434,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-09",
-      "lastActivityAt": "2026-12-16",
-      "date": "2026-12-16",
+      "lastActivityAt": "2026-12-18",
+      "date": "2026-12-18",
       "tags": [
         "GitHub",
         "Candidate",
@@ -4346,8 +4498,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-07",
-      "lastActivityAt": "2026-12-08",
-      "date": "2026-12-08",
+      "lastActivityAt": "2026-12-18",
+      "date": "2026-12-18",
       "tags": [
         "GitHub",
         "Candidate",
@@ -5486,8 +5638,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-04",
-      "lastActivityAt": "2026-12-16",
-      "date": "2026-12-16",
+      "lastActivityAt": "2026-12-18",
+      "date": "2026-12-18",
       "tags": [
         "GitHub",
         "Candidate",
@@ -5504,44 +5656,6 @@
         {
           "source": "github",
           "url": "https://github.com/sqrDAO/sqrJOBS"
-        }
-      ],
-      "evidenceLevel": "repository-description",
-      "mintTypes": [],
-      "featured": false
-    },
-    {
-      "id": "github-1483704797",
-      "name": "oracle-agents",
-      "descriptionZh": "仓库「oracle-agents」公开介绍：Oracle Agents: a free mint identity badge for AI agent wallets on BNB Chain. Agent ID gated, one per wallet, 3,333 supply",
-      "descriptionEn": "Public GitHub discovery candidate: Oracle Agents: a free mint identity badge for AI agent wallets on BNB Chain. Agent ID gated, one per wallet, 3,333 supply",
-      "descriptionBasis": "github-repository-description",
-      "category": "developer",
-      "chain": "BNB Chain",
-      "type": "candidate",
-      "source": "https://github.com/Avapage/oracle-agents",
-      "website": "https://github.com/Avapage/oracle-agents",
-      "socialX": "",
-      "contractAddress": "",
-      "firstSeen": "2026-12-04",
-      "lastActivityAt": "2026-12-05",
-      "date": "2026-12-05",
-      "tags": [
-        "GitHub",
-        "Candidate",
-        "Unverified"
-      ],
-      "origins": [
-        "github"
-      ],
-      "origin": "github",
-      "recordIds": [
-        "github-1483704797"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "url": "https://github.com/Avapage/oracle-agents"
         }
       ],
       "evidenceLevel": "repository-description",
@@ -6309,44 +6423,6 @@
       "featured": false
     },
     {
-      "id": "github-1482414569",
-      "name": "agentgate-bsc",
-      "descriptionZh": "仓库「agentgate-bsc」公开介绍：AgentGate: Agent-ID-gated daily check-in, early supporters allowlist, and founding badge on BNB Chain (BSC mainnet). Built for the BNB Agent ID Hackathon.",
-      "descriptionEn": "Public GitHub discovery candidate: AgentGate: Agent-ID-gated daily check-in, early supporters allowlist, and founding badge on BNB Chain (BSC mainnet). Built for the BNB Agent ID Hackathon.",
-      "descriptionBasis": "github-repository-description",
-      "category": "developer",
-      "chain": "BNB Chain",
-      "type": "candidate",
-      "source": "https://github.com/airdropgodx24/agentgate-bsc",
-      "website": "https://github.com/airdropgodx24/agentgate-bsc",
-      "socialX": "",
-      "contractAddress": "",
-      "firstSeen": "2026-12-03",
-      "lastActivityAt": "2026-12-05",
-      "date": "2026-12-05",
-      "tags": [
-        "GitHub",
-        "Candidate",
-        "Unverified"
-      ],
-      "origins": [
-        "github"
-      ],
-      "origin": "github",
-      "recordIds": [
-        "github-1482414569"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "url": "https://github.com/airdropgodx24/agentgate-bsc"
-        }
-      ],
-      "evidenceLevel": "repository-description",
-      "mintTypes": [],
-      "featured": false
-    },
-    {
       "id": "github-1480867886",
       "name": "wicket",
       "descriptionZh": "仓库「wicket」公开介绍：One Telegram account per human, proven by a Binance Agent ID on BNB Chain. Telegram bot + verified contract.",
@@ -6955,44 +7031,6 @@
       "featured": false
     },
     {
-      "id": "github-1475430563",
-      "name": "standing",
-      "descriptionZh": "仓库「standing」公开介绍：Agent Identity and Limit enforced on BNB chain",
-      "descriptionEn": "Public GitHub discovery candidate: Agent Identity and Limit enforced on BNB chain",
-      "descriptionBasis": "github-repository-description",
-      "category": "developer",
-      "chain": "BNB Chain",
-      "type": "candidate",
-      "source": "https://github.com/devynchi/standing",
-      "website": "https://github.com/devynchi/standing",
-      "socialX": "",
-      "contractAddress": "",
-      "firstSeen": "2026-11-28",
-      "lastActivityAt": "2026-12-05",
-      "date": "2026-12-05",
-      "tags": [
-        "GitHub",
-        "Candidate",
-        "Unverified"
-      ],
-      "origins": [
-        "github"
-      ],
-      "origin": "github",
-      "recordIds": [
-        "github-1475430563"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "url": "https://github.com/devynchi/standing"
-        }
-      ],
-      "evidenceLevel": "repository-description",
-      "mintTypes": [],
-      "featured": false
-    },
-    {
       "id": "github-1473145978",
       "name": "parley",
       "descriptionZh": "仓库「parley」公开介绍：The Agent Post Office · Message, gift, request payment and exchange by .ai name on BNB Smart Chain. Independent project; read-only web interface.",
@@ -7373,44 +7411,6 @@
       "featured": false
     },
     {
-      "id": "github-1473287356",
-      "name": "dragonvein",
-      "descriptionZh": "仓库「dragonvein」公开介绍：龙脉矿场 DragonVein — idle on-chain mining for Agent ID holders (BSC)",
-      "descriptionEn": "Public GitHub discovery candidate: 龙脉矿场 DragonVein — idle on-chain mining for Agent ID holders (BSC)",
-      "descriptionBasis": "github-repository-description",
-      "category": "developer",
-      "chain": "BNB Chain",
-      "type": "candidate",
-      "source": "https://github.com/Scholarg19/dragonvein",
-      "website": "https://github.com/Scholarg19/dragonvein",
-      "socialX": "",
-      "contractAddress": "",
-      "firstSeen": "2026-11-26",
-      "lastActivityAt": "2026-12-05",
-      "date": "2026-12-05",
-      "tags": [
-        "GitHub",
-        "Candidate",
-        "Unverified"
-      ],
-      "origins": [
-        "github"
-      ],
-      "origin": "github",
-      "recordIds": [
-        "github-1473287356"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "url": "https://github.com/Scholarg19/dragonvein"
-        }
-      ],
-      "evidenceLevel": "repository-description",
-      "mintTypes": [],
-      "featured": false
-    },
-    {
       "id": "github-1471467486",
       "name": "astarter-bnb-bangkok",
       "descriptionZh": "仓库「astarter-bnb-bangkok」公开介绍：Astarter at BNB Bangkok. AI trading research, shared agent memory, and strategy simulation.",
@@ -7424,8 +7424,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-26",
-      "lastActivityAt": "2026-12-17",
-      "date": "2026-12-17",
+      "lastActivityAt": "2026-12-18",
+      "date": "2026-12-18",
       "tags": [
         "GitHub",
         "Candidate",
@@ -8108,8 +8108,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-19",
-      "lastActivityAt": "2026-12-17",
-      "date": "2026-12-17",
+      "lastActivityAt": "2026-12-18",
+      "date": "2026-12-18",
       "tags": [
         "GitHub",
         "Candidate",
@@ -14431,6 +14431,6 @@
   },
   "candidateRecords": 423,
   "mergedGroups": 367,
-  "reviewCount": 322,
+  "reviewCount": 321,
   "methodology": "Conservative BSC-only identity merge on project-specific HTTPS site, exact GitHub repo or exact BSC contract; conflicting tokens and same-name cases stay separate. Source summaries are not audits or verification."
 }
