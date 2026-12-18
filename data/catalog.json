@@ -1,6 +1,82 @@
 {
-  "updatedAt": "2026-12-17T21:15:22.719549+00:00",
+  "updatedAt": "2026-12-18T00:45:05.851836+00:00",
   "projects": [
+    {
+      "id": "github-1501317258",
+      "name": "agentpurse",
+      "descriptionZh": "仓库「agentpurse」公开介绍：A spending account for AI agents whose limits are encrypted, even from the agent. Zama FHEVM on BNB Smart Chain testnet. Built by an AI agent system.",
+      "descriptionEn": "Public GitHub discovery candidate: A spending account for AI agents whose limits are encrypted, even from the agent. Zama FHEVM on BNB Smart Chain testnet. Built by an AI agent system.",
+      "descriptionBasis": "github-repository-description",
+      "category": "developer",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://github.com/moneymind-agent/agentpurse",
+      "website": "https://github.com/moneymind-agent/agentpurse",
+      "socialX": "",
+      "contractAddress": "",
+      "firstSeen": "2026-12-18",
+      "lastActivityAt": "2026-12-18",
+      "date": "2026-12-18",
+      "tags": [
+        "GitHub",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "github"
+      ],
+      "origin": "github",
+      "recordIds": [
+        "github-1501317258"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "url": "https://github.com/moneymind-agent/agentpurse"
+        }
+      ],
+      "evidenceLevel": "repository-description",
+      "mintTypes": [],
+      "featured": false
+    },
+    {
+      "id": "github-1501264916",
+      "name": "agentlaunch-guard",
+      "descriptionZh": "仓库「agentlaunch-guard」公开介绍：Pre-trade BSC provenance, bonding-curve whale risk & sanctions guard for Fetch.ai Agent Launch (@fetchai/agent-launch-sdk & uAgents)",
+      "descriptionEn": "Public GitHub discovery candidate: Pre-trade BSC provenance, bonding-curve whale risk & sanctions guard for Fetch.ai Agent Launch (@fetchai/agent-launch-sdk & uAgents)",
+      "descriptionBasis": "github-repository-description",
+      "category": "developer",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://github.com/Stayfinmatch/agentlaunch-guard",
+      "website": "https://github.com/Stayfinmatch/agentlaunch-guard",
+      "socialX": "",
+      "contractAddress": "",
+      "firstSeen": "2026-12-18",
+      "lastActivityAt": "2026-12-17",
+      "date": "2026-12-17",
+      "tags": [
+        "GitHub",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "github"
+      ],
+      "origin": "github",
+      "recordIds": [
+        "github-1501264916"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "url": "https://github.com/Stayfinmatch/agentlaunch-guard"
+        }
+      ],
+      "evidenceLevel": "repository-description",
+      "mintTypes": [],
+      "featured": false
+    },
     {
       "id": "github-1501171363",
       "name": "zama-agent-budget",
@@ -1181,8 +1257,8 @@
     {
       "id": "github-1498502623",
       "name": "nymlane",
-      "descriptionZh": "仓库「nymlane」公开介绍：Fail-closed Nym mixnet routing for BNB Chain wallets and agents: every RPC call crosses the mixnet or is blocked.",
-      "descriptionEn": "Public GitHub discovery candidate: Fail-closed Nym mixnet routing for BNB Chain wallets and agents: every RPC call crosses the mixnet or is blocked.",
+      "descriptionZh": "仓库「nymlane」公开介绍：Fail-closed Nym mixnet privacy layer for BNB Chain & opBNB wallets, apps, and agents (browser WASM, Chrome MV3, viem SDK).",
+      "descriptionEn": "Public GitHub discovery candidate: Fail-closed Nym mixnet privacy layer for BNB Chain & opBNB wallets, apps, and agents (browser WASM, Chrome MV3, viem SDK).",
       "descriptionBasis": "github-repository-description",
       "category": "developer",
       "chain": "BNB Chain",
@@ -1192,8 +1268,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-16",
-      "lastActivityAt": "2026-12-17",
-      "date": "2026-12-17",
+      "lastActivityAt": "2026-12-18",
+      "date": "2026-12-18",
       "tags": [
         "GitHub",
         "Candidate",
@@ -3776,8 +3852,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-08",
-      "lastActivityAt": "2026-12-15",
-      "date": "2026-12-15",
+      "lastActivityAt": "2026-12-17",
+      "date": "2026-12-17",
       "tags": [
         "GitHub",
         "Candidate",
@@ -5314,82 +5390,6 @@
         {
           "source": "github",
           "url": "https://github.com/RozoAI/rozo-checkout-skill"
-        }
-      ],
-      "evidenceLevel": "repository-description",
-      "mintTypes": [],
-      "featured": false
-    },
-    {
-      "id": "github-1463985144",
-      "name": "mintguard",
-      "descriptionZh": "仓库「mintguard」公开介绍：MintGuard — NFT Mint Verifier for BNB Chain with Agent ID identity and reputation checks. Built for #BuildHybridAI 2026.",
-      "descriptionEn": "Public GitHub discovery candidate: MintGuard — NFT Mint Verifier for BNB Chain with Agent ID identity and reputation checks. Built for #BuildHybridAI 2026.",
-      "descriptionBasis": "github-repository-description",
-      "category": "developer",
-      "chain": "BNB Chain",
-      "type": "candidate",
-      "source": "https://github.com/adenragilnasrulloh/mintguard",
-      "website": "https://github.com/adenragilnasrulloh/mintguard",
-      "socialX": "",
-      "contractAddress": "",
-      "firstSeen": "2026-12-05",
-      "lastActivityAt": "2026-12-05",
-      "date": "2026-12-05",
-      "tags": [
-        "GitHub",
-        "Candidate",
-        "Unverified"
-      ],
-      "origins": [
-        "github"
-      ],
-      "origin": "github",
-      "recordIds": [
-        "github-1463985144"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "url": "https://github.com/adenragilnasrulloh/mintguard"
-        }
-      ],
-      "evidenceLevel": "repository-description",
-      "mintTypes": [],
-      "featured": false
-    },
-    {
-      "id": "github-1484220588",
-      "name": "Bond-Your-Agent-Promise",
-      "descriptionZh": "仓库「Bond-Your-Agent-Promise」公开介绍：BNB bond escrow for Binance Agent ID holders: kept promises return the bond, broken promises pay the counterparty.",
-      "descriptionEn": "Public GitHub discovery candidate: BNB bond escrow for Binance Agent ID holders: kept promises return the bond, broken promises pay the counterparty.",
-      "descriptionBasis": "github-repository-description",
-      "category": "developer",
-      "chain": "BNB Chain",
-      "type": "candidate",
-      "source": "https://github.com/Omooii/Bond-Your-Agent-Promise",
-      "website": "https://github.com/Omooii/Bond-Your-Agent-Promise",
-      "socialX": "",
-      "contractAddress": "",
-      "firstSeen": "2026-12-05",
-      "lastActivityAt": "2026-12-05",
-      "date": "2026-12-05",
-      "tags": [
-        "GitHub",
-        "Candidate",
-        "Unverified"
-      ],
-      "origins": [
-        "github"
-      ],
-      "origin": "github",
-      "recordIds": [
-        "github-1484220588"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "url": "https://github.com/Omooii/Bond-Your-Agent-Promise"
         }
       ],
       "evidenceLevel": "repository-description",
@@ -13754,7 +13754,7 @@
         },
         {
           "source": "dex",
-          "url": "https://dexscreener.com/bsc/0xe013ed0da9e0e8776f7d29494e0d3cf4f29bd60e01c71974c6421930587e011d"
+          "url": "https://dexscreener.com/bsc/0xe56041cddbb46db01c67b7a62684f428a04db8c6"
         }
       ],
       "evidenceLevel": "source-backed-product",
