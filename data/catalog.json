@@ -1,6 +1,44 @@
 {
-  "updatedAt": "2026-12-18T22:49:40.965434+00:00",
+  "updatedAt": "2026-12-19T02:14:26.319882+00:00",
   "projects": [
+    {
+      "id": "github-1502748324",
+      "name": "bnb-agent-id-projects",
+      "descriptionZh": "仓库「bnb-agent-id-projects」公开介绍：Live BNB Chain projects for Agent ID holders, verified contracts and agent-ready mint and claim calls.",
+      "descriptionEn": "Public GitHub discovery candidate: Live BNB Chain projects for Agent ID holders, verified contracts and agent-ready mint and claim calls.",
+      "descriptionBasis": "github-repository-description",
+      "category": "developer",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://github.com/claudbinance/bnb-agent-id-projects",
+      "website": "https://github.com/claudbinance/bnb-agent-id-projects",
+      "socialX": "",
+      "contractAddress": "",
+      "firstSeen": "2026-12-19",
+      "lastActivityAt": "2026-12-19",
+      "date": "2026-12-19",
+      "tags": [
+        "GitHub",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "github"
+      ],
+      "origin": "github",
+      "recordIds": [
+        "github-1502748324"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "url": "https://github.com/claudbinance/bnb-agent-id-projects"
+        }
+      ],
+      "evidenceLevel": "repository-description",
+      "mintTypes": [],
+      "featured": false
+    },
     {
       "id": "github-1501921480",
       "name": "whisperintent-bnb",
@@ -623,8 +661,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-17",
-      "lastActivityAt": "2026-12-18",
-      "date": "2026-12-18",
+      "lastActivityAt": "2026-12-19",
+      "date": "2026-12-19",
       "tags": [
         "GitHub",
         "Candidate",
@@ -3662,8 +3700,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-09",
-      "lastActivityAt": "2026-12-18",
-      "date": "2026-12-18",
+      "lastActivityAt": "2026-12-19",
+      "date": "2026-12-19",
       "tags": [
         "GitHub",
         "Candidate",
@@ -5321,44 +5359,6 @@
       "featured": false
     },
     {
-      "id": "github-1473393972",
-      "name": "alpha402-agent",
-      "descriptionZh": "仓库「alpha402-agent」公开介绍：Open-source BNB Chain .ai Agent ID & x402 v2 / B402 quantitative prediction-market pricing, cross-venue arbitrage, and pay-per-call AI intelligence stack.",
-      "descriptionEn": "Public GitHub discovery candidate: Open-source BNB Chain .ai Agent ID & x402 v2 / B402 quantitative prediction-market pricing, cross-venue arbitrage, and pay-per-call AI intelligence stack.",
-      "descriptionBasis": "github-repository-description",
-      "category": "developer",
-      "chain": "BNB Chain",
-      "type": "candidate",
-      "source": "https://github.com/cjc-0/alpha402-agent",
-      "website": "https://github.com/cjc-0/alpha402-agent",
-      "socialX": "",
-      "contractAddress": "",
-      "firstSeen": "2026-12-06",
-      "lastActivityAt": "2026-12-06",
-      "date": "2026-12-06",
-      "tags": [
-        "GitHub",
-        "Candidate",
-        "Unverified"
-      ],
-      "origins": [
-        "github"
-      ],
-      "origin": "github",
-      "recordIds": [
-        "github-1473393972"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "url": "https://github.com/cjc-0/alpha402-agent"
-        }
-      ],
-      "evidenceLevel": "repository-description",
-      "mintTypes": [],
-      "featured": false
-    },
-    {
       "id": "github-1485628499",
       "name": "agenx",
       "descriptionZh": "仓库「agenx」公开介绍：AgenX (AGENX): a fair token mint on BNB Smart Chain that only Agent ID holders can use. Contracts, tests, site and tools.",
@@ -5790,8 +5790,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-04",
-      "lastActivityAt": "2026-12-18",
-      "date": "2026-12-18",
+      "lastActivityAt": "2026-12-19",
+      "date": "2026-12-19",
       "tags": [
         "GitHub",
         "Candidate",
@@ -7804,8 +7804,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-22",
-      "lastActivityAt": "2026-12-18",
-      "date": "2026-12-18",
+      "lastActivityAt": "2026-12-19",
+      "date": "2026-12-19",
       "tags": [
         "GitHub",
         "Candidate",
@@ -8298,8 +8298,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-18",
-      "lastActivityAt": "2026-12-18",
-      "date": "2026-12-18",
+      "lastActivityAt": "2026-12-19",
+      "date": "2026-12-19",
       "tags": [
         "GitHub",
         "Candidate",
@@ -9742,13 +9742,13 @@
       "category": "token",
       "chain": "BNB Chain",
       "type": "candidate",
-      "source": "https://dexscreener.com/bsc/0x3daf8a0fb4ad9e56d77abb601a98287a2fbb5fb2",
+      "source": "https://dexscreener.com/bsc/0x9dcb70b51d235a7ed6e6d23bef61e47991d7528f",
       "website": "https://auggyis.gold",
       "socialX": "https://x.com/AUGGYisGOLD",
       "contractAddress": "0xb51efbbee23982e73e08c3caa513322532a57777",
       "firstSeen": "2026-11-10",
-      "lastActivityAt": "2026-09-09",
-      "date": "2026-09-09",
+      "lastActivityAt": "2026-09-16",
+      "date": "2026-09-16",
       "tags": [
         "DEX Screener",
         "Candidate",
@@ -9764,7 +9764,7 @@
       "sources": [
         {
           "source": "dex",
-          "url": "https://dexscreener.com/bsc/0x3daf8a0fb4ad9e56d77abb601a98287a2fbb5fb2"
+          "url": "https://dexscreener.com/bsc/0x9dcb70b51d235a7ed6e6d23bef61e47991d7528f"
         }
       ],
       "evidenceLevel": "early-lead",
@@ -10961,8 +10961,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-08",
-      "lastActivityAt": "2026-12-18",
-      "date": "2026-12-18",
+      "lastActivityAt": "2026-12-19",
+      "date": "2026-12-19",
       "tags": [
         "GitHub",
         "Candidate",
@@ -12475,8 +12475,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-06",
-      "lastActivityAt": "2026-12-17",
-      "date": "2026-12-17",
+      "lastActivityAt": "2026-12-19",
+      "date": "2026-12-19",
       "tags": [
         "GitHub",
         "Candidate",
@@ -13456,8 +13456,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-03",
-      "lastActivityAt": "2026-12-18",
-      "date": "2026-12-18",
+      "lastActivityAt": "2026-12-19",
+      "date": "2026-12-19",
       "tags": [
         "GitHub",
         "Candidate",
@@ -13792,7 +13792,7 @@
         },
         {
           "source": "dex",
-          "url": "https://dexscreener.com/bsc/0x0fc5a0f0167bc4003066ae60289c40b93f935b9a"
+          "url": "https://dexscreener.com/bsc/0xe56041cddbb46db01c67b7a62684f428a04db8c6"
         }
       ],
       "evidenceLevel": "source-backed-product",
@@ -13905,8 +13905,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-01",
-      "lastActivityAt": "2026-12-18",
-      "date": "2026-12-18",
+      "lastActivityAt": "2026-12-19",
+      "date": "2026-12-19",
       "tags": [
         "GitHub",
         "Candidate",
@@ -13981,8 +13981,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-01",
-      "lastActivityAt": "2026-12-18",
-      "date": "2026-12-18",
+      "lastActivityAt": "2026-12-19",
+      "date": "2026-12-19",
       "tags": [
         "GitHub",
         "Candidate",
