@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T07:59:32.706592+00:00",
+  "updatedAt": "2026-12-19T14:13:22.784529+00:00",
   "items": [
     {
       "id": "x-post-2121420724619575525",
@@ -1875,6 +1875,15 @@
       "source": "https://github.com/blocktruthdao/binance_agentic_bsc_operations"
     },
     {
+      "name": "veilagent",
+      "reason": "same-name-different-identity-review",
+      "recordIds": [
+        "github-1498781091",
+        "github-1503280959"
+      ],
+      "source": "https://github.com/newgodev/veilagent"
+    },
+    {
       "name": "Agentic X402",
       "reason": "same-name-different-identity-review",
       "recordIds": [
@@ -1902,14 +1911,14 @@
       "name": "Agentic Coin",
       "reason": "same-name-different-identity-review",
       "recordIds": [
+        "dex-bsc-0x1758ad433aa43ddb5c4ccd92fb596e28c26cffff",
         "dex-bsc-0x1ea477bc3c657210c05c839bd622f28ebca9ffff",
         "dex-bsc-0x2860ba3d03d2f66a458af820ee76466a0b227777",
         "dex-bsc-0x2be34417b6eda86a1dd6e596939dbfc5fc297777",
         "dex-bsc-0x3aaa8411a4c18ba9df087ababde527c20bd97777",
-        "dex-bsc-0x3f9dae76c6fec40b898f8b9da3002a4192e27777",
-        "dex-bsc-0x5031e7930dc8c115ad3f56d2556be91c9da1ffff"
+        "dex-bsc-0x3f9dae76c6fec40b898f8b9da3002a4192e27777"
       ],
-      "source": "https://dexscreener.com/bsc/0x1ea477bc3c657210c05c839bd622f28ebca9ffff:4meme"
+      "source": "https://dexscreener.com/bsc/0x1758ad433aa43ddb5c4ccd92fb596e28c26cffff:4meme"
     },
     {
       "name": "Agentic Protocol",
