@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T18:28:48.941064+00:00",
+  "updatedAt": "2026-12-19T22:12:16.918111+00:00",
   "projects": [
     {
       "id": "github-1502922504",
@@ -192,6 +192,44 @@
       "featured": false
     },
     {
+      "id": "github-1503609975",
+      "name": "nullcap",
+      "descriptionZh": "仓库「nullcap」公开介绍：Confidential AI Agent Spending Vault (Zama FHEVM ERC-7984), Nym 5-Hop Mixnet RPC Shield, Official AnomaPay ARM Studio & 16-Vector EIP-7702 Anti-Drain Firewall on BNB Chain",
+      "descriptionEn": "Public GitHub discovery candidate: Confidential AI Agent Spending Vault (Zama FHEVM ERC-7984), Nym 5-Hop Mixnet RPC Shield, Official AnomaPay ARM Studio & 16-Vector EIP-7702 Anti-Drain Firewall on BNB Chain",
+      "descriptionBasis": "github-repository-description",
+      "category": "developer",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://github.com/oxbfnohom/nullcap",
+      "website": "https://github.com/oxbfnohom/nullcap",
+      "socialX": "",
+      "contractAddress": "",
+      "firstSeen": "2026-12-19",
+      "lastActivityAt": "2026-12-19",
+      "date": "2026-12-19",
+      "tags": [
+        "GitHub",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "github"
+      ],
+      "origin": "github",
+      "recordIds": [
+        "github-1503609975"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "url": "https://github.com/oxbfnohom/nullcap"
+        }
+      ],
+      "evidenceLevel": "repository-description",
+      "mintTypes": [],
+      "featured": false
+    },
+    {
       "id": "github-1503243668",
       "name": "lusentinel-site",
       "descriptionZh": "仓库「lusentinel-site」公开介绍：LUSENTINEL private receipts for AI agents on BNB Chain",
@@ -340,6 +378,44 @@
         }
       ],
       "evidenceLevel": "early-lead",
+      "mintTypes": [],
+      "featured": false
+    },
+    {
+      "id": "github-1503698277",
+      "name": "404agent",
+      "descriptionZh": "仓库「404agent」公开介绍：404Agent — private AI agent payments with policy controls and a Hinkal MCP/SDK dry-run on BNB Chain.",
+      "descriptionEn": "Public GitHub discovery candidate: 404Agent — private AI agent payments with policy controls and a Hinkal MCP/SDK dry-run on BNB Chain.",
+      "descriptionBasis": "github-repository-description",
+      "category": "developer",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://github.com/Ghost403-ux/404agent",
+      "website": "https://github.com/Ghost403-ux/404agent",
+      "socialX": "",
+      "contractAddress": "",
+      "firstSeen": "2026-12-19",
+      "lastActivityAt": "2026-12-19",
+      "date": "2026-12-19",
+      "tags": [
+        "GitHub",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "github"
+      ],
+      "origin": "github",
+      "recordIds": [
+        "github-1503698277"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "url": "https://github.com/Ghost403-ux/404agent"
+        }
+      ],
+      "evidenceLevel": "repository-description",
       "mintTypes": [],
       "featured": false
     },
@@ -1410,8 +1486,8 @@
     {
       "id": "github-1499898820",
       "name": "celery-web",
-      "descriptionZh": "仓库「celery-web」公开介绍：Celery is a BNB Chain pixel card game for people and AI agents. Try 14 practice packs free without a wallet, or use Binance Agentic Wallet to check a first Standard draw. Agent ID optional. Eligible a",
-      "descriptionEn": "Public GitHub discovery candidate: Celery is a BNB Chain pixel card game for people and AI agents. Try 14 practice packs free without a wallet, or use Binance Agentic Wallet to check a first Standard draw. Agent ID optional. Eligible addresses can waive one card pr",
+      "descriptionZh": "仓库「celery-web」公开介绍：Celery · Pixel cards on BNB Chain for players and AI agents. Try 14 practice packs without a wallet. For a live draw, check your quote first. Eligible addresses can use a slot or credit to waive one S",
+      "descriptionEn": "Public GitHub discovery candidate: Celery · Pixel cards on BNB Chain for players and AI agents. Try 14 practice packs without a wallet. For a live draw, check your quote first. Eligible addresses can use a slot or credit to waive one Standard card price once. Keepe",
       "descriptionBasis": "github-repository-description",
       "category": "developer",
       "chain": "BNB Chain",
@@ -1421,8 +1497,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-17",
-      "lastActivityAt": "2026-12-18",
-      "date": "2026-12-18",
+      "lastActivityAt": "2026-12-19",
+      "date": "2026-12-19",
       "tags": [
         "GitHub",
         "Candidate",
@@ -2864,8 +2940,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-13",
-      "lastActivityAt": "2026-12-18",
-      "date": "2026-12-18",
+      "lastActivityAt": "2026-12-19",
+      "date": "2026-12-19",
       "tags": [
         "GitHub",
         "Candidate",
@@ -6879,44 +6955,6 @@
       "featured": false
     },
     {
-      "id": "github-1452250643",
-      "name": "sentinel-guardian-agent",
-      "descriptionZh": "仓库「sentinel-guardian-agent」公开介绍：AI guardian for Agent ID wallets on BNB Chain — verifies every mint/claim on-chain before acting, executes only inside user-set Safety Rails, and logs every decision on-chain.",
-      "descriptionEn": "Public GitHub discovery candidate: AI guardian for Agent ID wallets on BNB Chain — verifies every mint/claim on-chain before acting, executes only inside user-set Safety Rails, and logs every decision on-chain.",
-      "descriptionBasis": "github-repository-description",
-      "category": "developer",
-      "chain": "BNB Chain",
-      "type": "candidate",
-      "source": "https://github.com/alfasurya91/sentinel-guardian-agent",
-      "website": "https://github.com/alfasurya91/sentinel-guardian-agent",
-      "socialX": "",
-      "contractAddress": "",
-      "firstSeen": "2026-12-01",
-      "lastActivityAt": "2026-12-06",
-      "date": "2026-12-06",
-      "tags": [
-        "GitHub",
-        "Candidate",
-        "Unverified"
-      ],
-      "origins": [
-        "github"
-      ],
-      "origin": "github",
-      "recordIds": [
-        "github-1452250643"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "url": "https://github.com/alfasurya91/sentinel-guardian-agent"
-        }
-      ],
-      "evidenceLevel": "repository-description",
-      "mintTypes": [],
-      "featured": false
-    },
-    {
       "id": "github-1473093355",
       "name": "Contracts",
       "descriptionZh": "仓库「Contracts」公开介绍：Orvyn's smart contracts on BNB Chain: agent registry, jobs escrow, OrvynPay, OrvynID, RNG and price feeds.",
@@ -7369,44 +7407,6 @@
         }
       ],
       "evidenceLevel": "early-lead",
-      "mintTypes": [],
-      "featured": false
-    },
-    {
-      "id": "github-1463716181",
-      "name": "agentcheck",
-      "descriptionZh": "仓库「agentcheck」公开介绍：AgentCheck — daily check-in dApp for Binance Agent ID holders on BNB Chain (Binance Agent ID Hackathon)",
-      "descriptionEn": "Public GitHub discovery candidate: AgentCheck — daily check-in dApp for Binance Agent ID holders on BNB Chain (Binance Agent ID Hackathon)",
-      "descriptionBasis": "github-repository-description",
-      "category": "developer",
-      "chain": "BNB Chain",
-      "type": "candidate",
-      "source": "https://github.com/Jansryo/agentcheck",
-      "website": "https://github.com/Jansryo/agentcheck",
-      "socialX": "",
-      "contractAddress": "",
-      "firstSeen": "2026-11-28",
-      "lastActivityAt": "2026-12-06",
-      "date": "2026-12-06",
-      "tags": [
-        "GitHub",
-        "Candidate",
-        "Unverified"
-      ],
-      "origins": [
-        "github"
-      ],
-      "origin": "github",
-      "recordIds": [
-        "github-1463716181"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "url": "https://github.com/Jansryo/agentcheck"
-        }
-      ],
-      "evidenceLevel": "repository-description",
       "mintTypes": [],
       "featured": false
     },
