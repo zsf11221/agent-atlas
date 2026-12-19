@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T14:13:17.602487+00:00",
+  "updatedAt": "2026-12-19T18:28:43.310844+00:00",
   "methodology": "Curated ecosystem sources plus public GitHub discovery. GitHub candidates are NOT independently verified; no automatic contract, mint or social audit.",
   "projects": [
     {
@@ -980,6 +980,60 @@
       "githubStars": 0
     },
     {
+      "id": "github-1345070784",
+      "name": "flap-sh",
+      "symbol": "GH",
+      "category": "developer",
+      "chain": "BNB Chain (unverified)",
+      "type": "candidate",
+      "stage": "unverified",
+      "source": "https://github.com/flaplaunchpad/flap-sh",
+      "website": "https://github.com/flaplaunchpad/flap-sh",
+      "descriptionZh": "GitHub 公开候选项目：Flap Official Monorepo: reference contracts, vault & app UI template, agent skills, typed address registry and full developer docs for the Flap token launch protocol on BNB Chain, Base, X Layer, Monad and Robinhood Chain.",
+      "descriptionEn": "Public GitHub discovery candidate: Flap Official Monorepo: reference contracts, vault & app UI template, agent skills, typed address registry and full developer docs for the Flap token launch protocol on BNB Chain, Base, X Layer, Monad and Robinhood Chain.",
+      "tags": [
+        "GitHub",
+        "Candidate",
+        "Unverified"
+      ],
+      "mint": "unknown",
+      "evidence": "GitHub public repository metadata; independent verification pending",
+      "date": "2026-08-24",
+      "firstSeen": "2026-12-17",
+      "lastCheckedAt": "2026-12-18T18:56:54.854540+00:00",
+      "lastActivityAt": "2026-12-19",
+      "discoverySource": "github-search",
+      "verification": "repository-exists-only",
+      "githubStars": 112
+    },
+    {
+      "id": "github-1485932266",
+      "name": "DragonMarket",
+      "symbol": "GH",
+      "category": "developer",
+      "chain": "BNB Chain (unverified)",
+      "type": "candidate",
+      "stage": "unverified",
+      "source": "https://github.com/cuongnguyen789/DragonMarket",
+      "website": "https://github.com/cuongnguyen789/DragonMarket",
+      "descriptionZh": "GitHub 公开候选项目：DragonMarket - On-chain game with Binance Agent ID on BNB Chain",
+      "descriptionEn": "Public GitHub discovery candidate: DragonMarket - On-chain game with Binance Agent ID on BNB Chain",
+      "tags": [
+        "GitHub",
+        "Candidate",
+        "Unverified"
+      ],
+      "mint": "unknown",
+      "evidence": "GitHub public repository metadata; independent verification pending",
+      "date": "2026-12-06",
+      "firstSeen": "2026-12-06",
+      "lastCheckedAt": "2026-12-06T17:54:10.839964+00:00",
+      "lastActivityAt": "2026-12-19",
+      "discoverySource": "github-search",
+      "verification": "repository-exists-only",
+      "githubStars": 0
+    },
+    {
       "id": "github-1498502623",
       "name": "nymlane",
       "symbol": "GH",
@@ -1383,33 +1437,6 @@
       "discoverySource": "github-search",
       "verification": "repository-exists-only",
       "githubStars": 0
-    },
-    {
-      "id": "github-1345070784",
-      "name": "flap-sh",
-      "symbol": "GH",
-      "category": "developer",
-      "chain": "BNB Chain (unverified)",
-      "type": "candidate",
-      "stage": "unverified",
-      "source": "https://github.com/flaplaunchpad/flap-sh",
-      "website": "https://github.com/flaplaunchpad/flap-sh",
-      "descriptionZh": "GitHub 公开候选项目：Flap Official Monorepo: reference contracts, vault & app UI template, agent skills, typed address registry and full developer docs for the Flap token launch protocol on BNB Chain, Base, X Layer, Monad and Robinhood Chain.",
-      "descriptionEn": "Public GitHub discovery candidate: Flap Official Monorepo: reference contracts, vault & app UI template, agent skills, typed address registry and full developer docs for the Flap token launch protocol on BNB Chain, Base, X Layer, Monad and Robinhood Chain.",
-      "tags": [
-        "GitHub",
-        "Candidate",
-        "Unverified"
-      ],
-      "mint": "unknown",
-      "evidence": "GitHub public repository metadata; independent verification pending",
-      "date": "2026-08-24",
-      "firstSeen": "2026-12-17",
-      "lastCheckedAt": "2026-12-18T18:56:54.854540+00:00",
-      "lastActivityAt": "2026-12-18",
-      "discoverySource": "github-search",
-      "verification": "repository-exists-only",
-      "githubStars": 112
     },
     {
       "id": "github-1493899719",
@@ -2135,33 +2162,6 @@
       "date": "2026-12-16",
       "firstSeen": "2026-12-16",
       "lastCheckedAt": "2026-12-16T01:14:56.557559+00:00",
-      "lastActivityAt": "2026-12-16",
-      "discoverySource": "github-search",
-      "verification": "repository-exists-only",
-      "githubStars": 0
-    },
-    {
-      "id": "github-1485932266",
-      "name": "DragonMarket",
-      "symbol": "GH",
-      "category": "developer",
-      "chain": "BNB Chain (unverified)",
-      "type": "candidate",
-      "stage": "unverified",
-      "source": "https://github.com/cuongnguyen789/DragonMarket",
-      "website": "https://github.com/cuongnguyen789/DragonMarket",
-      "descriptionZh": "GitHub 公开候选项目：DragonMarket - On-chain game with Binance Agent ID on BNB Chain",
-      "descriptionEn": "Public GitHub discovery candidate: DragonMarket - On-chain game with Binance Agent ID on BNB Chain",
-      "tags": [
-        "GitHub",
-        "Candidate",
-        "Unverified"
-      ],
-      "mint": "unknown",
-      "evidence": "GitHub public repository metadata; independent verification pending",
-      "date": "2026-12-06",
-      "firstSeen": "2026-12-06",
-      "lastCheckedAt": "2026-12-06T17:54:10.839964+00:00",
       "lastActivityAt": "2026-12-16",
       "discoverySource": "github-search",
       "verification": "repository-exists-only",

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T14:13:22.784529+00:00",
+  "updatedAt": "2026-12-19T18:28:48.941064+00:00",
   "projects": [
     {
       "id": "github-1502922504",
@@ -1231,8 +1231,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-17",
-      "lastActivityAt": "2026-12-18",
-      "date": "2026-12-18",
+      "lastActivityAt": "2026-12-19",
+      "date": "2026-12-19",
       "tags": [
         "GitHub",
         "Candidate",
@@ -5486,8 +5486,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-06",
-      "lastActivityAt": "2026-12-16",
-      "date": "2026-12-16",
+      "lastActivityAt": "2026-12-19",
+      "date": "2026-12-19",
       "tags": [
         "GitHub",
         "Candidate",
@@ -13868,7 +13868,7 @@
         },
         {
           "source": "dex",
-          "url": "https://dexscreener.com/bsc/0x5177ff8870af5475d235f26d094aafd503eb73d7b201175d83199471aff38acf"
+          "url": "https://dexscreener.com/bsc/0xe56041cddbb46db01c67b7a62684f428a04db8c6"
         }
       ],
       "evidenceLevel": "source-backed-product",
