@@ -1,6 +1,82 @@
 {
-  "updatedAt": "2026-12-19T02:14:26.319882+00:00",
+  "updatedAt": "2026-12-19T07:59:32.706592+00:00",
   "projects": [
+    {
+      "id": "github-1502884808",
+      "name": "veilport",
+      "descriptionZh": "仓库「veilport」公开介绍：BNB Smart Chain testnet wallet and agent routed through the Nym mixnet, with fail-closed leak guard and reproducible routing report",
+      "descriptionEn": "Public GitHub discovery candidate: BNB Smart Chain testnet wallet and agent routed through the Nym mixnet, with fail-closed leak guard and reproducible routing report",
+      "descriptionBasis": "github-repository-description",
+      "category": "developer",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://github.com/ralphcoins/veilport",
+      "website": "https://github.com/ralphcoins/veilport",
+      "socialX": "",
+      "contractAddress": "",
+      "firstSeen": "2026-12-19",
+      "lastActivityAt": "2026-12-19",
+      "date": "2026-12-19",
+      "tags": [
+        "GitHub",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "github"
+      ],
+      "origin": "github",
+      "recordIds": [
+        "github-1502884808"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "url": "https://github.com/ralphcoins/veilport"
+        }
+      ],
+      "evidenceLevel": "repository-description",
+      "mintTypes": [],
+      "featured": false
+    },
+    {
+      "id": "github-1498781136",
+      "name": "shielded-agent-rpc",
+      "descriptionZh": "仓库「shielded-agent-rpc」公开介绍：Private RPC for BNB Chain AI agents via Nym mixnet — declared flows, routing report, fail-closed, phone 5/5 live proof.",
+      "descriptionEn": "Public GitHub discovery candidate: Private RPC for BNB Chain AI agents via Nym mixnet — declared flows, routing report, fail-closed, phone 5/5 live proof.",
+      "descriptionBasis": "github-repository-description",
+      "category": "developer",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://github.com/Rush69/shielded-agent-rpc",
+      "website": "https://github.com/Rush69/shielded-agent-rpc",
+      "socialX": "",
+      "contractAddress": "",
+      "firstSeen": "2026-12-19",
+      "lastActivityAt": "2026-12-19",
+      "date": "2026-12-19",
+      "tags": [
+        "GitHub",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "github"
+      ],
+      "origin": "github",
+      "recordIds": [
+        "github-1498781136"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "url": "https://github.com/Rush69/shielded-agent-rpc"
+        }
+      ],
+      "evidenceLevel": "repository-description",
+      "mintTypes": [],
+      "featured": false
+    },
     {
       "id": "github-1502748324",
       "name": "bnb-agent-id-projects",
@@ -205,8 +281,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-18",
-      "lastActivityAt": "2026-12-18",
-      "date": "2026-12-18",
+      "lastActivityAt": "2026-12-19",
+      "date": "2026-12-19",
       "tags": [
         "GitHub",
         "Candidate",
@@ -243,8 +319,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-18",
-      "lastActivityAt": "2026-12-18",
-      "date": "2026-12-18",
+      "lastActivityAt": "2026-12-19",
+      "date": "2026-12-19",
       "tags": [
         "GitHub",
         "Candidate",
@@ -1800,8 +1876,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-16",
-      "lastActivityAt": "2026-12-15",
-      "date": "2026-12-15",
+      "lastActivityAt": "2026-12-19",
+      "date": "2026-12-19",
       "tags": [
         "GitHub",
         "Candidate",
@@ -2750,8 +2826,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-13",
-      "lastActivityAt": "2026-12-18",
-      "date": "2026-12-18",
+      "lastActivityAt": "2026-12-19",
+      "date": "2026-12-19",
       "tags": [
         "GitHub",
         "Candidate",
@@ -2826,8 +2902,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-13",
-      "lastActivityAt": "2026-12-07",
-      "date": "2026-12-07",
+      "lastActivityAt": "2026-12-19",
+      "date": "2026-12-19",
       "tags": [
         "GitHub",
         "Candidate",
@@ -5169,44 +5245,6 @@
       "featured": false
     },
     {
-      "id": "github-1486008456",
-      "name": "shadow-markets",
-      "descriptionZh": "仓库「shadow-markets」公开介绍：Confidential OTC settlement on BNB Chain — Agent ID Hackathon entry (V0.1). One enduring protocol, many competitions.",
-      "descriptionEn": "Public GitHub discovery candidate: Confidential OTC settlement on BNB Chain — Agent ID Hackathon entry (V0.1). One enduring protocol, many competitions.",
-      "descriptionBasis": "github-repository-description",
-      "category": "developer",
-      "chain": "BNB Chain",
-      "type": "candidate",
-      "source": "https://github.com/Poom5741/shadow-markets",
-      "website": "https://github.com/Poom5741/shadow-markets",
-      "socialX": "",
-      "contractAddress": "",
-      "firstSeen": "2026-12-06",
-      "lastActivityAt": "2026-12-06",
-      "date": "2026-12-06",
-      "tags": [
-        "GitHub",
-        "Candidate",
-        "Unverified"
-      ],
-      "origins": [
-        "github"
-      ],
-      "origin": "github",
-      "recordIds": [
-        "github-1486008456"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "url": "https://github.com/Poom5741/shadow-markets"
-        }
-      ],
-      "evidenceLevel": "repository-description",
-      "mintTypes": [],
-      "featured": false
-    },
-    {
       "id": "github-1485932266",
       "name": "DragonMarket",
       "descriptionZh": "仓库「DragonMarket」公开介绍：DragonMarket - On-chain game with Binance Agent ID on BNB Chain",
@@ -5390,44 +5428,6 @@
         {
           "source": "github",
           "url": "https://github.com/blocknbull/agenx"
-        }
-      ],
-      "evidenceLevel": "repository-description",
-      "mintTypes": [],
-      "featured": false
-    },
-    {
-      "id": "github-1485934359",
-      "name": "agentrep",
-      "descriptionZh": "仓库「agentrep」公开介绍：AgentRep - Agent ID gated reputation for BNB Chain (Binance Wallet x BNB Chain Agent ID Hackathon)",
-      "descriptionEn": "Public GitHub discovery candidate: AgentRep - Agent ID gated reputation for BNB Chain (Binance Wallet x BNB Chain Agent ID Hackathon)",
-      "descriptionBasis": "github-repository-description",
-      "category": "developer",
-      "chain": "BNB Chain",
-      "type": "candidate",
-      "source": "https://github.com/AyzRuoshui/agentrep",
-      "website": "https://github.com/AyzRuoshui/agentrep",
-      "socialX": "",
-      "contractAddress": "",
-      "firstSeen": "2026-12-06",
-      "lastActivityAt": "2026-12-06",
-      "date": "2026-12-06",
-      "tags": [
-        "GitHub",
-        "Candidate",
-        "Unverified"
-      ],
-      "origins": [
-        "github"
-      ],
-      "origin": "github",
-      "recordIds": [
-        "github-1485934359"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "url": "https://github.com/AyzRuoshui/agentrep"
         }
       ],
       "evidenceLevel": "repository-description",
@@ -9742,13 +9742,13 @@
       "category": "token",
       "chain": "BNB Chain",
       "type": "candidate",
-      "source": "https://dexscreener.com/bsc/0x9dcb70b51d235a7ed6e6d23bef61e47991d7528f",
+      "source": "https://dexscreener.com/bsc/0x3daf8a0fb4ad9e56d77abb601a98287a2fbb5fb2",
       "website": "https://auggyis.gold",
       "socialX": "https://x.com/AUGGYisGOLD",
       "contractAddress": "0xb51efbbee23982e73e08c3caa513322532a57777",
       "firstSeen": "2026-11-10",
-      "lastActivityAt": "2026-09-16",
-      "date": "2026-09-16",
+      "lastActivityAt": "2026-09-09",
+      "date": "2026-09-09",
       "tags": [
         "DEX Screener",
         "Candidate",
@@ -9764,7 +9764,7 @@
       "sources": [
         {
           "source": "dex",
-          "url": "https://dexscreener.com/bsc/0x9dcb70b51d235a7ed6e6d23bef61e47991d7528f"
+          "url": "https://dexscreener.com/bsc/0x3daf8a0fb4ad9e56d77abb601a98287a2fbb5fb2"
         }
       ],
       "evidenceLevel": "early-lead",
@@ -13943,8 +13943,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-01",
-      "lastActivityAt": "2026-12-18",
-      "date": "2026-12-18",
+      "lastActivityAt": "2026-12-19",
+      "date": "2026-12-19",
       "tags": [
         "GitHub",
         "Candidate",
@@ -14019,8 +14019,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-01",
-      "lastActivityAt": "2026-12-17",
-      "date": "2026-12-17",
+      "lastActivityAt": "2026-12-19",
+      "date": "2026-12-19",
       "tags": [
         "GitHub",
         "Candidate",
@@ -14057,8 +14057,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-01",
-      "lastActivityAt": "2026-12-18",
-      "date": "2026-12-18",
+      "lastActivityAt": "2026-12-19",
+      "date": "2026-12-19",
       "tags": [
         "GitHub",
         "Candidate",

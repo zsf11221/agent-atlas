@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T02:14:24.696889+00:00",
+  "updatedAt": "2026-12-19T07:59:30.761250+00:00",
   "methodology": "DEX Screener metadata + BNB Chain official source mentions. Candidate is NOT a verified Agent, free mint, endorsement, or safety audit. firstSeen is Atlas collection time, not a launch date.",
   "sources": {
     "profiles": {
@@ -12,7 +12,7 @@
     },
     "search-agent": {
       "ok": true,
-      "qualified": 3
+      "qualified": 2
     },
     "search-agentic": {
       "ok": true,
@@ -24,7 +24,7 @@
     }
   },
   "newCount": 0,
-  "changedCount": 2,
+  "changedCount": 1,
   "projects": [
     {
       "id": "bnb-official-mention-pieverse",
@@ -2270,7 +2270,7 @@
       "chain": "BNB Chain",
       "type": "candidate",
       "stage": "unverified",
-      "source": "https://dexscreener.com/bsc/0x9dcb70b51d235a7ed6e6d23bef61e47991d7528f",
+      "source": "https://dexscreener.com/bsc/0x3daf8a0fb4ad9e56d77abb601a98287a2fbb5fb2",
       "website": "https://auggyis.gold",
       "socialX": "https://x.com/AUGGYisGOLD",
       "contractAddress": "0xB51EfBbEE23982e73E08c3CaA513322532a57777",
@@ -2283,10 +2283,10 @@
       ],
       "mint": "unknown",
       "evidence": "DEX Screener public profile or pair metadata only; token listing does not establish an AI Agent product.",
-      "date": "2026-09-16",
-      "projectCreatedAt": "2026-09-16",
+      "date": "2026-09-09",
+      "projectCreatedAt": "2026-09-09",
       "firstSeen": "2026-11-10",
-      "lastCheckedAt": "2026-12-19T02:14:24.696889+00:00",
+      "lastCheckedAt": "2026-12-19T07:59:30.761250+00:00",
       "discoverySource": "dexscreener-search-agent",
       "verification": "token-metadata-only"
     },
