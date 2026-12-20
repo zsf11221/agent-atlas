@@ -1,6 +1,44 @@
 {
-  "updatedAt": "2026-12-20T06:22:57.398971+00:00",
+  "updatedAt": "2026-12-20T13:21:49.892144+00:00",
   "projects": [
+    {
+      "id": "github-1504228708",
+      "name": "veildesk",
+      "descriptionZh": "仓库「veildesk」公开介绍：VeilDesk — confidential agent treasury & sealed-bid trading desk (Zama FHE on BNB Smart Chain testnet)",
+      "descriptionEn": "Public GitHub discovery candidate: VeilDesk — confidential agent treasury & sealed-bid trading desk (Zama FHE on BNB Smart Chain testnet)",
+      "descriptionBasis": "github-repository-description",
+      "category": "developer",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://github.com/Schw11n/veildesk",
+      "website": "https://github.com/Schw11n/veildesk",
+      "socialX": "",
+      "contractAddress": "",
+      "firstSeen": "2026-12-20",
+      "lastActivityAt": "2026-12-20",
+      "date": "2026-12-20",
+      "tags": [
+        "GitHub",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "github"
+      ],
+      "origin": "github",
+      "recordIds": [
+        "github-1504228708"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "url": "https://github.com/Schw11n/veildesk"
+        }
+      ],
+      "evidenceLevel": "repository-description",
+      "mintTypes": [],
+      "featured": false
+    },
     {
       "id": "github-1503967081",
       "name": "veil-escrow",
@@ -78,6 +116,120 @@
       "featured": false
     },
     {
+      "id": "github-1504106780",
+      "name": "mixguard-bnb-agent",
+      "descriptionZh": "仓库「mixguard-bnb-agent」公开介绍：Fail-closed Nym 3-hop Mixnet privacy transport, stdio MCP agent suite, and automated routing audit for BNB Smart Chain (BNB Chain Privacy Hackathon)",
+      "descriptionEn": "Public GitHub discovery candidate: Fail-closed Nym 3-hop Mixnet privacy transport, stdio MCP agent suite, and automated routing audit for BNB Smart Chain (BNB Chain Privacy Hackathon)",
+      "descriptionBasis": "github-repository-description",
+      "category": "developer",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://github.com/talkingape/mixguard-bnb-agent",
+      "website": "https://github.com/talkingape/mixguard-bnb-agent",
+      "socialX": "",
+      "contractAddress": "",
+      "firstSeen": "2026-12-20",
+      "lastActivityAt": "2026-12-20",
+      "date": "2026-12-20",
+      "tags": [
+        "GitHub",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "github"
+      ],
+      "origin": "github",
+      "recordIds": [
+        "github-1504106780"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "url": "https://github.com/talkingape/mixguard-bnb-agent"
+        }
+      ],
+      "evidenceLevel": "repository-description",
+      "mintTypes": [],
+      "featured": false
+    },
+    {
+      "id": "github-1504217128",
+      "name": "Kerb",
+      "descriptionZh": "仓库「Kerb」公开介绍：Blind FHE policy firewall for AI agents on BNB Smart Chain (Zama FHEVM, ERC-7984, RIP-7212 Passkey, SaltedVendorGate, kerb-mcp).",
+      "descriptionEn": "Public GitHub discovery candidate: Blind FHE policy firewall for AI agents on BNB Smart Chain (Zama FHEVM, ERC-7984, RIP-7212 Passkey, SaltedVendorGate, kerb-mcp).",
+      "descriptionBasis": "github-repository-description",
+      "category": "developer",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://github.com/wakhidpangestu/Kerb",
+      "website": "https://github.com/wakhidpangestu/Kerb",
+      "socialX": "",
+      "contractAddress": "",
+      "firstSeen": "2026-12-20",
+      "lastActivityAt": "2026-12-20",
+      "date": "2026-12-20",
+      "tags": [
+        "GitHub",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "github"
+      ],
+      "origin": "github",
+      "recordIds": [
+        "github-1504217128"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "url": "https://github.com/wakhidpangestu/Kerb"
+        }
+      ],
+      "evidenceLevel": "repository-description",
+      "mintTypes": [],
+      "featured": false
+    },
+    {
+      "id": "github-1504214882",
+      "name": "bastion-vault-zama-bsc",
+      "descriptionZh": "仓库「bastion-vault-zama-bsc」公开介绍：Confidential spend policies for AI agents: encrypted caps, rolling budgets and x402-style receipts on Zama FHEVM (BNB Smart Chain testnet). BNB Privacy Hackathon - Zama track.",
+      "descriptionEn": "Public GitHub discovery candidate: Confidential spend policies for AI agents: encrypted caps, rolling budgets and x402-style receipts on Zama FHEVM (BNB Smart Chain testnet). BNB Privacy Hackathon - Zama track.",
+      "descriptionBasis": "github-repository-description",
+      "category": "developer",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://github.com/zColdWater/bastion-vault-zama-bsc",
+      "website": "https://github.com/zColdWater/bastion-vault-zama-bsc",
+      "socialX": "",
+      "contractAddress": "",
+      "firstSeen": "2026-12-20",
+      "lastActivityAt": "2026-12-20",
+      "date": "2026-12-20",
+      "tags": [
+        "GitHub",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "github"
+      ],
+      "origin": "github",
+      "recordIds": [
+        "github-1504214882"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "url": "https://github.com/zColdWater/bastion-vault-zama-bsc"
+        }
+      ],
+      "evidenceLevel": "repository-description",
+      "mintTypes": [],
+      "featured": false
+    },
+    {
       "id": "github-1504013419",
       "name": "agentvault-pay",
       "descriptionZh": "仓库「agentvault-pay」公开介绍：Confidential AI-agent spending vaults & branchless payment routing powered by Zama FHEVM on BNB Chain",
@@ -109,6 +261,44 @@
         {
           "source": "github",
           "url": "https://github.com/kentsmallt/agentvault-pay"
+        }
+      ],
+      "evidenceLevel": "repository-description",
+      "mintTypes": [],
+      "featured": false
+    },
+    {
+      "id": "github-1470977721",
+      "name": "agentpass",
+      "descriptionZh": "仓库「agentpass」公开介绍：On-chain Agent ID passport and access registry for BNB Chain, built with Solidity, TypeScript, and viem.",
+      "descriptionEn": "Public GitHub discovery candidate: On-chain Agent ID passport and access registry for BNB Chain, built with Solidity, TypeScript, and viem.",
+      "descriptionBasis": "github-repository-description",
+      "category": "developer",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://github.com/Engsam1990/agentpass",
+      "website": "https://github.com/Engsam1990/agentpass",
+      "socialX": "",
+      "contractAddress": "",
+      "firstSeen": "2026-12-20",
+      "lastActivityAt": "2026-12-20",
+      "date": "2026-12-20",
+      "tags": [
+        "GitHub",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "github"
+      ],
+      "origin": "github",
+      "recordIds": [
+        "github-1470977721"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "url": "https://github.com/Engsam1990/agentpass"
         }
       ],
       "evidenceLevel": "repository-description",
@@ -319,8 +509,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-19",
-      "lastActivityAt": "2026-12-19",
-      "date": "2026-12-19",
+      "lastActivityAt": "2026-12-20",
+      "date": "2026-12-20",
       "tags": [
         "GitHub",
         "Candidate",
@@ -927,8 +1117,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-18",
-      "lastActivityAt": "2026-12-17",
-      "date": "2026-12-17",
+      "lastActivityAt": "2026-12-20",
+      "date": "2026-12-20",
       "tags": [
         "GitHub",
         "Candidate",
@@ -5359,82 +5549,6 @@
       "featured": false
     },
     {
-      "id": "github-1464410752",
-      "name": "paynama",
-      "descriptionZh": "仓库「paynama」公开介绍：Pay BNB to an Agent ID (.ai) name without pasting a 0x address — Binance Wallet x BNB Chain Agent ID Hackathon entry",
-      "descriptionEn": "Public GitHub discovery candidate: Pay BNB to an Agent ID (.ai) name without pasting a 0x address — Binance Wallet x BNB Chain Agent ID Hackathon entry",
-      "descriptionBasis": "github-repository-description",
-      "category": "developer",
-      "chain": "BNB Chain",
-      "type": "candidate",
-      "source": "https://github.com/nangpin23-design/paynama",
-      "website": "https://github.com/nangpin23-design/paynama",
-      "socialX": "",
-      "contractAddress": "",
-      "firstSeen": "2026-12-07",
-      "lastActivityAt": "2026-12-07",
-      "date": "2026-12-07",
-      "tags": [
-        "GitHub",
-        "Candidate",
-        "Unverified"
-      ],
-      "origins": [
-        "github"
-      ],
-      "origin": "github",
-      "recordIds": [
-        "github-1464410752"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "url": "https://github.com/nangpin23-design/paynama"
-        }
-      ],
-      "evidenceLevel": "repository-description",
-      "mintTypes": [],
-      "featured": false
-    },
-    {
-      "id": "github-1472416021",
-      "name": "FairSeat",
-      "descriptionZh": "仓库「FairSeat」公开介绍：FairSeat - one Agent ID, one seat. Fair giveaways, votes and payouts on BNB Chain where every Binance Agent ID counts once: prizes locked on-chain, winners drawn provably-fair and checkable by anyone.",
-      "descriptionEn": "Public GitHub discovery candidate: FairSeat - one Agent ID, one seat. Fair giveaways, votes and payouts on BNB Chain where every Binance Agent ID counts once: prizes locked on-chain, winners drawn provably-fair and checkable by anyone. No multi-wallet farming, no s",
-      "descriptionBasis": "github-repository-description",
-      "category": "developer",
-      "chain": "BNB Chain",
-      "type": "candidate",
-      "source": "https://github.com/Investorquab/FairSeat",
-      "website": "https://github.com/Investorquab/FairSeat",
-      "socialX": "",
-      "contractAddress": "",
-      "firstSeen": "2026-12-07",
-      "lastActivityAt": "2026-12-07",
-      "date": "2026-12-07",
-      "tags": [
-        "GitHub",
-        "Candidate",
-        "Unverified"
-      ],
-      "origins": [
-        "github"
-      ],
-      "origin": "github",
-      "recordIds": [
-        "github-1472416021"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "url": "https://github.com/Investorquab/FairSeat"
-        }
-      ],
-      "evidenceLevel": "repository-description",
-      "mintTypes": [],
-      "featured": false
-    },
-    {
       "id": "github-1486715038",
       "name": "AGORA",
       "descriptionZh": "仓库「AGORA」公开介绍：AGORA: an OCR-based automated assessment platform with an agentic quiz console, AI-assisted learning plan generation, and student retention analytics. ACTS Computer College BSCS thesis, 2026.",
@@ -5466,44 +5580,6 @@
         {
           "source": "github",
           "url": "https://github.com/chuajeromepython/AGORA"
-        }
-      ],
-      "evidenceLevel": "repository-description",
-      "mintTypes": [],
-      "featured": false
-    },
-    {
-      "id": "github-1463945988",
-      "name": "agentmint",
-      "descriptionZh": "仓库「agentmint」公开介绍：AgentMint — free ERC-721 mint for Agent ID holders on BNB Chain (Agent ID Hackathon)",
-      "descriptionEn": "Public GitHub discovery candidate: AgentMint — free ERC-721 mint for Agent ID holders on BNB Chain (Agent ID Hackathon)",
-      "descriptionBasis": "github-repository-description",
-      "category": "developer",
-      "chain": "BNB Chain",
-      "type": "candidate",
-      "source": "https://github.com/adhais23/agentmint",
-      "website": "https://github.com/adhais23/agentmint",
-      "socialX": "",
-      "contractAddress": "",
-      "firstSeen": "2026-12-07",
-      "lastActivityAt": "2026-12-07",
-      "date": "2026-12-07",
-      "tags": [
-        "GitHub",
-        "Candidate",
-        "Unverified"
-      ],
-      "origins": [
-        "github"
-      ],
-      "origin": "github",
-      "recordIds": [
-        "github-1463945988"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "url": "https://github.com/adhais23/agentmint"
         }
       ],
       "evidenceLevel": "repository-description",
@@ -5960,44 +6036,6 @@
         {
           "source": "github",
           "url": "https://github.com/sqrDAO/sqrJOBS"
-        }
-      ],
-      "evidenceLevel": "repository-description",
-      "mintTypes": [],
-      "featured": false
-    },
-    {
-      "id": "github-1467483548",
-      "name": "legitname",
-      "descriptionZh": "仓库「legitname」公开介绍：Is this really bob.ai? Verified accounts and a panic flag for Agent ID (.ai) holders on BNB Chain.",
-      "descriptionEn": "Public GitHub discovery candidate: Is this really bob.ai? Verified accounts and a panic flag for Agent ID (.ai) holders on BNB Chain.",
-      "descriptionBasis": "github-repository-description",
-      "category": "developer",
-      "chain": "BNB Chain",
-      "type": "candidate",
-      "source": "https://github.com/zaxcoraider/legitname",
-      "website": "https://github.com/zaxcoraider/legitname",
-      "socialX": "",
-      "contractAddress": "",
-      "firstSeen": "2026-12-04",
-      "lastActivityAt": "2026-12-07",
-      "date": "2026-12-07",
-      "tags": [
-        "GitHub",
-        "Candidate",
-        "Unverified"
-      ],
-      "origins": [
-        "github"
-      ],
-      "origin": "github",
-      "recordIds": [
-        "github-1467483548"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "url": "https://github.com/zaxcoraider/legitname"
         }
       ],
       "evidenceLevel": "repository-description",
@@ -6955,44 +6993,6 @@
       "featured": false
     },
     {
-      "id": "github-1480957443",
-      "name": "agentduel-web",
-      "descriptionZh": "仓库「agentduel-web」公开介绍：AgentDuel web app: 1v1 duels for Agent ID holders on BNB Chain",
-      "descriptionEn": "Public GitHub discovery candidate: AgentDuel web app: 1v1 duels for Agent ID holders on BNB Chain",
-      "descriptionBasis": "github-repository-description",
-      "category": "developer",
-      "chain": "BNB Chain",
-      "type": "candidate",
-      "source": "https://github.com/DaveTech2/agentduel-web",
-      "website": "https://github.com/DaveTech2/agentduel-web",
-      "socialX": "",
-      "contractAddress": "",
-      "firstSeen": "2026-12-02",
-      "lastActivityAt": "2026-12-07",
-      "date": "2026-12-07",
-      "tags": [
-        "GitHub",
-        "Candidate",
-        "Unverified"
-      ],
-      "origins": [
-        "github"
-      ],
-      "origin": "github",
-      "recordIds": [
-        "github-1480957443"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "url": "https://github.com/DaveTech2/agentduel-web"
-        }
-      ],
-      "evidenceLevel": "repository-description",
-      "mintTypes": [],
-      "featured": false
-    },
-    {
       "id": "github-1473093355",
       "name": "Contracts",
       "descriptionZh": "仓库「Contracts」公开介绍：Orvyn's smart contracts on BNB Chain: agent registry, jobs escrow, OrvynPay, OrvynID, RNG and price feeds.",
@@ -7538,8 +7538,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-26",
-      "lastActivityAt": "2026-12-19",
-      "date": "2026-12-19",
+      "lastActivityAt": "2026-12-20",
+      "date": "2026-12-20",
       "tags": [
         "GitHub",
         "Candidate",
@@ -8184,8 +8184,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-20",
-      "lastActivityAt": "2026-12-16",
-      "date": "2026-12-16",
+      "lastActivityAt": "2026-12-20",
+      "date": "2026-12-20",
       "tags": [
         "GitHub",
         "Candidate",
@@ -14019,8 +14019,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-01",
-      "lastActivityAt": "2026-12-19",
-      "date": "2026-12-19",
+      "lastActivityAt": "2026-12-20",
+      "date": "2026-12-20",
       "tags": [
         "GitHub",
         "Candidate",
@@ -14095,8 +14095,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-01",
-      "lastActivityAt": "2026-12-19",
-      "date": "2026-12-19",
+      "lastActivityAt": "2026-12-20",
+      "date": "2026-12-20",
       "tags": [
         "GitHub",
         "Candidate",
