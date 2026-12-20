@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T13:21:47.918285+00:00",
+  "updatedAt": "2026-12-20T18:25:14.937148+00:00",
   "methodology": "DEX Screener metadata + BNB Chain official source mentions. Candidate is NOT a verified Agent, free mint, endorsement, or safety audit. firstSeen is Atlas collection time, not a launch date.",
   "sources": {
     "profiles": {
@@ -16,14 +16,14 @@
     },
     "search-agentic": {
       "ok": true,
-      "qualified": 1
+      "qualified": 5
     },
     "bnbchain-official": {
       "ok": true,
       "qualified": 8
     }
   },
-  "newCount": 0,
+  "newCount": 1,
   "changedCount": 0,
   "projects": [
     {
@@ -217,6 +217,34 @@
       "lastCheckedAt": "2026-12-17T09:54:26.742186+00:00",
       "discoverySource": "bnbchain-ecosystem-page",
       "verification": "official-mention-only"
+    },
+    {
+      "id": "dex-bsc-0x15e17fb42936e8c084022043aeb588bd0713ab07",
+      "name": "BSC Agentic Clankers",
+      "symbol": "BSC",
+      "category": "token",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "stage": "unverified",
+      "source": "https://dexscreener.com/bsc/0x5157d08ad3d8693578ce833c6e0ec2675933bd3fa25cb2c6afec7c9ea022cdf5",
+      "website": "https://dexscreener.com/bsc/0x5157d08ad3d8693578ce833c6e0ec2675933bd3fa25cb2c6afec7c9ea022cdf5",
+      "socialX": "",
+      "contractAddress": "0x15E17fB42936E8C084022043AEB588bd0713AB07",
+      "descriptionZh": "DEX Screener 发现的 BSC Agent 主题代币线索。项目的 AI Agent 功能及安全性未经独立核验。",
+      "descriptionEn": "BSC agent-themed token lead from DEX Screener. Agent functionality and safety have not been independently verified.",
+      "tags": [
+        "DEX Screener",
+        "Candidate",
+        "Unverified"
+      ],
+      "mint": "unknown",
+      "evidence": "DEX Screener public profile or pair metadata only; token listing does not establish an AI Agent product.",
+      "date": "2026-12-20",
+      "projectCreatedAt": "2026-12-20",
+      "firstSeen": "2026-12-20",
+      "lastCheckedAt": "2026-12-20T18:25:14.937148+00:00",
+      "discoverySource": "dexscreener-search-agentic",
+      "verification": "token-metadata-only"
     },
     {
       "id": "dex-bsc-0x1758ad433aa43ddb5c4ccd92fb596e28c26cffff",

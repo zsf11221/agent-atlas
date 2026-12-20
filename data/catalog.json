@@ -1,6 +1,44 @@
 {
-  "updatedAt": "2026-12-20T13:21:49.892144+00:00",
+  "updatedAt": "2026-12-20T18:25:16.836553+00:00",
   "projects": [
+    {
+      "id": "github-1504491129",
+      "name": "veilledger-bnb-hinkal",
+      "descriptionZh": "仓库「veilledger-bnb-hinkal」公开介绍：Policy-gated confidential treasury and AI agent settlement desk on BNB Chain powered by Hinkal Protocol and @hinkal/mcp",
+      "descriptionEn": "Public GitHub discovery candidate: Policy-gated confidential treasury and AI agent settlement desk on BNB Chain powered by Hinkal Protocol and @hinkal/mcp",
+      "descriptionBasis": "github-repository-description",
+      "category": "developer",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://github.com/nguyenhuuthang1206-byte/veilledger-bnb-hinkal",
+      "website": "https://github.com/nguyenhuuthang1206-byte/veilledger-bnb-hinkal",
+      "socialX": "",
+      "contractAddress": "",
+      "firstSeen": "2026-12-20",
+      "lastActivityAt": "2026-12-20",
+      "date": "2026-12-20",
+      "tags": [
+        "GitHub",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "github"
+      ],
+      "origin": "github",
+      "recordIds": [
+        "github-1504491129"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "url": "https://github.com/nguyenhuuthang1206-byte/veilledger-bnb-hinkal"
+        }
+      ],
+      "evidenceLevel": "repository-description",
+      "mintTypes": [],
+      "featured": false
+    },
     {
       "id": "github-1504228708",
       "name": "veildesk",
@@ -71,6 +109,44 @@
         {
           "source": "github",
           "url": "https://github.com/0xJelool/veil-escrow"
+        }
+      ],
+      "evidenceLevel": "repository-description",
+      "mintTypes": [],
+      "featured": false
+    },
+    {
+      "id": "github-1466892223",
+      "name": "Reckon",
+      "descriptionZh": "仓库「Reckon」公开介绍：Sybil-proof commit-reveal forecasting, soulbound Agent ID Brier calibration, and peer-to-peer B402/x402 signals on BNB Chain.",
+      "descriptionEn": "Public GitHub discovery candidate: Sybil-proof commit-reveal forecasting, soulbound Agent ID Brier calibration, and peer-to-peer B402/x402 signals on BNB Chain.",
+      "descriptionBasis": "github-repository-description",
+      "category": "developer",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://github.com/eugenennamdi/Reckon",
+      "website": "https://github.com/eugenennamdi/Reckon",
+      "socialX": "",
+      "contractAddress": "",
+      "firstSeen": "2026-12-20",
+      "lastActivityAt": "2026-12-20",
+      "date": "2026-12-20",
+      "tags": [
+        "GitHub",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "github"
+      ],
+      "origin": "github",
+      "recordIds": [
+        "github-1466892223"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "url": "https://github.com/eugenennamdi/Reckon"
         }
       ],
       "evidenceLevel": "repository-description",
@@ -192,6 +268,120 @@
       "featured": false
     },
     {
+      "id": "github-1504394485",
+      "name": "egressproof",
+      "descriptionZh": "仓库「egressproof」公开介绍：Fail-closed mixnet egress and RPC integrity firewall for BNB Chain AI agents. BNB Chain Privacy Hackathon, Nym track.",
+      "descriptionEn": "Public GitHub discovery candidate: Fail-closed mixnet egress and RPC integrity firewall for BNB Chain AI agents. BNB Chain Privacy Hackathon, Nym track.",
+      "descriptionBasis": "github-repository-description",
+      "category": "developer",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://github.com/lawswit/egressproof",
+      "website": "https://github.com/lawswit/egressproof",
+      "socialX": "",
+      "contractAddress": "",
+      "firstSeen": "2026-12-20",
+      "lastActivityAt": "2026-12-20",
+      "date": "2026-12-20",
+      "tags": [
+        "GitHub",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "github"
+      ],
+      "origin": "github",
+      "recordIds": [
+        "github-1504394485"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "url": "https://github.com/lawswit/egressproof"
+        }
+      ],
+      "evidenceLevel": "repository-description",
+      "mintTypes": [],
+      "featured": false
+    },
+    {
+      "id": "github-1504581833",
+      "name": "Coffer",
+      "descriptionZh": "仓库「Coffer」公开介绍：Confidential AI Agent Treasuries, Blind FHE Policy Firewalls & Homomorphic Sealed RFQ Settlement on BNB Smart Chain Testnet (Zama FHEVM + ERC-7984)",
+      "descriptionEn": "Public GitHub discovery candidate: Confidential AI Agent Treasuries, Blind FHE Policy Firewalls & Homomorphic Sealed RFQ Settlement on BNB Smart Chain Testnet (Zama FHEVM + ERC-7984)",
+      "descriptionBasis": "github-repository-description",
+      "category": "developer",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://github.com/eugenennamdi/Coffer",
+      "website": "https://github.com/eugenennamdi/Coffer",
+      "socialX": "",
+      "contractAddress": "",
+      "firstSeen": "2026-12-20",
+      "lastActivityAt": "2026-12-20",
+      "date": "2026-12-20",
+      "tags": [
+        "GitHub",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "github"
+      ],
+      "origin": "github",
+      "recordIds": [
+        "github-1504581833"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "url": "https://github.com/eugenennamdi/Coffer"
+        }
+      ],
+      "evidenceLevel": "repository-description",
+      "mintTypes": [],
+      "featured": false
+    },
+    {
+      "id": "dex-bsc-0x15e17fb42936e8c084022043aeb588bd0713ab07",
+      "name": "BSC Agentic Clankers",
+      "descriptionZh": "在 BSC 的 DEX 资料中发现「BSC Agentic Clankers」代币线索；代币信息本身不能证明存在可运行的 Agent 产品。",
+      "descriptionEn": "BSC agent-themed token lead from DEX Screener. Agent functionality and safety have not been independently verified.",
+      "descriptionBasis": "dex-token-metadata",
+      "category": "token",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://dexscreener.com/bsc/0x5157d08ad3d8693578ce833c6e0ec2675933bd3fa25cb2c6afec7c9ea022cdf5",
+      "website": "https://dexscreener.com/bsc/0x5157d08ad3d8693578ce833c6e0ec2675933bd3fa25cb2c6afec7c9ea022cdf5",
+      "socialX": "",
+      "contractAddress": "0x15e17fb42936e8c084022043aeb588bd0713ab07",
+      "firstSeen": "2026-12-20",
+      "lastActivityAt": "2026-12-20",
+      "date": "2026-12-20",
+      "tags": [
+        "DEX Screener",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "dex"
+      ],
+      "origin": "dex",
+      "recordIds": [
+        "dex-bsc-0x15e17fb42936e8c084022043aeb588bd0713ab07"
+      ],
+      "sources": [
+        {
+          "source": "dex",
+          "url": "https://dexscreener.com/bsc/0x5157d08ad3d8693578ce833c6e0ec2675933bd3fa25cb2c6afec7c9ea022cdf5"
+        }
+      ],
+      "evidenceLevel": "early-lead",
+      "mintTypes": [],
+      "featured": false
+    },
+    {
       "id": "github-1504214882",
       "name": "bastion-vault-zama-bsc",
       "descriptionZh": "仓库「bastion-vault-zama-bsc」公开介绍：Confidential spend policies for AI agents: encrypted caps, rolling budgets and x402-style receipts on Zama FHEVM (BNB Smart Chain testnet). BNB Privacy Hackathon - Zama track.",
@@ -299,6 +489,44 @@
         {
           "source": "github",
           "url": "https://github.com/Engsam1990/agentpass"
+        }
+      ],
+      "evidenceLevel": "repository-description",
+      "mintTypes": [],
+      "featured": false
+    },
+    {
+      "id": "github-1504605745",
+      "name": "aegis-intent",
+      "descriptionZh": "仓库「aegis-intent」公开介绍：Confidential AI Agent Treasury Policy Guard, NEAR Intents 1Click Cockpit, ERC-191/NEP-413 Signer & Lean 4 Verified Proofs on BNB Chain",
+      "descriptionEn": "Public GitHub discovery candidate: Confidential AI Agent Treasury Policy Guard, NEAR Intents 1Click Cockpit, ERC-191/NEP-413 Signer & Lean 4 Verified Proofs on BNB Chain",
+      "descriptionBasis": "github-repository-description",
+      "category": "developer",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://github.com/mahofmahof/aegis-intent",
+      "website": "https://github.com/mahofmahof/aegis-intent",
+      "socialX": "",
+      "contractAddress": "",
+      "firstSeen": "2026-12-20",
+      "lastActivityAt": "2026-12-20",
+      "date": "2026-12-20",
+      "tags": [
+        "GitHub",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "github"
+      ],
+      "origin": "github",
+      "recordIds": [
+        "github-1504605745"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "url": "https://github.com/mahofmahof/aegis-intent"
         }
       ],
       "evidenceLevel": "repository-description",
@@ -1801,8 +2029,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-17",
-      "lastActivityAt": "2026-12-19",
-      "date": "2026-12-19",
+      "lastActivityAt": "2026-12-20",
+      "date": "2026-12-20",
       "tags": [
         "GitHub",
         "Candidate",
@@ -4675,44 +4903,6 @@
       "featured": false
     },
     {
-      "id": "github-1488256093",
-      "name": "standing",
-      "descriptionZh": "仓库「standing」公开介绍：Your AI agent's market calls, scored forever under its .ai Agent ID (BNB Chain)",
-      "descriptionEn": "Public GitHub discovery candidate: Your AI agent's market calls, scored forever under its .ai Agent ID (BNB Chain)",
-      "descriptionBasis": "github-repository-description",
-      "category": "developer",
-      "chain": "BNB Chain",
-      "type": "candidate",
-      "source": "https://github.com/neromtoobad/standing",
-      "website": "https://github.com/neromtoobad/standing",
-      "socialX": "",
-      "contractAddress": "",
-      "firstSeen": "2026-12-08",
-      "lastActivityAt": "2026-12-08",
-      "date": "2026-12-08",
-      "tags": [
-        "GitHub",
-        "Candidate",
-        "Unverified"
-      ],
-      "origins": [
-        "github"
-      ],
-      "origin": "github",
-      "recordIds": [
-        "github-1488256093"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "url": "https://github.com/neromtoobad/standing"
-        }
-      ],
-      "evidenceLevel": "repository-description",
-      "mintTypes": [],
-      "featured": false
-    },
-    {
       "id": "github-1480711609",
       "name": "Sourcefolio",
       "descriptionZh": "仓库「Sourcefolio」公开介绍：Stock baskets with receipts: draft tokenized-stock allocations from X posts and publish them on BNB Chain under your Agent ID, with a source for every pick.",
@@ -5587,82 +5777,6 @@
       "featured": false
     },
     {
-      "id": "github-1486522603",
-      "name": "agent-id-dca",
-      "descriptionZh": "仓库「agent-id-dca」公开介绍：Agent ID DCA — register a recurring-buy plan with a public on-chain spending cap tied to your Binance Agent ID (.ai). Built for the Binance Agent ID Hackathon on BNB Chain.",
-      "descriptionEn": "Public GitHub discovery candidate: Agent ID DCA — register a recurring-buy plan with a public on-chain spending cap tied to your Binance Agent ID (.ai). Built for the Binance Agent ID Hackathon on BNB Chain.",
-      "descriptionBasis": "github-repository-description",
-      "category": "developer",
-      "chain": "BNB Chain",
-      "type": "candidate",
-      "source": "https://github.com/gu-muse-bot/agent-id-dca",
-      "website": "https://github.com/gu-muse-bot/agent-id-dca",
-      "socialX": "",
-      "contractAddress": "",
-      "firstSeen": "2026-12-07",
-      "lastActivityAt": "2026-12-07",
-      "date": "2026-12-07",
-      "tags": [
-        "GitHub",
-        "Candidate",
-        "Unverified"
-      ],
-      "origins": [
-        "github"
-      ],
-      "origin": "github",
-      "recordIds": [
-        "github-1486522603"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "url": "https://github.com/gu-muse-bot/agent-id-dca"
-        }
-      ],
-      "evidenceLevel": "repository-description",
-      "mintTypes": [],
-      "featured": false
-    },
-    {
-      "id": "github-1485528122",
-      "name": "web3guard-mcp",
-      "descriptionZh": "仓库「web3guard-mcp」公开介绍：MCP server for Web3Guard Pro: multi-chain token honeypot & tax simulation (Base, BSC, Arbitrum, Solana), pre-sign EVM anti-drainer tx/Permit2 firewall, 6-chain wallet risk profiling, and Web3 phishing",
-      "descriptionEn": "Public GitHub discovery candidate: MCP server for Web3Guard Pro: multi-chain token honeypot & tax simulation (Base, BSC, Arbitrum, Solana), pre-sign EVM anti-drainer tx/Permit2 firewall, 6-chain wallet risk profiling, and Web3 phishing URL screening for Claude, Cur",
-      "descriptionBasis": "github-repository-description",
-      "category": "developer",
-      "chain": "BNB Chain",
-      "type": "candidate",
-      "source": "https://github.com/e2289450629/web3guard-mcp",
-      "website": "https://github.com/e2289450629/web3guard-mcp",
-      "socialX": "",
-      "contractAddress": "",
-      "firstSeen": "2026-12-06",
-      "lastActivityAt": "2026-12-07",
-      "date": "2026-12-07",
-      "tags": [
-        "GitHub",
-        "Candidate",
-        "Unverified"
-      ],
-      "origins": [
-        "github"
-      ],
-      "origin": "github",
-      "recordIds": [
-        "github-1485528122"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "url": "https://github.com/e2289450629/web3guard-mcp"
-        }
-      ],
-      "evidenceLevel": "repository-description",
-      "mintTypes": [],
-      "featured": false
-    },
-    {
       "id": "github-1485932266",
       "name": "DragonMarket",
       "descriptionZh": "仓库「DragonMarket」公开介绍：DragonMarket - On-chain game with Binance Agent ID on BNB Chain",
@@ -5942,8 +6056,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-05",
-      "lastActivityAt": "2026-12-16",
-      "date": "2026-12-16",
+      "lastActivityAt": "2026-12-20",
+      "date": "2026-12-20",
       "tags": [
         "GitHub",
         "Candidate",
@@ -6264,44 +6378,6 @@
         {
           "source": "github",
           "url": "https://github.com/Anonymously4/agent-verdict-board"
-        }
-      ],
-      "evidenceLevel": "repository-description",
-      "mintTypes": [],
-      "featured": false
-    },
-    {
-      "id": "github-1481802426",
-      "name": "xhuman-agentid-binder",
-      "descriptionZh": "仓库「xhuman-agentid-binder」公开介绍：Link a Binance Agent ID (name.ai) wallet to an xHuman-verified human on BNB Chain",
-      "descriptionEn": "Public GitHub discovery candidate: Link a Binance Agent ID (name.ai) wallet to an xHuman-verified human on BNB Chain",
-      "descriptionBasis": "github-repository-description",
-      "category": "developer",
-      "chain": "BNB Chain",
-      "type": "candidate",
-      "source": "https://github.com/twin3-team/xhuman-agentid-binder",
-      "website": "https://github.com/twin3-team/xhuman-agentid-binder",
-      "socialX": "",
-      "contractAddress": "",
-      "firstSeen": "2026-12-03",
-      "lastActivityAt": "2026-12-07",
-      "date": "2026-12-07",
-      "tags": [
-        "GitHub",
-        "Candidate",
-        "Unverified"
-      ],
-      "origins": [
-        "github"
-      ],
-      "origin": "github",
-      "recordIds": [
-        "github-1481802426"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "url": "https://github.com/twin3-team/xhuman-agentid-binder"
         }
       ],
       "evidenceLevel": "repository-description",
@@ -8126,44 +8202,6 @@
         {
           "source": "github",
           "url": "https://github.com/iambangees/agent-roll-call"
-        }
-      ],
-      "evidenceLevel": "repository-description",
-      "mintTypes": [],
-      "featured": false
-    },
-    {
-      "id": "github-1466794005",
-      "name": "agent-policy-card",
-      "descriptionZh": "仓库「agent-policy-card」公开介绍：Public, self-declared rule cards for AI agents holding an Agent ID on BNB Chain, with a local guard, guardian pause and on-chain audit roots.",
-      "descriptionEn": "Public GitHub discovery candidate: Public, self-declared rule cards for AI agents holding an Agent ID on BNB Chain, with a local guard, guardian pause and on-chain audit roots.",
-      "descriptionBasis": "github-repository-description",
-      "category": "developer",
-      "chain": "BNB Chain",
-      "type": "candidate",
-      "source": "https://github.com/agent-policy-card/agent-policy-card",
-      "website": "https://github.com/agent-policy-card/agent-policy-card",
-      "socialX": "",
-      "contractAddress": "",
-      "firstSeen": "2026-11-21",
-      "lastActivityAt": "2026-12-07",
-      "date": "2026-12-07",
-      "tags": [
-        "GitHub",
-        "Candidate",
-        "Unverified"
-      ],
-      "origins": [
-        "github"
-      ],
-      "origin": "github",
-      "recordIds": [
-        "github-1466794005"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "url": "https://github.com/agent-policy-card/agent-policy-card"
         }
       ],
       "evidenceLevel": "repository-description",
@@ -14539,12 +14577,12 @@
   ],
   "inputCounts": {
     "projects": 192,
-    "external": 113,
+    "external": 114,
     "x": 408,
     "mint": 25
   },
-  "candidateRecords": 426,
-  "mergedGroups": 370,
+  "candidateRecords": 427,
+  "mergedGroups": 371,
   "reviewCount": 322,
   "methodology": "Conservative BSC-only identity merge on project-specific HTTPS site, exact GitHub repo or exact BSC contract; conflicting tokens and same-name cases stay separate. Source summaries are not audits or verification."
 }
