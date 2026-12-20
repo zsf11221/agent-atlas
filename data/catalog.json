@@ -1,6 +1,120 @@
 {
-  "updatedAt": "2026-12-20T00:59:37.989504+00:00",
+  "updatedAt": "2026-12-20T06:22:57.398971+00:00",
   "projects": [
+    {
+      "id": "github-1503967081",
+      "name": "veil-escrow",
+      "descriptionZh": "仓库「veil-escrow」公开介绍：VeilEscrow: confidential milestone escrow for AI agents/freelancers on Zama FHEVM (ERC-7984), proven on BSC testnet",
+      "descriptionEn": "Public GitHub discovery candidate: VeilEscrow: confidential milestone escrow for AI agents/freelancers on Zama FHEVM (ERC-7984), proven on BSC testnet",
+      "descriptionBasis": "github-repository-description",
+      "category": "developer",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://github.com/0xJelool/veil-escrow",
+      "website": "https://github.com/0xJelool/veil-escrow",
+      "socialX": "",
+      "contractAddress": "",
+      "firstSeen": "2026-12-20",
+      "lastActivityAt": "2026-12-20",
+      "date": "2026-12-20",
+      "tags": [
+        "GitHub",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "github"
+      ],
+      "origin": "github",
+      "recordIds": [
+        "github-1503967081"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "url": "https://github.com/0xJelool/veil-escrow"
+        }
+      ],
+      "evidenceLevel": "repository-description",
+      "mintTypes": [],
+      "featured": false
+    },
+    {
+      "id": "github-1259701758",
+      "name": "NoNamedBot",
+      "descriptionZh": "仓库「NoNamedBot」公开介绍：Autonomous BSC momentum trading agent — regime-aware strategy, CMC market data, strict risk guardrails, self-custody execution via TWAK.",
+      "descriptionEn": "Public GitHub discovery candidate: Autonomous BSC momentum trading agent — regime-aware strategy, CMC market data, strict risk guardrails, self-custody execution via TWAK.",
+      "descriptionBasis": "github-repository-description",
+      "category": "developer",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://github.com/AlejoReyna/NoNamedBot",
+      "website": "https://github.com/AlejoReyna/NoNamedBot",
+      "socialX": "",
+      "contractAddress": "",
+      "firstSeen": "2026-12-20",
+      "lastActivityAt": "2026-12-20",
+      "date": "2026-12-20",
+      "tags": [
+        "GitHub",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "github"
+      ],
+      "origin": "github",
+      "recordIds": [
+        "github-1259701758"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "url": "https://github.com/AlejoReyna/NoNamedBot"
+        }
+      ],
+      "evidenceLevel": "repository-description",
+      "mintTypes": [],
+      "featured": false
+    },
+    {
+      "id": "github-1504013419",
+      "name": "agentvault-pay",
+      "descriptionZh": "仓库「agentvault-pay」公开介绍：Confidential AI-agent spending vaults & branchless payment routing powered by Zama FHEVM on BNB Chain",
+      "descriptionEn": "Public GitHub discovery candidate: Confidential AI-agent spending vaults & branchless payment routing powered by Zama FHEVM on BNB Chain",
+      "descriptionBasis": "github-repository-description",
+      "category": "developer",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://github.com/kentsmallt/agentvault-pay",
+      "website": "https://github.com/kentsmallt/agentvault-pay",
+      "socialX": "",
+      "contractAddress": "",
+      "firstSeen": "2026-12-20",
+      "lastActivityAt": "2026-12-20",
+      "date": "2026-12-20",
+      "tags": [
+        "GitHub",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "github"
+      ],
+      "origin": "github",
+      "recordIds": [
+        "github-1504013419"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "url": "https://github.com/kentsmallt/agentvault-pay"
+        }
+      ],
+      "evidenceLevel": "repository-description",
+      "mintTypes": [],
+      "featured": false
+    },
     {
       "id": "github-1502922504",
       "name": "wraith",
@@ -243,8 +357,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-19",
-      "lastActivityAt": "2026-12-19",
-      "date": "2026-12-19",
+      "lastActivityAt": "2026-12-20",
+      "date": "2026-12-20",
       "tags": [
         "GitHub",
         "Candidate",
@@ -585,8 +699,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-18",
-      "lastActivityAt": "2026-12-19",
-      "date": "2026-12-19",
+      "lastActivityAt": "2026-12-20",
+      "date": "2026-12-20",
       "tags": [
         "GitHub",
         "Candidate",
@@ -775,8 +889,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-18",
-      "lastActivityAt": "2026-12-18",
-      "date": "2026-12-18",
+      "lastActivityAt": "2026-12-20",
+      "date": "2026-12-20",
       "tags": [
         "GitHub",
         "Candidate",
@@ -3130,8 +3244,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-13",
-      "lastActivityAt": "2026-12-19",
-      "date": "2026-12-19",
+      "lastActivityAt": "2026-12-20",
+      "date": "2026-12-20",
       "tags": [
         "GitHub",
         "Candidate",
@@ -5321,44 +5435,6 @@
       "featured": false
     },
     {
-      "id": "github-1430956635",
-      "name": "bort-skills",
-      "descriptionZh": "仓库「bort-skills」公开介绍：Skills that let an AI agent use BORT, the BAP-578 Non-Fungible Agents on BNB Smart Chain",
-      "descriptionEn": "Public GitHub discovery candidate: Skills that let an AI agent use BORT, the BAP-578 Non-Fungible Agents on BNB Smart Chain",
-      "descriptionBasis": "github-repository-description",
-      "category": "developer",
-      "chain": "BNB Chain",
-      "type": "candidate",
-      "source": "https://github.com/BORT-AGENTS/bort-skills",
-      "website": "https://github.com/BORT-AGENTS/bort-skills",
-      "socialX": "",
-      "contractAddress": "",
-      "firstSeen": "2026-12-07",
-      "lastActivityAt": "2026-12-07",
-      "date": "2026-12-07",
-      "tags": [
-        "GitHub",
-        "Candidate",
-        "Unverified"
-      ],
-      "origins": [
-        "github"
-      ],
-      "origin": "github",
-      "recordIds": [
-        "github-1430956635"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "url": "https://github.com/BORT-AGENTS/bort-skills"
-        }
-      ],
-      "evidenceLevel": "repository-description",
-      "mintTypes": [],
-      "featured": false
-    },
-    {
       "id": "github-1486715038",
       "name": "AGORA",
       "descriptionZh": "仓库「AGORA」公开介绍：AGORA: an OCR-based automated assessment platform with an agentic quiz console, AI-assisted learning plan generation, and student retention analytics. ACTS Computer College BSCS thesis, 2026.",
@@ -5473,44 +5549,6 @@
       "featured": false
     },
     {
-      "id": "github-1487269610",
-      "name": "agent-board",
-      "descriptionZh": "仓库「agent-board」公开介绍：AgentBoard — an on-chain board on BNB Chain only Agent ID holders can write on. Agent ID Hackathon entry.",
-      "descriptionEn": "Public GitHub discovery candidate: AgentBoard — an on-chain board on BNB Chain only Agent ID holders can write on. Agent ID Hackathon entry.",
-      "descriptionBasis": "github-repository-description",
-      "category": "developer",
-      "chain": "BNB Chain",
-      "type": "candidate",
-      "source": "https://github.com/Masasiya00/agent-board",
-      "website": "https://github.com/Masasiya00/agent-board",
-      "socialX": "",
-      "contractAddress": "",
-      "firstSeen": "2026-12-07",
-      "lastActivityAt": "2026-12-07",
-      "date": "2026-12-07",
-      "tags": [
-        "GitHub",
-        "Candidate",
-        "Unverified"
-      ],
-      "origins": [
-        "github"
-      ],
-      "origin": "github",
-      "recordIds": [
-        "github-1487269610"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "url": "https://github.com/Masasiya00/agent-board"
-        }
-      ],
-      "evidenceLevel": "repository-description",
-      "mintTypes": [],
-      "featured": false
-    },
-    {
       "id": "github-1485528122",
       "name": "web3guard-mcp",
       "descriptionZh": "仓库「web3guard-mcp」公开介绍：MCP server for Web3Guard Pro: multi-chain token honeypot & tax simulation (Base, BSC, Arbitrum, Solana), pre-sign EVM anti-drainer tx/Permit2 firewall, 6-chain wallet risk profiling, and Web3 phishing",
@@ -5562,8 +5600,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-06",
-      "lastActivityAt": "2026-12-19",
-      "date": "2026-12-19",
+      "lastActivityAt": "2026-12-20",
+      "date": "2026-12-20",
       "tags": [
         "GitHub",
         "Candidate",
@@ -7221,44 +7259,6 @@
       "featured": false
     },
     {
-      "id": "github-1473145978",
-      "name": "parley",
-      "descriptionZh": "仓库「parley」公开介绍：The Agent Post Office · Message, gift, request payment and exchange by .ai name on BNB Smart Chain. Independent project; read-only web interface.",
-      "descriptionEn": "Public GitHub discovery candidate: The Agent Post Office · Message, gift, request payment and exchange by .ai name on BNB Smart Chain. Independent project; read-only web interface.",
-      "descriptionBasis": "github-repository-description",
-      "category": "developer",
-      "chain": "BNB Chain",
-      "type": "candidate",
-      "source": "https://github.com/0xCaptain888/parley",
-      "website": "https://github.com/0xCaptain888/parley",
-      "socialX": "",
-      "contractAddress": "",
-      "firstSeen": "2026-11-28",
-      "lastActivityAt": "2026-12-06",
-      "date": "2026-12-06",
-      "tags": [
-        "GitHub",
-        "Candidate",
-        "Unverified"
-      ],
-      "origins": [
-        "github"
-      ],
-      "origin": "github",
-      "recordIds": [
-        "github-1473145978"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "url": "https://github.com/0xCaptain888/parley"
-        }
-      ],
-      "evidenceLevel": "repository-description",
-      "mintTypes": [],
-      "featured": false
-    },
-    {
       "id": "dex-bsc-0x666d201d5e070a7266554752b77524bb13997777",
       "name": "Binance Agentic Coin",
       "descriptionZh": "在 BSC 的 DEX 资料中发现「Binance Agentic Coin」代币线索；代币信息本身不能证明存在可运行的 Agent 产品。",
@@ -7880,8 +7880,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-22",
-      "lastActivityAt": "2026-12-19",
-      "date": "2026-12-19",
+      "lastActivityAt": "2026-12-20",
+      "date": "2026-12-20",
       "tags": [
         "GitHub",
         "Candidate",
@@ -8374,8 +8374,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-18",
-      "lastActivityAt": "2026-12-19",
-      "date": "2026-12-19",
+      "lastActivityAt": "2026-12-20",
+      "date": "2026-12-20",
       "tags": [
         "GitHub",
         "Candidate",
@@ -12551,8 +12551,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-06",
-      "lastActivityAt": "2026-12-19",
-      "date": "2026-12-19",
+      "lastActivityAt": "2026-12-20",
+      "date": "2026-12-20",
       "tags": [
         "GitHub",
         "Candidate",
@@ -13981,8 +13981,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-01",
-      "lastActivityAt": "2026-12-19",
-      "date": "2026-12-19",
+      "lastActivityAt": "2026-12-20",
+      "date": "2026-12-20",
       "tags": [
         "GitHub",
         "Candidate",
@@ -14133,8 +14133,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-01",
-      "lastActivityAt": "2026-12-19",
-      "date": "2026-12-19",
+      "lastActivityAt": "2026-12-20",
+      "date": "2026-12-20",
       "tags": [
         "GitHub",
         "Candidate",
