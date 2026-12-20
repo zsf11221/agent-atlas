@@ -1,9 +1,9 @@
 {
   "monthUTC": "2026-12",
-  "reservedPostReads": 330,
+  "reservedPostReads": 340,
   "maxMonthlyPostReads": 2400,
-  "worstCaseEstimatedUSD": 1.65,
-  "checkedAt": "2026-12-19T16:24:47.981482+00:00",
+  "worstCaseEstimatedUSD": 1.7,
+  "checkedAt": "2026-12-20T00:21:14.997984+00:00",
   "state": "error",
   "sources": [
     {
