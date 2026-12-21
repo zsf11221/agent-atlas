@@ -1,6 +1,44 @@
 {
-  "updatedAt": "2026-12-20T22:26:01.787229+00:00",
+  "updatedAt": "2026-12-21T02:09:20.166402+00:00",
   "projects": [
+    {
+      "id": "github-1331565797",
+      "name": "BNB-Agent-Marketplace",
+      "descriptionZh": "仓库「BNB-Agent-Marketplace」公开介绍：DeFi agents you can verify before you sign. We probed 66 ERC-8004 agents on BSC; none carried on-chain reputation, so KaizenScope replaces the claim with the receipt: bounded plans, buyer-signed execu",
+      "descriptionEn": "Public GitHub discovery candidate: DeFi agents you can verify before you sign. We probed 66 ERC-8004 agents on BSC; none carried on-chain reputation, so KaizenScope replaces the claim with the receipt: bounded plans, buyer-signed execution, payment captured only af",
+      "descriptionBasis": "github-repository-description",
+      "category": "developer",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://github.com/kaizenbnb/BNB-Agent-Marketplace",
+      "website": "https://github.com/kaizenbnb/BNB-Agent-Marketplace",
+      "socialX": "",
+      "contractAddress": "",
+      "firstSeen": "2026-12-21",
+      "lastActivityAt": "2026-12-20",
+      "date": "2026-12-20",
+      "tags": [
+        "GitHub",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "github"
+      ],
+      "origin": "github",
+      "recordIds": [
+        "github-1331565797"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "url": "https://github.com/kaizenbnb/BNB-Agent-Marketplace"
+        }
+      ],
+      "evidenceLevel": "repository-description",
+      "mintTypes": [],
+      "featured": false
+    },
     {
       "id": "github-1504491129",
       "name": "veilledger-bnb-hinkal",
@@ -1573,8 +1611,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-17",
-      "lastActivityAt": "2026-12-19",
-      "date": "2026-12-19",
+      "lastActivityAt": "2026-12-20",
+      "date": "2026-12-20",
       "tags": [
         "GitHub",
         "Candidate",
@@ -5283,44 +5321,6 @@
       "featured": false
     },
     {
-      "id": "github-1488556290",
-      "name": "bnbu-ispace-cli",
-      "descriptionZh": "仓库「bnbu-ispace-cli」公开介绍：Pure-HTTP CLI (& optional MCP) for BNBU iSpace (Moodle 4.1 WebSession + iCal fallback), School Mail (ActiveSync), MIS & OA — built for AI agents on Linux VPS.",
-      "descriptionEn": "Public GitHub discovery candidate: Pure-HTTP CLI (& optional MCP) for BNBU iSpace (Moodle 4.1 WebSession + iCal fallback), School Mail (ActiveSync), MIS & OA — built for AI agents on Linux VPS.",
-      "descriptionBasis": "github-repository-description",
-      "category": "developer",
-      "chain": "BNB Chain",
-      "type": "candidate",
-      "source": "https://github.com/ethanmonroe/bnbu-ispace-cli",
-      "website": "https://github.com/ethanmonroe/bnbu-ispace-cli",
-      "socialX": "",
-      "contractAddress": "",
-      "firstSeen": "2026-12-08",
-      "lastActivityAt": "2026-12-08",
-      "date": "2026-12-08",
-      "tags": [
-        "GitHub",
-        "Candidate",
-        "Unverified"
-      ],
-      "origins": [
-        "github"
-      ],
-      "origin": "github",
-      "recordIds": [
-        "github-1488556290"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "url": "https://github.com/ethanmonroe/bnbu-ispace-cli"
-        }
-      ],
-      "evidenceLevel": "repository-description",
-      "mintTypes": [],
-      "featured": false
-    },
-    {
       "id": "dex-bsc-0x0a38185470a7ce5a6907da672b64b32ec5b21451",
       "name": "AI Agent",
       "descriptionZh": "在 BSC 的 DEX 资料中发现「AI Agent」代币线索；代币信息本身不能证明存在可运行的 Agent 产品。",
@@ -6056,8 +6056,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-05",
-      "lastActivityAt": "2026-12-20",
-      "date": "2026-12-20",
+      "lastActivityAt": "2026-12-21",
+      "date": "2026-12-21",
       "tags": [
         "GitHub",
         "Candidate",
@@ -7956,8 +7956,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-22",
-      "lastActivityAt": "2026-12-20",
-      "date": "2026-12-20",
+      "lastActivityAt": "2026-12-21",
+      "date": "2026-12-21",
       "tags": [
         "GitHub",
         "Candidate",
@@ -8412,8 +8412,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-18",
-      "lastActivityAt": "2026-12-20",
-      "date": "2026-12-20",
+      "lastActivityAt": "2026-12-21",
+      "date": "2026-12-21",
       "tags": [
         "GitHub",
         "Candidate",
@@ -11075,8 +11075,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-08",
-      "lastActivityAt": "2026-12-20",
-      "date": "2026-12-20",
+      "lastActivityAt": "2026-12-21",
+      "date": "2026-12-21",
       "tags": [
         "GitHub",
         "Candidate",
@@ -14019,8 +14019,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-01",
-      "lastActivityAt": "2026-12-20",
-      "date": "2026-12-20",
+      "lastActivityAt": "2026-12-21",
+      "date": "2026-12-21",
       "tags": [
         "GitHub",
         "Candidate",
@@ -14057,8 +14057,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-01",
-      "lastActivityAt": "2026-12-20",
-      "date": "2026-12-20",
+      "lastActivityAt": "2026-12-21",
+      "date": "2026-12-21",
       "tags": [
         "GitHub",
         "Candidate",
