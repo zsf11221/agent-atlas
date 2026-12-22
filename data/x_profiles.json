@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T20:41:25.625449+00:00",
+  "updatedAt": "2026-12-22T02:58:27.471480+00:00",
   "profiles": [
     {
       "domain": "aesthetic-kleicha-a343ba.netlify.app",
@@ -8,7 +8,7 @@
       "descriptionEn": "Baby Pig（$BABYPIG）是 BSC 上的 Agent ID 限定发售：每份 0.0017 BNB，30,000,000 枚，共 2,000 份，11月10日 23:00 开卖，卖满自动开池，卖不满全额退款。普通 ERC20，没有交易税。",
       "source": "https://aesthetic-kleicha-a343ba.netlify.app/",
       "sourceKind": "website-metadata",
-      "checkedAt": "2026-12-15T15:53:38.427154+00:00",
+      "checkedAt": "2026-12-22T02:58:27.471480+00:00",
       "firstSeen": "2026-11-10"
     },
     {
@@ -88,7 +88,7 @@
       "descriptionEn": "AGENT MARKET is a registry of engraved certificate plates on BNB Smart Chain. Mint via agent, claim $AGX per plate, trade on an internal market.",
       "source": "https://agentmarket.exchange/",
       "sourceKind": "website-metadata",
-      "checkedAt": "2026-12-15T15:53:38.427154+00:00",
+      "checkedAt": "2026-12-22T02:58:27.471480+00:00",
       "firstSeen": "2026-11-10"
     },
     {
