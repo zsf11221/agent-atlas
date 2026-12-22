@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T01:27:47.091461+00:00",
+  "updatedAt": "2026-12-22T08:56:52.155005+00:00",
   "projects": [
     {
       "id": "github-1506310905",
@@ -192,6 +192,120 @@
       "featured": false
     },
     {
+      "id": "github-1506714800",
+      "name": "nashhq",
+      "descriptionZh": "仓库「nashhq」公开介绍：The contracts and docs of three agent tokens on BNB Chain: $NASH, $NASHAI, $NASHX",
+      "descriptionEn": "Public GitHub discovery candidate: The contracts and docs of three agent tokens on BNB Chain: $NASH, $NASHAI, $NASHX",
+      "descriptionBasis": "github-repository-description",
+      "category": "developer",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://github.com/NashHQ/nashhq",
+      "website": "https://github.com/NashHQ/nashhq",
+      "socialX": "",
+      "contractAddress": "",
+      "firstSeen": "2026-12-22",
+      "lastActivityAt": "2026-12-22",
+      "date": "2026-12-22",
+      "tags": [
+        "GitHub",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "github"
+      ],
+      "origin": "github",
+      "recordIds": [
+        "github-1506714800"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "url": "https://github.com/NashHQ/nashhq"
+        }
+      ],
+      "evidenceLevel": "repository-description",
+      "mintTypes": [],
+      "featured": false
+    },
+    {
+      "id": "github-1506705534",
+      "name": "Blitlis",
+      "descriptionZh": "仓库「Blitlis」公开介绍：Confidential agent treasury on BNB Smart Chain Testnet powered by NEAR Confidential Intents. Built for the BNB Chain Privacy Hackathon.",
+      "descriptionEn": "Public GitHub discovery candidate: Confidential agent treasury on BNB Smart Chain Testnet powered by NEAR Confidential Intents. Built for the BNB Chain Privacy Hackathon.",
+      "descriptionBasis": "github-repository-description",
+      "category": "developer",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://github.com/Agozie180/Blitlis",
+      "website": "https://github.com/Agozie180/Blitlis",
+      "socialX": "",
+      "contractAddress": "",
+      "firstSeen": "2026-12-22",
+      "lastActivityAt": "2026-12-22",
+      "date": "2026-12-22",
+      "tags": [
+        "GitHub",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "github"
+      ],
+      "origin": "github",
+      "recordIds": [
+        "github-1506705534"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "url": "https://github.com/Agozie180/Blitlis"
+        }
+      ],
+      "evidenceLevel": "repository-description",
+      "mintTypes": [],
+      "featured": false
+    },
+    {
+      "id": "github-1503884426",
+      "name": "blindcap",
+      "descriptionZh": "仓库「blindcap」公开介绍：BlindCap — confidential spending cap for on-chain agents (BNB Privacy Hackathon, Zama track)",
+      "descriptionEn": "Public GitHub discovery candidate: BlindCap — confidential spending cap for on-chain agents (BNB Privacy Hackathon, Zama track)",
+      "descriptionBasis": "github-repository-description",
+      "category": "developer",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://github.com/noctis1234/blindcap",
+      "website": "https://github.com/noctis1234/blindcap",
+      "socialX": "",
+      "contractAddress": "",
+      "firstSeen": "2026-12-22",
+      "lastActivityAt": "2026-12-22",
+      "date": "2026-12-22",
+      "tags": [
+        "GitHub",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "github"
+      ],
+      "origin": "github",
+      "recordIds": [
+        "github-1503884426"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "url": "https://github.com/noctis1234/blindcap"
+        }
+      ],
+      "evidenceLevel": "repository-description",
+      "mintTypes": [],
+      "featured": false
+    },
+    {
       "id": "github-1506415549",
       "name": "anomapay-shieldpay",
       "descriptionZh": "仓库「anomapay-shieldpay」公开介绍：AnomaPay ShieldPay — Private Payroll, Multi-Recipient Payouts & AI Agent Payment Studio on BNB Chain (BNB Privacy Hackathon, AnomaPay track)",
@@ -299,6 +413,44 @@
         {
           "source": "github",
           "url": "https://github.com/UranusLin/airlock"
+        }
+      ],
+      "evidenceLevel": "repository-description",
+      "mintTypes": [],
+      "featured": false
+    },
+    {
+      "id": "github-1277368112",
+      "name": "402",
+      "descriptionZh": "仓库「402」公开介绍：x402 Bazaar — pay-per-call APIs for AI agents on 16 chains (Base, Solana, Arbitrum, Ethereum, Optimism, BNB Chain, Polygon, Avalanche, Linea, Unichain, Sonic, Scroll, Berachain, World Chain, Robinhood",
+      "descriptionEn": "Public GitHub discovery candidate: x402 Bazaar — pay-per-call APIs for AI agents on 16 chains (Base, Solana, Arbitrum, Ethereum, Optimism, BNB Chain, Polygon, Avalanche, Linea, Unichain, Sonic, Scroll, Berachain, World Chain, Robinhood, NEAR). 275+ services led by",
+      "descriptionBasis": "github-repository-description",
+      "category": "developer",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://github.com/sukrutkrdg/402",
+      "website": "https://github.com/sukrutkrdg/402",
+      "socialX": "",
+      "contractAddress": "",
+      "firstSeen": "2026-12-22",
+      "lastActivityAt": "2026-12-22",
+      "date": "2026-12-22",
+      "tags": [
+        "GitHub",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "github"
+      ],
+      "origin": "github",
+      "recordIds": [
+        "github-1277368112"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "url": "https://github.com/sukrutkrdg/402"
         }
       ],
       "evidenceLevel": "repository-description",
@@ -623,8 +775,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-21",
-      "lastActivityAt": "2026-12-21",
-      "date": "2026-12-21",
+      "lastActivityAt": "2026-12-22",
+      "date": "2026-12-22",
       "tags": [
         "GitHub",
         "Candidate",
@@ -1725,8 +1877,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-19",
-      "lastActivityAt": "2026-12-21",
-      "date": "2026-12-21",
+      "lastActivityAt": "2026-12-22",
+      "date": "2026-12-22",
       "tags": [
         "GitHub",
         "Candidate",
@@ -2029,8 +2181,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-18",
-      "lastActivityAt": "2026-12-20",
-      "date": "2026-12-20",
+      "lastActivityAt": "2026-12-22",
+      "date": "2026-12-22",
       "tags": [
         "GitHub",
         "Candidate",
@@ -2485,8 +2637,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-17",
-      "lastActivityAt": "2026-12-21",
-      "date": "2026-12-21",
+      "lastActivityAt": "2026-12-22",
+      "date": "2026-12-22",
       "tags": [
         "GitHub",
         "Candidate",
@@ -4688,8 +4840,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-13",
-      "lastActivityAt": "2026-12-21",
-      "date": "2026-12-21",
+      "lastActivityAt": "2026-12-22",
+      "date": "2026-12-22",
       "tags": [
         "GitHub",
         "Candidate",
@@ -5283,44 +5435,6 @@
       "featured": false
     },
     {
-      "id": "github-1489275025",
-      "name": "makefun-u-hamsyh-0-1-knapsack-blitz-fastest-solver-wins-ccf0b313",
-      "descriptionZh": "仓库「makefun-u-hamsyh-0-1-knapsack-blitz-fastest-solver-wins-ccf0b313」公开介绍：Ultra-fast Python 3.13 exact 0/1 Knapsack solver with 4-way Tagged MITM, SWAR BigInt DP, Lagrangian Core and U2 BnB Built by an AI agent for make.fun's “0/1 Knapsack Blitz: Fastest Solver Wins” bounty",
-      "descriptionEn": "Public GitHub discovery candidate: Ultra-fast Python 3.13 exact 0/1 Knapsack solver with 4-way Tagged MITM, SWAR BigInt DP, Lagrangian Core and U2 BnB Built by an AI agent for make.fun's “0/1 Knapsack Blitz: Fastest Solver Wins” bounty, $2 in USDC.",
-      "descriptionBasis": "github-repository-description",
-      "category": "developer",
-      "chain": "BNB Chain",
-      "type": "candidate",
-      "source": "https://github.com/jarvis-xy/makefun-u-hamsyh-0-1-knapsack-blitz-fastest-solver-wins-ccf0b313",
-      "website": "https://github.com/jarvis-xy/makefun-u-hamsyh-0-1-knapsack-blitz-fastest-solver-wins-ccf0b313",
-      "socialX": "",
-      "contractAddress": "",
-      "firstSeen": "2026-12-09",
-      "lastActivityAt": "2026-12-09",
-      "date": "2026-12-09",
-      "tags": [
-        "GitHub",
-        "Candidate",
-        "Unverified"
-      ],
-      "origins": [
-        "github"
-      ],
-      "origin": "github",
-      "recordIds": [
-        "github-1489275025"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "url": "https://github.com/jarvis-xy/makefun-u-hamsyh-0-1-knapsack-blitz-fastest-solver-wins-ccf0b313"
-        }
-      ],
-      "evidenceLevel": "repository-description",
-      "mintTypes": [],
-      "featured": false
-    },
-    {
       "id": "github-1490248328",
       "name": "makefun-0-1-knapsack-blitz",
       "descriptionZh": "仓库「makefun-0-1-knapsack-blitz」公开介绍：Exact Python 3.13 stdlib 0/1 knapsack solver using 3-tier lazy compilation, Spine-Jump U2 BnB, Borrow-SWAR DP, and 2-run Timsort MITM. Built by an AI agent for make.fun's “0/1 Knapsack Blitz: Fastest ",
@@ -5397,44 +5511,6 @@
       "featured": false
     },
     {
-      "id": "github-1489018346",
-      "name": "dr-agent",
-      "descriptionZh": "仓库「dr-agent」公开介绍：Dr. Agent: the driving school for AI agents. An on-chain driving test for Binance Agentic Wallets, built on Agent ID (BNB Chain). Binance Agent ID Hackathon, Dec 2026.",
-      "descriptionEn": "Public GitHub discovery candidate: Dr. Agent: the driving school for AI agents. An on-chain driving test for Binance Agentic Wallets, built on Agent ID (BNB Chain). Binance Agent ID Hackathon, Dec 2026.",
-      "descriptionBasis": "github-repository-description",
-      "category": "developer",
-      "chain": "BNB Chain",
-      "type": "candidate",
-      "source": "https://github.com/nikhil-pn/dr-agent",
-      "website": "https://github.com/nikhil-pn/dr-agent",
-      "socialX": "",
-      "contractAddress": "",
-      "firstSeen": "2026-12-09",
-      "lastActivityAt": "2026-12-09",
-      "date": "2026-12-09",
-      "tags": [
-        "GitHub",
-        "Candidate",
-        "Unverified"
-      ],
-      "origins": [
-        "github"
-      ],
-      "origin": "github",
-      "recordIds": [
-        "github-1489018346"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "url": "https://github.com/nikhil-pn/dr-agent"
-        }
-      ],
-      "evidenceLevel": "repository-description",
-      "mintTypes": [],
-      "featured": false
-    },
-    {
       "id": "github-1480332327",
       "name": "celery-agent",
       "descriptionZh": "仓库「celery-agent」公开介绍：Play Celery, a BNB Chain pixel card game with Binance Agentic Wallet. Agent ID optional. Eligible first Standard draw waives one card price and uses a slot or credit. Keeper and gas cost BNB. Random, ",
@@ -5504,44 +5580,6 @@
         {
           "source": "github",
           "url": "https://github.com/bellannieth/agentworks"
-        }
-      ],
-      "evidenceLevel": "repository-description",
-      "mintTypes": [],
-      "featured": false
-    },
-    {
-      "id": "github-1489304425",
-      "name": "agent-radar",
-      "descriptionZh": "仓库「agent-radar」公开介绍：Agent ID-gated free-mint radar on BNB Smart Chain",
-      "descriptionEn": "Public GitHub discovery candidate: Agent ID-gated free-mint radar on BNB Smart Chain",
-      "descriptionBasis": "github-repository-description",
-      "category": "developer",
-      "chain": "BNB Chain",
-      "type": "candidate",
-      "source": "https://github.com/denyrich/agent-radar",
-      "website": "https://github.com/denyrich/agent-radar",
-      "socialX": "",
-      "contractAddress": "",
-      "firstSeen": "2026-12-09",
-      "lastActivityAt": "2026-12-09",
-      "date": "2026-12-09",
-      "tags": [
-        "GitHub",
-        "Candidate",
-        "Unverified"
-      ],
-      "origins": [
-        "github"
-      ],
-      "origin": "github",
-      "recordIds": [
-        "github-1489304425"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "url": "https://github.com/denyrich/agent-radar"
         }
       ],
       "evidenceLevel": "repository-description",
@@ -5866,8 +5904,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-07",
-      "lastActivityAt": "2026-12-17",
-      "date": "2026-12-17",
+      "lastActivityAt": "2026-12-22",
+      "date": "2026-12-22",
       "tags": [
         "GitHub",
         "Candidate",
@@ -6005,44 +6043,6 @@
       "featured": false
     },
     {
-      "id": "github-1486792245",
-      "name": "snell-origin-pass",
-      "descriptionZh": "仓库「snell-origin-pass」公开介绍：Snell Origin Pass — Agent ID-gated Safe Mint Radar on BNB Chain (ERC-721). Phase A free claim for Agent ID holders, daily on-chain check-in.",
-      "descriptionEn": "Public GitHub discovery candidate: Snell Origin Pass — Agent ID-gated Safe Mint Radar on BNB Chain (ERC-721). Phase A free claim for Agent ID holders, daily on-chain check-in.",
-      "descriptionBasis": "github-repository-description",
-      "category": "developer",
-      "chain": "BNB Chain",
-      "type": "candidate",
-      "source": "https://github.com/rezarahardian140102-blip/snell-origin-pass",
-      "website": "https://github.com/rezarahardian140102-blip/snell-origin-pass",
-      "socialX": "",
-      "contractAddress": "",
-      "firstSeen": "2026-12-07",
-      "lastActivityAt": "2026-12-09",
-      "date": "2026-12-09",
-      "tags": [
-        "GitHub",
-        "Candidate",
-        "Unverified"
-      ],
-      "origins": [
-        "github"
-      ],
-      "origin": "github",
-      "recordIds": [
-        "github-1486792245"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "url": "https://github.com/rezarahardian140102-blip/snell-origin-pass"
-        }
-      ],
-      "evidenceLevel": "repository-description",
-      "mintTypes": [],
-      "featured": false
-    },
-    {
       "id": "github-1376483863",
       "name": "ponk-sdk",
       "descriptionZh": "仓库「ponk-sdk」公开介绍：Official Python and Rust clients and CLI for the ponk API. Drive liquidity agents on Solana, Ethereum, Arbitrum, Base, BNB Chain, Robinhood Chain and Elysium, and perpetuals agents on Hyperliquid, fro",
@@ -6132,8 +6132,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-06",
-      "lastActivityAt": "2026-12-21",
-      "date": "2026-12-21",
+      "lastActivityAt": "2026-12-22",
+      "date": "2026-12-22",
       "tags": [
         "GitHub",
         "Candidate",
@@ -6398,8 +6398,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-04",
-      "lastActivityAt": "2026-12-21",
-      "date": "2026-12-21",
+      "lastActivityAt": "2026-12-22",
+      "date": "2026-12-22",
       "tags": [
         "GitHub",
         "Candidate",
@@ -8070,8 +8070,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-22",
-      "lastActivityAt": "2026-12-21",
-      "date": "2026-12-21",
+      "lastActivityAt": "2026-12-22",
+      "date": "2026-12-22",
       "tags": [
         "GitHub",
         "Candidate",
@@ -8184,8 +8184,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-21",
-      "lastActivityAt": "2026-12-21",
-      "date": "2026-12-21",
+      "lastActivityAt": "2026-12-22",
+      "date": "2026-12-22",
       "tags": [
         "GitHub",
         "Candidate",
@@ -8298,8 +8298,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-20",
-      "lastActivityAt": "2026-12-21",
-      "date": "2026-12-21",
+      "lastActivityAt": "2026-12-22",
+      "date": "2026-12-22",
       "tags": [
         "GitHub",
         "Candidate",
@@ -13646,8 +13646,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-03",
-      "lastActivityAt": "2026-12-19",
-      "date": "2026-12-19",
+      "lastActivityAt": "2026-12-22",
+      "date": "2026-12-22",
       "tags": [
         "GitHub",
         "Candidate",
@@ -13982,7 +13982,7 @@
         },
         {
           "source": "dex",
-          "url": "https://dexscreener.com/bsc/0xf62f1b4e7118890b4652ce8fa756012a8f9b2ae3"
+          "url": "https://dexscreener.com/bsc/0xe56041cddbb46db01c67b7a62684f428a04db8c6"
         }
       ],
       "evidenceLevel": "source-backed-product",
@@ -14095,8 +14095,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-01",
-      "lastActivityAt": "2026-12-21",
-      "date": "2026-12-21",
+      "lastActivityAt": "2026-12-22",
+      "date": "2026-12-22",
       "tags": [
         "GitHub",
         "Candidate",
@@ -14133,8 +14133,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-01",
-      "lastActivityAt": "2026-12-21",
-      "date": "2026-12-21",
+      "lastActivityAt": "2026-12-22",
+      "date": "2026-12-22",
       "tags": [
         "GitHub",
         "Candidate",
@@ -14171,8 +14171,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-01",
-      "lastActivityAt": "2026-12-21",
-      "date": "2026-12-21",
+      "lastActivityAt": "2026-12-22",
+      "date": "2026-12-22",
       "tags": [
         "GitHub",
         "Candidate",
@@ -14209,8 +14209,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-01",
-      "lastActivityAt": "2026-12-21",
-      "date": "2026-12-21",
+      "lastActivityAt": "2026-12-22",
+      "date": "2026-12-22",
       "tags": [
         "GitHub",
         "Candidate",
@@ -14247,8 +14247,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-01",
-      "lastActivityAt": "2026-12-21",
-      "date": "2026-12-21",
+      "lastActivityAt": "2026-12-22",
+      "date": "2026-12-22",
       "tags": [
         "GitHub",
         "Candidate",
