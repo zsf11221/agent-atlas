@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T16:48:54.531887+00:00",
+  "updatedAt": "2026-12-22T21:59:26.209314+00:00",
   "methodology": "DEX Screener metadata + BNB Chain official source mentions. Candidate is NOT a verified Agent, free mint, endorsement, or safety audit. firstSeen is Atlas collection time, not a launch date.",
   "sources": {
     "profiles": {
@@ -12,19 +12,19 @@
     },
     "search-agent": {
       "ok": true,
-      "qualified": 2
+      "qualified": 4
     },
     "search-agentic": {
       "ok": true,
-      "qualified": 6
+      "qualified": 7
     },
     "bnbchain-official": {
       "ok": true,
       "qualified": 8
     }
   },
-  "newCount": 0,
-  "changedCount": 2,
+  "newCount": 1,
+  "changedCount": 1,
   "projects": [
     {
       "id": "bnb-official-mention-pieverse",
@@ -217,6 +217,34 @@
       "lastCheckedAt": "2026-12-17T09:54:26.742186+00:00",
       "discoverySource": "bnbchain-ecosystem-page",
       "verification": "official-mention-only"
+    },
+    {
+      "id": "dex-bsc-0x1f1ad3a2baeb7c57b33beb2551436e56f2457777",
+      "name": "币安 Agentic",
+      "symbol": "币安 Agentic",
+      "category": "token",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "stage": "unverified",
+      "source": "https://dexscreener.com/bsc/0x0847fb105862d16a320fa29f98c07771a90cbe0e",
+      "website": "https://dexscreener.com/bsc/0x0847fb105862d16a320fa29f98c07771a90cbe0e",
+      "socialX": "",
+      "contractAddress": "0x1f1Ad3A2BaeB7c57b33BeB2551436E56F2457777",
+      "descriptionZh": "DEX Screener 发现的 BSC Agent 主题代币线索。项目的 AI Agent 功能及安全性未经独立核验。",
+      "descriptionEn": "BSC agent-themed token lead from DEX Screener. Agent functionality and safety have not been independently verified.",
+      "tags": [
+        "DEX Screener",
+        "Candidate",
+        "Unverified"
+      ],
+      "mint": "unknown",
+      "evidence": "DEX Screener public profile or pair metadata only; token listing does not establish an AI Agent product.",
+      "date": "2026-08-21",
+      "projectCreatedAt": "2026-08-21",
+      "firstSeen": "2026-12-22",
+      "lastCheckedAt": "2026-12-22T21:59:26.209314+00:00",
+      "discoverySource": "dexscreener-search-agentic",
+      "verification": "token-metadata-only"
     },
     {
       "id": "dex-bsc-0xb1cbfc006874acf1549335217ecc85a720ca7777",
@@ -2410,7 +2438,7 @@
       "chain": "BNB Chain",
       "type": "candidate",
       "stage": "unverified",
-      "source": "https://dexscreener.com/bsc/0x3daf8a0fb4ad9e56d77abb601a98287a2fbb5fb2",
+      "source": "https://dexscreener.com/bsc/0x9dcb70b51d235a7ed6e6d23bef61e47991d7528f",
       "website": "https://auggyis.gold",
       "socialX": "https://x.com/AUGGYisGOLD",
       "contractAddress": "0xB51EfBbEE23982e73E08c3CaA513322532a57777",
@@ -2423,10 +2451,10 @@
       ],
       "mint": "unknown",
       "evidence": "DEX Screener public profile or pair metadata only; token listing does not establish an AI Agent product.",
-      "date": "2026-09-09",
-      "projectCreatedAt": "2026-09-09",
+      "date": "2026-09-16",
+      "projectCreatedAt": "2026-09-16",
       "firstSeen": "2026-11-10",
-      "lastCheckedAt": "2026-12-19T07:59:30.761250+00:00",
+      "lastCheckedAt": "2026-12-22T21:59:26.209314+00:00",
       "discoverySource": "dexscreener-search-agent",
       "verification": "token-metadata-only"
     },

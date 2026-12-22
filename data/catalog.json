@@ -1,6 +1,44 @@
 {
-  "updatedAt": "2026-12-22T16:48:56.188984+00:00",
+  "updatedAt": "2026-12-22T21:59:28.417385+00:00",
   "projects": [
+    {
+      "id": "dex-bsc-0x1f1ad3a2baeb7c57b33beb2551436e56f2457777",
+      "name": "币安 Agentic",
+      "descriptionZh": "在 BSC 的 DEX 资料中发现「币安 Agentic」代币线索；代币信息本身不能证明存在可运行的 Agent 产品。",
+      "descriptionEn": "BSC agent-themed token lead from DEX Screener. Agent functionality and safety have not been independently verified.",
+      "descriptionBasis": "dex-token-metadata",
+      "category": "token",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://dexscreener.com/bsc/0x0847fb105862d16a320fa29f98c07771a90cbe0e",
+      "website": "https://dexscreener.com/bsc/0x0847fb105862d16a320fa29f98c07771a90cbe0e",
+      "socialX": "",
+      "contractAddress": "0x1f1ad3a2baeb7c57b33beb2551436e56f2457777",
+      "firstSeen": "2026-12-22",
+      "lastActivityAt": "2026-08-21",
+      "date": "2026-08-21",
+      "tags": [
+        "DEX Screener",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "dex"
+      ],
+      "origin": "dex",
+      "recordIds": [
+        "dex-bsc-0x1f1ad3a2baeb7c57b33beb2551436e56f2457777"
+      ],
+      "sources": [
+        {
+          "source": "dex",
+          "url": "https://dexscreener.com/bsc/0x0847fb105862d16a320fa29f98c07771a90cbe0e"
+        }
+      ],
+      "evidenceLevel": "early-lead",
+      "mintTypes": [],
+      "featured": false
+    },
     {
       "id": "github-1506310905",
       "name": "ytwlcz",
@@ -109,6 +147,44 @@
         {
           "source": "github",
           "url": "https://github.com/stitchenvoysack/ylefhi"
+        }
+      ],
+      "evidenceLevel": "repository-description",
+      "mintTypes": [],
+      "featured": false
+    },
+    {
+      "id": "github-1507486993",
+      "name": "utacpz",
+      "descriptionZh": "仓库「utacpz」公开介绍：Halal-compliant, sentinel-guarded autonomous spot trading agent on BNB Chain. · 📡 https://194-242-56-10.sslip.io/m/gh",
+      "descriptionEn": "Public GitHub discovery candidate: Halal-compliant, sentinel-guarded autonomous spot trading agent on BNB Chain. · 📡 https://194-242-56-10.sslip.io/m/gh",
+      "descriptionBasis": "github-repository-description",
+      "category": "developer",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://github.com/LabelLevelTongs41/utacpz",
+      "website": "https://github.com/LabelLevelTongs41/utacpz",
+      "socialX": "",
+      "contractAddress": "",
+      "firstSeen": "2026-12-22",
+      "lastActivityAt": "2026-12-22",
+      "date": "2026-12-22",
+      "tags": [
+        "GitHub",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "github"
+      ],
+      "origin": "github",
+      "recordIds": [
+        "github-1507486993"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "url": "https://github.com/LabelLevelTongs41/utacpz"
         }
       ],
       "evidenceLevel": "repository-description",
@@ -230,6 +306,44 @@
       "featured": false
     },
     {
+      "id": "github-1507759874",
+      "name": "Primus-Agent-Escrow",
+      "descriptionZh": "仓库「Primus-Agent-Escrow」公开介绍：AI-agent-driven freelance escrow platform powered by Primus zkTLS. Cryptographically verifies off-chain deliverables (GitHub, Figma, Notion) to automate milestone fund release on BNB Chain without exp",
+      "descriptionEn": "Public GitHub discovery candidate: AI-agent-driven freelance escrow platform powered by Primus zkTLS. Cryptographically verifies off-chain deliverables (GitHub, Figma, Notion) to automate milestone fund release on BNB Chain without exposing private files or credent",
+      "descriptionBasis": "github-repository-description",
+      "category": "developer",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://github.com/Triyaa1/Primus-Agent-Escrow",
+      "website": "https://github.com/Triyaa1/Primus-Agent-Escrow",
+      "socialX": "",
+      "contractAddress": "",
+      "firstSeen": "2026-12-22",
+      "lastActivityAt": "2026-12-22",
+      "date": "2026-12-22",
+      "tags": [
+        "GitHub",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "github"
+      ],
+      "origin": "github",
+      "recordIds": [
+        "github-1507759874"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "url": "https://github.com/Triyaa1/Primus-Agent-Escrow"
+        }
+      ],
+      "evidenceLevel": "repository-description",
+      "mintTypes": [],
+      "featured": false
+    },
+    {
       "id": "github-1506714800",
       "name": "nashhq",
       "descriptionZh": "仓库「nashhq」公开介绍：The contracts and docs of three agent tokens on BNB Chain: $NASH, $NASHAI, $NASHX",
@@ -261,6 +375,44 @@
         {
           "source": "github",
           "url": "https://github.com/NashHQ/nashhq"
+        }
+      ],
+      "evidenceLevel": "repository-description",
+      "mintTypes": [],
+      "featured": false
+    },
+    {
+      "id": "github-1463133461",
+      "name": "deepshard",
+      "descriptionZh": "仓库「deepshard」公开介绍：Free-mint NFT mining game for Binance Agent ID holders on BNB Chain. SHARD is in-game points, not a token; no reward is promised.",
+      "descriptionEn": "Public GitHub discovery candidate: Free-mint NFT mining game for Binance Agent ID holders on BNB Chain. SHARD is in-game points, not a token; no reward is promised.",
+      "descriptionBasis": "github-repository-description",
+      "category": "developer",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://github.com/ELVINO1806/deepshard",
+      "website": "https://github.com/ELVINO1806/deepshard",
+      "socialX": "",
+      "contractAddress": "",
+      "firstSeen": "2026-12-22",
+      "lastActivityAt": "2026-12-22",
+      "date": "2026-12-22",
+      "tags": [
+        "GitHub",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "github"
+      ],
+      "origin": "github",
+      "recordIds": [
+        "github-1463133461"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "url": "https://github.com/ELVINO1806/deepshard"
         }
       ],
       "evidenceLevel": "repository-description",
@@ -5093,44 +5245,6 @@
       "featured": false
     },
     {
-      "id": "github-1473087932",
-      "name": "oursmeme-agent-skills",
-      "descriptionZh": "仓库「oursmeme-agent-skills」公开介绍：Official AI Agent Skills (SKILL.md), OpenAPI 3.1, and 48/50-tool MCP guides for OursMeme (ours.meme) on BNB Chain: 11 Pyth markets, 0.02% / 0.035% OI-balancing fees & 0% profit haircut",
-      "descriptionEn": "Public GitHub discovery candidate: Official AI Agent Skills (SKILL.md), OpenAPI 3.1, and 48/50-tool MCP guides for OursMeme (ours.meme) on BNB Chain: 11 Pyth markets, 0.02% / 0.035% OI-balancing fees & 0% profit haircut",
-      "descriptionBasis": "github-repository-description",
-      "category": "developer",
-      "chain": "BNB Chain",
-      "type": "candidate",
-      "source": "https://github.com/muranwirebaugh-cmyk/oursmeme-agent-skills",
-      "website": "https://github.com/muranwirebaugh-cmyk/oursmeme-agent-skills",
-      "socialX": "",
-      "contractAddress": "",
-      "firstSeen": "2026-12-11",
-      "lastActivityAt": "2026-12-10",
-      "date": "2026-12-10",
-      "tags": [
-        "GitHub",
-        "Candidate",
-        "Unverified"
-      ],
-      "origins": [
-        "github"
-      ],
-      "origin": "github",
-      "recordIds": [
-        "github-1473087932"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "url": "https://github.com/muranwirebaugh-cmyk/oursmeme-agent-skills"
-        }
-      ],
-      "evidenceLevel": "repository-description",
-      "mintTypes": [],
-      "featured": false
-    },
-    {
       "id": "github-1492578091",
       "name": "nft-hunter",
       "descriptionZh": "仓库「nft-hunter」公开介绍：Agent skill that hunts verified free NFT mints across Solana, BNB Chain and Robinhood Chain under strict gas budgets and zero-price-only rules.",
@@ -5656,44 +5770,6 @@
         {
           "source": "github",
           "url": "https://github.com/bellannieth/agentworks"
-        }
-      ],
-      "evidenceLevel": "repository-description",
-      "mintTypes": [],
-      "featured": false
-    },
-    {
-      "id": "github-1489545852",
-      "name": "agent-id",
-      "descriptionZh": "仓库「agent-id」公开介绍：Tab: open a tab on your name.ai. Unsecured USDT credit for Binance Agent ID holders on BNB Chain.",
-      "descriptionEn": "Public GitHub discovery candidate: Tab: open a tab on your name.ai. Unsecured USDT credit for Binance Agent ID holders on BNB Chain.",
-      "descriptionBasis": "github-repository-description",
-      "category": "developer",
-      "chain": "BNB Chain",
-      "type": "candidate",
-      "source": "https://github.com/tab-credit/agent-id",
-      "website": "https://github.com/tab-credit/agent-id",
-      "socialX": "",
-      "contractAddress": "",
-      "firstSeen": "2026-12-09",
-      "lastActivityAt": "2026-12-10",
-      "date": "2026-12-10",
-      "tags": [
-        "GitHub",
-        "Candidate",
-        "Unverified"
-      ],
-      "origins": [
-        "github"
-      ],
-      "origin": "github",
-      "recordIds": [
-        "github-1489545852"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "url": "https://github.com/tab-credit/agent-id"
         }
       ],
       "evidenceLevel": "repository-description",
@@ -7179,44 +7255,6 @@
         }
       ],
       "evidenceLevel": "early-lead",
-      "mintTypes": [],
-      "featured": false
-    },
-    {
-      "id": "github-1473093355",
-      "name": "Contracts",
-      "descriptionZh": "仓库「Contracts」公开介绍：Orvyn's smart contracts on BNB Chain: agent registry, jobs escrow, OrvynPay, OrvynID, RNG and price feeds.",
-      "descriptionEn": "Public GitHub discovery candidate: Orvyn's smart contracts on BNB Chain: agent registry, jobs escrow, OrvynPay, OrvynID, RNG and price feeds.",
-      "descriptionBasis": "github-repository-description",
-      "category": "developer",
-      "chain": "BNB Chain",
-      "type": "candidate",
-      "source": "https://github.com/OrvynOS/Contracts",
-      "website": "https://github.com/OrvynOS/Contracts",
-      "socialX": "",
-      "contractAddress": "",
-      "firstSeen": "2026-12-01",
-      "lastActivityAt": "2026-12-10",
-      "date": "2026-12-10",
-      "tags": [
-        "GitHub",
-        "Candidate",
-        "Unverified"
-      ],
-      "origins": [
-        "github"
-      ],
-      "origin": "github",
-      "recordIds": [
-        "github-1473093355"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "url": "https://github.com/OrvynOS/Contracts"
-        }
-      ],
-      "evidenceLevel": "repository-description",
       "mintTypes": [],
       "featured": false
     },
@@ -9932,13 +9970,13 @@
       "category": "token",
       "chain": "BNB Chain",
       "type": "candidate",
-      "source": "https://dexscreener.com/bsc/0x3daf8a0fb4ad9e56d77abb601a98287a2fbb5fb2",
+      "source": "https://dexscreener.com/bsc/0x9dcb70b51d235a7ed6e6d23bef61e47991d7528f",
       "website": "https://auggyis.gold",
       "socialX": "https://x.com/AUGGYisGOLD",
       "contractAddress": "0xb51efbbee23982e73e08c3caa513322532a57777",
       "firstSeen": "2026-11-10",
-      "lastActivityAt": "2026-09-09",
-      "date": "2026-09-09",
+      "lastActivityAt": "2026-09-16",
+      "date": "2026-09-16",
       "tags": [
         "DEX Screener",
         "Candidate",
@@ -9954,7 +9992,7 @@
       "sources": [
         {
           "source": "dex",
-          "url": "https://dexscreener.com/bsc/0x3daf8a0fb4ad9e56d77abb601a98287a2fbb5fb2"
+          "url": "https://dexscreener.com/bsc/0x9dcb70b51d235a7ed6e6d23bef61e47991d7528f"
         }
       ],
       "evidenceLevel": "early-lead",
@@ -14653,12 +14691,12 @@
   ],
   "inputCounts": {
     "projects": 192,
-    "external": 116,
+    "external": 117,
     "x": 408,
     "mint": 25
   },
-  "candidateRecords": 429,
-  "mergedGroups": 373,
-  "reviewCount": 322,
+  "candidateRecords": 430,
+  "mergedGroups": 374,
+  "reviewCount": 321,
   "methodology": "Conservative BSC-only identity merge on project-specific HTTPS site, exact GitHub repo or exact BSC contract; conflicting tokens and same-name cases stay separate. Source summaries are not audits or verification."
 }

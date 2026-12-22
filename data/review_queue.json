@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T16:48:56.188984+00:00",
+  "updatedAt": "2026-12-22T21:59:28.417385+00:00",
   "items": [
     {
       "id": "x-post-2121420724619575525",
@@ -1845,15 +1845,6 @@
         "github-1171523055"
       ],
       "source": "https://github.com/nirholas/bnbchain-mcp"
-    },
-    {
-      "name": "oursmeme-agent-skills",
-      "reason": "same-name-different-identity-review",
-      "recordIds": [
-        "github-1473087932",
-        "github-1498989722"
-      ],
-      "source": "https://github.com/muranwirebaugh-cmyk/oursmeme-agent-skills"
     },
     {
       "name": "binance_agentic_bsc_operations",
