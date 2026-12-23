@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T10:05:55.491787+00:00",
+  "updatedAt": "2026-12-23T17:20:40.414490+00:00",
   "methodology": "DEX Screener metadata + BNB Chain official source mentions. Candidate is NOT a verified Agent, free mint, endorsement, or safety audit. firstSeen is Atlas collection time, not a launch date.",
   "sources": {
     "profiles": {
@@ -16,15 +16,15 @@
     },
     "search-agentic": {
       "ok": true,
-      "qualified": 17
+      "qualified": 16
     },
     "bnbchain-official": {
       "ok": true,
       "qualified": 8
     }
   },
-  "newCount": 9,
-  "changedCount": 2,
+  "newCount": 1,
+  "changedCount": 0,
   "projects": [
     {
       "id": "bnb-official-mention-pieverse",
@@ -579,6 +579,34 @@
       "projectCreatedAt": "2026-08-20",
       "firstSeen": "2026-12-23",
       "lastCheckedAt": "2026-12-23T10:05:55.491787+00:00",
+      "discoverySource": "dexscreener-search-agentic",
+      "verification": "token-metadata-only"
+    },
+    {
+      "id": "dex-bsc-0x63e7f5de36ce643b69b7d46c19d53f847f097777",
+      "name": "Agentic Browser",
+      "symbol": "AB",
+      "category": "token",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "stage": "unverified",
+      "source": "https://dexscreener.com/bsc/0xb0c8b2e8f023ae0841c34f30dfc7f0bdef257f7c",
+      "website": "https://dexscreener.com/bsc/0xb0c8b2e8f023ae0841c34f30dfc7f0bdef257f7c",
+      "socialX": "",
+      "contractAddress": "0x63e7f5DE36ce643B69b7D46c19D53F847F097777",
+      "descriptionZh": "DEX Screener 发现的 BSC Agent 主题代币线索。项目的 AI Agent 功能及安全性未经独立核验。",
+      "descriptionEn": "BSC agent-themed token lead from DEX Screener. Agent functionality and safety have not been independently verified.",
+      "tags": [
+        "DEX Screener",
+        "Candidate",
+        "Unverified"
+      ],
+      "mint": "unknown",
+      "evidence": "DEX Screener public profile or pair metadata only; token listing does not establish an AI Agent product.",
+      "date": "2026-09-25",
+      "projectCreatedAt": "2026-09-25",
+      "firstSeen": "2026-12-23",
+      "lastCheckedAt": "2026-12-23T17:20:40.414490+00:00",
       "discoverySource": "dexscreener-search-agentic",
       "verification": "token-metadata-only"
     },

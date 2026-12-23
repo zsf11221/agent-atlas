@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T10:05:57.452601+00:00",
+  "updatedAt": "2026-12-23T17:20:42.584669+00:00",
   "items": [
     {
       "id": "x-post-2121420724619575525",
@@ -1845,15 +1845,6 @@
         "github-1171523055"
       ],
       "source": "https://github.com/nirholas/bnbchain-mcp"
-    },
-    {
-      "name": "binance_agentic_bsc_operations",
-      "reason": "same-name-different-identity-review",
-      "recordIds": [
-        "github-1495414137",
-        "github-1495532485"
-      ],
-      "source": "https://github.com/blocktruthdao/binance_agentic_bsc_operations"
     },
     {
       "name": "veilpay",
