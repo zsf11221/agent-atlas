@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T02:23:54.497718+00:00",
+  "updatedAt": "2026-12-23T10:05:57.452601+00:00",
   "items": [
     {
       "id": "x-post-2121420724619575525",
@@ -1927,11 +1927,11 @@
       "reason": "same-name-different-identity-review",
       "recordIds": [
         "dex-bsc-0x248aeba76efcbd68da157629e6cc8bdc5037ffff",
+        "dex-bsc-0x351d2267f7354dc34ea3fba69fe38e9f32be7777",
         "dex-bsc-0x49a10119864bde6a2ce1c25e69eaaa3894494543",
         "dex-bsc-0x5f09a25e71e6a243e3d99df4d4ceee66f1357777",
         "dex-bsc-0x98b9b24777d6adbb3af778a8cebe2a92feea7777",
-        "dex-bsc-0xc61873307be142b3ef6afa2e13086c720bd57777",
-        "dex-bsc-0xc9f14ae3cc40716554f837800f92344c4c237777"
+        "dex-bsc-0xc61873307be142b3ef6afa2e13086c720bd57777"
       ],
       "source": "https://dexscreener.com/bsc/0x248aeba76efcbd68da157629e6cc8bdc5037ffff:4meme"
     },
@@ -1941,10 +1941,10 @@
       "recordIds": [
         "dex-bsc-0x425e4968051bcae208cf282568af6aa5cdd67777",
         "dex-bsc-0x42ee8f4d28d9b2ec7a5f4f39ad1c1f38188f7777",
+        "dex-bsc-0x5c93371b944904bf3d3ad3ebd0d9196470ae7777",
         "dex-bsc-0x7ffcf7b3b52adcc00c76f50ce2e37bf3c7e215dc",
         "dex-bsc-0x9842b1e4be97441fc8bb4b0bb4300e6080b97777",
-        "dex-bsc-0xbdfcd595f1d8d2d9b8c7e9754e2636cf29fd7777",
-        "dex-bsc-0xbe7025a5e70a34f2a544e9ec89412cd14cd015dc"
+        "dex-bsc-0xbdfcd595f1d8d2d9b8c7e9754e2636cf29fd7777"
       ],
       "source": "https://dexscreener.com/bsc/0xfce81ee5f756f55cca91bdfb6a5aaa72860dac33"
     },
@@ -1953,7 +1953,8 @@
       "reason": "same-name-different-identity-review",
       "recordIds": [
         "dex-bsc-0x444419f986dd51bece4fd7760e256cb2efd2075a",
-        "dex-bsc-0x6c6e601478d3d7a4804a370d91e0f8e2e6d44444"
+        "dex-bsc-0x6c6e601478d3d7a4804a370d91e0f8e2e6d44444",
+        "dex-bsc-0x9f470997b8b4aad480f6318ea8e29e3899387777"
       ],
       "source": "https://dexscreener.com/bsc/0x444419f986dd51bece4fd7760e256cb2efd2075a:4meme"
     },
@@ -1968,13 +1969,22 @@
       "source": "https://dexscreener.com/bsc/0x4bb9ecef27fd95212437443cfb72b3e0ded5ffff:4meme"
     },
     {
+      "name": "Agentic Starter",
+      "reason": "same-name-different-identity-review",
+      "recordIds": [
+        "dex-bsc-0x8f78cdcb7de06e5399b84fde342f969edc778888",
+        "dex-bsc-0xc2e627072aec6e74b44834bb178182c19d3c7777"
+      ],
+      "source": "https://dexscreener.com/bsc/0xa34e141c4dde39e0b36fc576593c3df2982de744"
+    },
+    {
       "name": "agentic money",
       "reason": "same-name-different-identity-review",
       "recordIds": [
         "dex-bsc-0x9a19d1ed05b04b61e8c35b7e5cb79ce94daa4444",
         "dex-bsc-0xae71fd8bacc2f17c43a01c3f4aff6deebc194444"
       ],
-      "source": "https://dexscreener.com/bsc/0x52de42f4f3805dc46d4e0f2d012e2befcb381e983187cdc5226cbe9dc35e8fde"
+      "source": "https://dexscreener.com/bsc/0x605eeaf01bd74133f982793f09fa557fe4c3b226"
     },
     {
       "name": "Praxion Agentic",
@@ -1985,6 +1995,15 @@
         "dex-bsc-0xf74b1eb64e3be47a09f3f24d2a075e012edd7777"
       ],
       "source": "https://dexscreener.com/bsc/0x45fa2c8536eaf2ceaab510de7f44b46cfd19e423"
+    },
+    {
+      "name": "Agentic Finance",
+      "reason": "same-name-different-identity-review",
+      "recordIds": [
+        "dex-bsc-0xaa8e5da7932b6cefa459263251dce721f4f17777",
+        "dex-bsc-0xd9020fd46c431e0f186d113599dad5b51cdf7777"
+      ],
+      "source": "https://dexscreener.com/bsc/0x42e685bf3a5d1d1cf8d2ccc19cf867b3882d8578"
     },
     {
       "name": "Agentic Robots",
