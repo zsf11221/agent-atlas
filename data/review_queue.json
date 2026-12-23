@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T17:20:42.584669+00:00",
+  "updatedAt": "2026-12-23T22:58:56.490749+00:00",
   "items": [
     {
       "id": "x-post-2121420724619575525",
@@ -1865,6 +1865,15 @@
       "source": "https://github.com/newgodev/veilagent"
     },
     {
+      "name": "mixguard-bnb",
+      "reason": "same-name-different-identity-review",
+      "recordIds": [
+        "github-1500385353",
+        "github-1509045054"
+      ],
+      "source": "https://github.com/syk808/mixguard-bnb"
+    },
+    {
       "name": "Agentic X402",
       "reason": "same-name-different-identity-review",
       "recordIds": [
@@ -1945,6 +1954,7 @@
       "recordIds": [
         "dex-bsc-0x444419f986dd51bece4fd7760e256cb2efd2075a",
         "dex-bsc-0x6c6e601478d3d7a4804a370d91e0f8e2e6d44444",
+        "dex-bsc-0x7373453f9cfada7041bafcae9fefbcbc0e377777",
         "dex-bsc-0x9f470997b8b4aad480f6318ea8e29e3899387777"
       ],
       "source": "https://dexscreener.com/bsc/0x444419f986dd51bece4fd7760e256cb2efd2075a:4meme"
