@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T03:17:26.475989+00:00",
+  "updatedAt": "2026-12-24T11:30:06.255711+00:00",
   "projects": [
     {
       "id": "github-1509375584",
@@ -71,6 +71,82 @@
         {
           "source": "github",
           "url": "https://github.com/gokhanatar/oddeye"
+        }
+      ],
+      "evidenceLevel": "repository-description",
+      "mintTypes": [],
+      "featured": false
+    },
+    {
+      "id": "github-1509740807",
+      "name": "ochagwu-creatorseal-payroll",
+      "descriptionZh": "仓库「ochagwu-creatorseal-payroll」公开介绍：CreatorSeal Payroll — private creator & AI-agent payroll on BNB Chain via Hinkal. Public batch proof, sealed amounts, per-creator disclosure. Built by Isaac Ochagwu Ijachi for BNB Privacy Hackathon.",
+      "descriptionEn": "Public GitHub discovery candidate: CreatorSeal Payroll — private creator & AI-agent payroll on BNB Chain via Hinkal. Public batch proof, sealed amounts, per-creator disclosure. Built by Isaac Ochagwu Ijachi for BNB Privacy Hackathon.",
+      "descriptionBasis": "github-repository-description",
+      "category": "developer",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://github.com/OCHAGWU-001/ochagwu-creatorseal-payroll",
+      "website": "https://github.com/OCHAGWU-001/ochagwu-creatorseal-payroll",
+      "socialX": "",
+      "contractAddress": "",
+      "firstSeen": "2026-12-24",
+      "lastActivityAt": "2026-12-24",
+      "date": "2026-12-24",
+      "tags": [
+        "GitHub",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "github"
+      ],
+      "origin": "github",
+      "recordIds": [
+        "github-1509740807"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "url": "https://github.com/OCHAGWU-001/ochagwu-creatorseal-payroll"
+        }
+      ],
+      "evidenceLevel": "repository-description",
+      "mintTypes": [],
+      "featured": false
+    },
+    {
+      "id": "github-1509709081",
+      "name": "linieee-agent-sentry-tracing",
+      "descriptionZh": "仓库「linieee-agent-sentry-tracing」公开介绍：Sentry Agent Tracing for linieee.agent, a BSC token-safety-check agent: before/after traces, 768 -> 327 tokens per verdict",
+      "descriptionEn": "Public GitHub discovery candidate: Sentry Agent Tracing for linieee.agent, a BSC token-safety-check agent: before/after traces, 768 -> 327 tokens per verdict",
+      "descriptionBasis": "github-repository-description",
+      "category": "developer",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://github.com/mohamad824/linieee-agent-sentry-tracing",
+      "website": "https://github.com/mohamad824/linieee-agent-sentry-tracing",
+      "socialX": "",
+      "contractAddress": "",
+      "firstSeen": "2026-12-24",
+      "lastActivityAt": "2026-12-24",
+      "date": "2026-12-24",
+      "tags": [
+        "GitHub",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "github"
+      ],
+      "origin": "github",
+      "recordIds": [
+        "github-1509709081"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "url": "https://github.com/mohamad824/linieee-agent-sentry-tracing"
         }
       ],
       "evidenceLevel": "repository-description",
@@ -223,6 +299,44 @@
         {
           "source": "dex",
           "url": "https://dexscreener.com/bsc/0xd3b60dd55336350183f2306e1412481230ff96ff"
+        }
+      ],
+      "evidenceLevel": "early-lead",
+      "mintTypes": [],
+      "featured": false
+    },
+    {
+      "id": "dex-bsc-0x1d2989b29fa2fab4b78c1f35bdc3093530707777",
+      "name": "AGENTIC CHRISTMAS",
+      "descriptionZh": "在 BSC 的 DEX 资料中发现「AGENTIC CHRISTMAS」代币线索；代币信息本身不能证明存在可运行的 Agent 产品。",
+      "descriptionEn": "BSC agent-themed token lead from DEX Screener. Agent functionality and safety have not been independently verified.",
+      "descriptionBasis": "dex-token-metadata",
+      "category": "token",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://dexscreener.com/bsc/0xfcd8c12708137a2f7f069a2c5fe2304806f2fa10",
+      "website": "https://dexscreener.com/bsc/0xfcd8c12708137a2f7f069a2c5fe2304806f2fa10",
+      "socialX": "",
+      "contractAddress": "0x1d2989b29fa2fab4b78c1f35bdc3093530707777",
+      "firstSeen": "2026-12-24",
+      "lastActivityAt": "2026-12-24",
+      "date": "2026-12-24",
+      "tags": [
+        "DEX Screener",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "dex"
+      ],
+      "origin": "dex",
+      "recordIds": [
+        "dex-bsc-0x1d2989b29fa2fab4b78c1f35bdc3093530707777"
+      ],
+      "sources": [
+        {
+          "source": "dex",
+          "url": "https://dexscreener.com/bsc/0xfcd8c12708137a2f7f069a2c5fe2304806f2fa10"
         }
       ],
       "evidenceLevel": "early-lead",
@@ -851,8 +965,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-23",
-      "lastActivityAt": "2026-12-23",
-      "date": "2026-12-23",
+      "lastActivityAt": "2026-12-24",
+      "date": "2026-12-24",
       "tags": [
         "GitHub",
         "Candidate",
@@ -1953,8 +2067,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-22",
-      "lastActivityAt": "2026-12-23",
-      "date": "2026-12-23",
+      "lastActivityAt": "2026-12-24",
+      "date": "2026-12-24",
       "tags": [
         "GitHub",
         "Candidate",
@@ -2257,8 +2371,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-22",
-      "lastActivityAt": "2026-12-23",
-      "date": "2026-12-23",
+      "lastActivityAt": "2026-12-24",
+      "date": "2026-12-24",
       "tags": [
         "GitHub",
         "Candidate",
@@ -2675,8 +2789,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-21",
-      "lastActivityAt": "2026-12-23",
-      "date": "2026-12-23",
+      "lastActivityAt": "2026-12-24",
+      "date": "2026-12-24",
       "tags": [
         "GitHub",
         "Candidate",
@@ -2865,8 +2979,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-21",
-      "lastActivityAt": "2026-12-22",
-      "date": "2026-12-22",
+      "lastActivityAt": "2026-12-24",
+      "date": "2026-12-24",
       "tags": [
         "GitHub",
         "Candidate",
@@ -3701,8 +3815,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-19",
-      "lastActivityAt": "2026-12-23",
-      "date": "2026-12-23",
+      "lastActivityAt": "2026-12-24",
+      "date": "2026-12-24",
       "tags": [
         "GitHub",
         "Candidate",
@@ -4005,8 +4119,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-18",
-      "lastActivityAt": "2026-12-22",
-      "date": "2026-12-22",
+      "lastActivityAt": "2026-12-24",
+      "date": "2026-12-24",
       "tags": [
         "GitHub",
         "Candidate",
@@ -4081,8 +4195,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-18",
-      "lastActivityAt": "2026-12-23",
-      "date": "2026-12-23",
+      "lastActivityAt": "2026-12-24",
+      "date": "2026-12-24",
       "tags": [
         "GitHub",
         "Candidate",
@@ -6005,44 +6119,6 @@
       "featured": false
     },
     {
-      "id": "github-1462858102",
-      "name": "mint-guardian",
-      "descriptionZh": "仓库「mint-guardian」公开介绍：On-chain Safe / Risky / Scam registry for BSC free mints. Reads are public. Writes require a Binance Agent ID.",
-      "descriptionEn": "Public GitHub discovery candidate: On-chain Safe / Risky / Scam registry for BSC free mints. Reads are public. Writes require a Binance Agent ID.",
-      "descriptionBasis": "github-repository-description",
-      "category": "developer",
-      "chain": "BNB Chain",
-      "type": "candidate",
-      "source": "https://github.com/ls4825783/mint-guardian",
-      "website": "https://github.com/ls4825783/mint-guardian",
-      "socialX": "",
-      "contractAddress": "",
-      "firstSeen": "2026-12-14",
-      "lastActivityAt": "2026-12-14",
-      "date": "2026-12-14",
-      "tags": [
-        "GitHub",
-        "Candidate",
-        "Unverified"
-      ],
-      "origins": [
-        "github"
-      ],
-      "origin": "github",
-      "recordIds": [
-        "github-1462858102"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "url": "https://github.com/ls4825783/mint-guardian"
-        }
-      ],
-      "evidenceLevel": "repository-description",
-      "mintTypes": [],
-      "featured": false
-    },
-    {
       "id": "dex-bsc-0x49a10119864bde6a2ce1c25e69eaaa3894494543",
       "name": "Agentic",
       "descriptionZh": "在 BSC 的 DEX 资料中发现「Agentic」代币线索；代币信息本身不能证明存在可运行的 Agent 产品。",
@@ -6246,8 +6322,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-13",
-      "lastActivityAt": "2026-12-23",
-      "date": "2026-12-23",
+      "lastActivityAt": "2026-12-24",
+      "date": "2026-12-24",
       "tags": [
         "GitHub",
         "Candidate",
@@ -7006,8 +7082,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-07",
-      "lastActivityAt": "2026-12-22",
-      "date": "2026-12-22",
+      "lastActivityAt": "2026-12-24",
+      "date": "2026-12-24",
       "tags": [
         "GitHub",
         "Candidate",
@@ -8091,44 +8167,6 @@
         }
       ],
       "evidenceLevel": "early-lead",
-      "mintTypes": [],
-      "featured": false
-    },
-    {
-      "id": "github-1476653891",
-      "name": "agentmap",
-      "descriptionZh": "仓库「agentmap」公开介绍：AgentMap: a living map of agents and projects for a Binance Agent ID ecosystem on BSC.",
-      "descriptionEn": "Public GitHub discovery candidate: AgentMap: a living map of agents and projects for a Binance Agent ID ecosystem on BSC.",
-      "descriptionBasis": "github-repository-description",
-      "category": "developer",
-      "chain": "BNB Chain",
-      "type": "candidate",
-      "source": "https://github.com/yusufsafary/agentmap",
-      "website": "https://github.com/yusufsafary/agentmap",
-      "socialX": "",
-      "contractAddress": "",
-      "firstSeen": "2026-11-29",
-      "lastActivityAt": "2026-12-14",
-      "date": "2026-12-14",
-      "tags": [
-        "GitHub",
-        "Candidate",
-        "Unverified"
-      ],
-      "origins": [
-        "github"
-      ],
-      "origin": "github",
-      "recordIds": [
-        "github-1476653891"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "url": "https://github.com/yusufsafary/agentmap"
-        }
-      ],
-      "evidenceLevel": "repository-description",
       "mintTypes": [],
       "featured": false
     },
@@ -14704,7 +14742,7 @@
         },
         {
           "source": "dex",
-          "url": "https://dexscreener.com/bsc/0x5177ff8870af5475d235f26d094aafd503eb73d7b201175d83199471aff38acf"
+          "url": "https://dexscreener.com/bsc/0xe56041cddbb46db01c67b7a62684f428a04db8c6"
         }
       ],
       "evidenceLevel": "source-backed-product",
@@ -14931,8 +14969,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-01",
-      "lastActivityAt": "2026-12-23",
-      "date": "2026-12-23",
+      "lastActivityAt": "2026-12-24",
+      "date": "2026-12-24",
       "tags": [
         "GitHub",
         "Candidate",
@@ -15375,12 +15413,12 @@
   ],
   "inputCounts": {
     "projects": 192,
-    "external": 135,
+    "external": 136,
     "x": 408,
     "mint": 25
   },
-  "candidateRecords": 448,
-  "mergedGroups": 392,
+  "candidateRecords": 449,
+  "mergedGroups": 393,
   "reviewCount": 323,
   "methodology": "Conservative BSC-only identity merge on project-specific HTTPS site, exact GitHub repo or exact BSC contract; conflicting tokens and same-name cases stay separate. Source summaries are not audits or verification."
 }

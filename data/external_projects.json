@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T03:17:25.122131+00:00",
+  "updatedAt": "2026-12-24T11:30:04.069067+00:00",
   "methodology": "DEX Screener metadata + BNB Chain official source mentions. Candidate is NOT a verified Agent, free mint, endorsement, or safety audit. firstSeen is Atlas collection time, not a launch date.",
   "sources": {
     "profiles": {
@@ -12,19 +12,19 @@
     },
     "search-agent": {
       "ok": true,
-      "qualified": 4
+      "qualified": 3
     },
     "search-agentic": {
       "ok": true,
-      "qualified": 17
+      "qualified": 5
     },
     "bnbchain-official": {
       "ok": true,
       "qualified": 8
     }
   },
-  "newCount": 3,
-  "changedCount": 0,
+  "newCount": 1,
+  "changedCount": 1,
   "projects": [
     {
       "id": "bnb-official-mention-pieverse",
@@ -299,6 +299,34 @@
       "projectCreatedAt": "2026-08-26",
       "firstSeen": "2026-12-24",
       "lastCheckedAt": "2026-12-24T03:17:25.122131+00:00",
+      "discoverySource": "dexscreener-search-agentic",
+      "verification": "token-metadata-only"
+    },
+    {
+      "id": "dex-bsc-0x1d2989b29fa2fab4b78c1f35bdc3093530707777",
+      "name": "AGENTIC CHRISTMAS",
+      "symbol": "CHRISTMAS",
+      "category": "token",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "stage": "unverified",
+      "source": "https://dexscreener.com/bsc/0xfcd8c12708137a2f7f069a2c5fe2304806f2fa10",
+      "website": "https://dexscreener.com/bsc/0xfcd8c12708137a2f7f069a2c5fe2304806f2fa10",
+      "socialX": "",
+      "contractAddress": "0x1d2989b29fa2FaB4b78C1f35bdC3093530707777",
+      "descriptionZh": "DEX Screener 发现的 BSC Agent 主题代币线索。项目的 AI Agent 功能及安全性未经独立核验。",
+      "descriptionEn": "BSC agent-themed token lead from DEX Screener. Agent functionality and safety have not been independently verified.",
+      "tags": [
+        "DEX Screener",
+        "Candidate",
+        "Unverified"
+      ],
+      "mint": "unknown",
+      "evidence": "DEX Screener public profile or pair metadata only; token listing does not establish an AI Agent product.",
+      "date": "2026-12-24",
+      "projectCreatedAt": "2026-12-24",
+      "firstSeen": "2026-12-24",
+      "lastCheckedAt": "2026-12-24T11:30:04.069067+00:00",
       "discoverySource": "dexscreener-search-agentic",
       "verification": "token-metadata-only"
     },
@@ -3726,7 +3754,7 @@
       "chain": "BNB Chain",
       "type": "candidate",
       "stage": "unverified",
-      "source": "https://dexscreener.com/bsc/0x5177ff8870af5475d235f26d094aafd503eb73d7b201175d83199471aff38acf",
+      "source": "https://dexscreener.com/bsc/0xe56041cddbb46db01c67b7a62684f428a04db8c6",
       "website": "https://agcc.fun/",
       "socialX": "https://x.com/Agentic_coin",
       "contractAddress": "0x63dea5aCdbE1F27c968907D08610A5f0A0284bA6",
@@ -3742,7 +3770,7 @@
       "date": "2026-11-02",
       "projectCreatedAt": "2026-11-02",
       "firstSeen": "2026-11-03",
-      "lastCheckedAt": "2026-12-23T22:58:54.419530+00:00",
+      "lastCheckedAt": "2026-12-24T11:30:04.069067+00:00",
       "discoverySource": "dexscreener-search-agentic",
       "verification": "token-metadata-only"
     },
