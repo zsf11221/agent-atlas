@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T22:58:56.490749+00:00",
+  "updatedAt": "2026-12-24T03:17:26.475989+00:00",
   "items": [
     {
       "id": "x-post-2121420724619575525",
@@ -1865,15 +1865,6 @@
       "source": "https://github.com/newgodev/veilagent"
     },
     {
-      "name": "mixguard-bnb",
-      "reason": "same-name-different-identity-review",
-      "recordIds": [
-        "github-1500385353",
-        "github-1509045054"
-      ],
-      "source": "https://github.com/syk808/mixguard-bnb"
-    },
-    {
       "name": "Agentic X402",
       "reason": "same-name-different-identity-review",
       "recordIds": [
@@ -1909,6 +1900,17 @@
         "dex-bsc-0x3f9dae76c6fec40b898f8b9da3002a4192e27777"
       ],
       "source": "https://dexscreener.com/bsc/0x1758ad433aa43ddb5c4ccd92fb596e28c26cffff:4meme"
+    },
+    {
+      "name": "agentic finance",
+      "reason": "same-name-different-identity-review",
+      "recordIds": [
+        "dex-bsc-0x1e291fbc551bef1689013e5d26aea900ba4e7777",
+        "dex-bsc-0x2ab8c013b28303b2c6126d3f668574b30c157777",
+        "dex-bsc-0xaa8e5da7932b6cefa459263251dce721f4f17777",
+        "dex-bsc-0xd9020fd46c431e0f186d113599dad5b51cdf7777"
+      ],
+      "source": "https://dexscreener.com/bsc/0x895086d429ee5fc8443b9aa43d302ae7f19806b4"
     },
     {
       "name": "Agentic Protocol",
@@ -1998,13 +2000,13 @@
       "source": "https://dexscreener.com/bsc/0x45fa2c8536eaf2ceaab510de7f44b46cfd19e423"
     },
     {
-      "name": "Agentic Finance",
+      "name": "Binance Agentic Wallet",
       "reason": "same-name-different-identity-review",
       "recordIds": [
-        "dex-bsc-0xaa8e5da7932b6cefa459263251dce721f4f17777",
-        "dex-bsc-0xd9020fd46c431e0f186d113599dad5b51cdf7777"
+        "dex-bsc-0xc98d154d2270c9560a448c807572195bd2757777",
+        "dex-bsc-0xe885d6782be74354ee2619d0cd838598120f7777"
       ],
-      "source": "https://dexscreener.com/bsc/0x42e685bf3a5d1d1cf8d2ccc19cf867b3882d8578"
+      "source": "https://dexscreener.com/bsc/0x0edbe01cb48ff25a9222d7c90a6e131940d483ba"
     },
     {
       "name": "Agentic Robots",
