@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T18:46:01.578457+00:00",
+  "updatedAt": "2026-12-24T23:28:00.393497+00:00",
   "projects": [
     {
       "id": "github-1510131529",
@@ -413,6 +413,44 @@
         {
           "source": "github",
           "url": "https://github.com/mohamad824/linieee-agent-sentry-tracing"
+        }
+      ],
+      "evidenceLevel": "repository-description",
+      "mintTypes": [],
+      "featured": false
+    },
+    {
+      "id": "github-1510599331",
+      "name": "jesky-agent-tools",
+      "descriptionZh": "仓库「jesky-agent-tools」公开介绍：MCP tools for agents: BSC token risk, pre-sign guard, rug autopsy, futures risk, zakat, faraid. x402 pay-per-call.",
+      "descriptionEn": "Public GitHub discovery candidate: MCP tools for agents: BSC token risk, pre-sign guard, rug autopsy, futures risk, zakat, faraid. x402 pay-per-call.",
+      "descriptionBasis": "github-repository-description",
+      "category": "developer",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://github.com/jesky1/jesky-agent-tools",
+      "website": "https://github.com/jesky1/jesky-agent-tools",
+      "socialX": "",
+      "contractAddress": "",
+      "firstSeen": "2026-12-24",
+      "lastActivityAt": "2026-12-24",
+      "date": "2026-12-24",
+      "tags": [
+        "GitHub",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "github"
+      ],
+      "origin": "github",
+      "recordIds": [
+        "github-1510599331"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "url": "https://github.com/jesky1/jesky-agent-tools"
         }
       ],
       "evidenceLevel": "repository-description",
@@ -1155,8 +1193,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-23",
-      "lastActivityAt": "2026-12-23",
-      "date": "2026-12-23",
+      "lastActivityAt": "2026-12-24",
+      "date": "2026-12-24",
       "tags": [
         "GitHub",
         "Candidate",
@@ -4944,8 +4982,8 @@
     {
       "id": "github-1501692696",
       "name": "quietmark",
-      "descriptionZh": "仓库「quietmark」公开介绍：Payment-backed reputation for ERC-8004 agents, settled on NEAR Intents confidential balances, verified on BNB Chain",
-      "descriptionEn": "Public GitHub discovery candidate: Payment-backed reputation for ERC-8004 agents, settled on NEAR Intents confidential balances, verified on BNB Chain",
+      "descriptionZh": "仓库「quietmark」公开介绍：Verified AI agent reputation backed by private NEAR Intents payments and BSC ERC-8004",
+      "descriptionEn": "Public GitHub discovery candidate: Verified AI agent reputation backed by private NEAR Intents payments and BSC ERC-8004",
       "descriptionBasis": "github-repository-description",
       "category": "developer",
       "chain": "BNB Chain",
@@ -6575,44 +6613,6 @@
       "featured": false
     },
     {
-      "id": "github-1498617542",
-      "name": "bnb-nym-stealth-rpc",
-      "descriptionZh": "仓库「bnb-nym-stealth-rpc」公开介绍：Read-only BNB Chain RPC agent routed through the Nym mixnet — fail-closed leak-check, honest routing evidence (MIXNET_ROUTING_EVIDENCED). BNB Chain Privacy Hackathon, Nym track.",
-      "descriptionEn": "Public GitHub discovery candidate: Read-only BNB Chain RPC agent routed through the Nym mixnet — fail-closed leak-check, honest routing evidence (MIXNET_ROUTING_EVIDENCED). BNB Chain Privacy Hackathon, Nym track.",
-      "descriptionBasis": "github-repository-description",
-      "category": "developer",
-      "chain": "BNB Chain",
-      "type": "candidate",
-      "source": "https://github.com/lumuti118/bnb-nym-stealth-rpc",
-      "website": "https://github.com/lumuti118/bnb-nym-stealth-rpc",
-      "socialX": "",
-      "contractAddress": "",
-      "firstSeen": "2026-12-16",
-      "lastActivityAt": "2026-12-16",
-      "date": "2026-12-16",
-      "tags": [
-        "GitHub",
-        "Candidate",
-        "Unverified"
-      ],
-      "origins": [
-        "github"
-      ],
-      "origin": "github",
-      "recordIds": [
-        "github-1498617542"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "url": "https://github.com/lumuti118/bnb-nym-stealth-rpc"
-        }
-      ],
-      "evidenceLevel": "repository-description",
-      "mintTypes": [],
-      "featured": false
-    },
-    {
       "id": "github-1452183235",
       "name": "agentpepe",
       "descriptionZh": "仓库「agentpepe」公开介绍：AGENTPEPE: meme NFT collection of 6,666 glossy 3D frog agents on BNB Chain. Mint through your Binance agent.",
@@ -7044,8 +7044,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-11",
-      "lastActivityAt": "2026-12-23",
-      "date": "2026-12-23",
+      "lastActivityAt": "2026-12-24",
+      "date": "2026-12-24",
       "tags": [
         "GitHub",
         "Candidate",
