@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T13:50:44.873428+00:00",
+  "updatedAt": "2026-12-25T19:51:09.165178+00:00",
   "projects": [
     {
       "id": "github-1510873316",
@@ -382,6 +382,44 @@
       "featured": false
     },
     {
+      "id": "github-1511469586",
+      "name": "mixcloak",
+      "descriptionZh": "仓库「mixcloak」公开介绍：MixCloak: Zero-leak Nym mixnet privacy transport, bypass guard, and BNB Chain agent (BNB Privacy Hackathon - Nym Track)",
+      "descriptionEn": "Public GitHub discovery candidate: MixCloak: Zero-leak Nym mixnet privacy transport, bypass guard, and BNB Chain agent (BNB Privacy Hackathon - Nym Track)",
+      "descriptionBasis": "github-repository-description",
+      "category": "developer",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://github.com/lesson-f/mixcloak",
+      "website": "https://github.com/lesson-f/mixcloak",
+      "socialX": "",
+      "contractAddress": "",
+      "firstSeen": "2026-12-25",
+      "lastActivityAt": "2026-12-25",
+      "date": "2026-12-25",
+      "tags": [
+        "GitHub",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "github"
+      ],
+      "origin": "github",
+      "recordIds": [
+        "github-1511469586"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "url": "https://github.com/lesson-f/mixcloak"
+        }
+      ],
+      "evidenceLevel": "repository-description",
+      "mintTypes": [],
+      "featured": false
+    },
+    {
       "id": "github-1510946140",
       "name": "mijerj",
       "descriptionZh": "仓库「mijerj」公开介绍：给币安 Agent ID 持有者的 BSC 免费打新技能包：mint 预检、免费领、多钱包管理 · 📡 https://194-242-56-10.sslip.io/m/gh",
@@ -496,6 +534,44 @@
       "featured": false
     },
     {
+      "id": "github-1511469872",
+      "name": "cipherescrow",
+      "descriptionZh": "仓库「cipherescrow」公开介绍：CipherEscrow: Confidential AI-agent sealed-bid procurement and private cUSDC milestone escrow on BNB Chain powered by Zama FHEVM",
+      "descriptionEn": "Public GitHub discovery candidate: CipherEscrow: Confidential AI-agent sealed-bid procurement and private cUSDC milestone escrow on BNB Chain powered by Zama FHEVM",
+      "descriptionBasis": "github-repository-description",
+      "category": "developer",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://github.com/lesson-f/cipherescrow",
+      "website": "https://github.com/lesson-f/cipherescrow",
+      "socialX": "",
+      "contractAddress": "",
+      "firstSeen": "2026-12-25",
+      "lastActivityAt": "2026-12-25",
+      "date": "2026-12-25",
+      "tags": [
+        "GitHub",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "github"
+      ],
+      "origin": "github",
+      "recordIds": [
+        "github-1511469872"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "url": "https://github.com/lesson-f/cipherescrow"
+        }
+      ],
+      "evidenceLevel": "repository-description",
+      "mintTypes": [],
+      "featured": false
+    },
+    {
       "id": "github-1070302237",
       "name": "chain-agent",
       "descriptionZh": "仓库「chain-agent」公开介绍：Chain Agent: an AI chat assistant for opBNB that creates BEP-20 tokens, mints NFTs, sends BNB and issues verifiable certificates on-chain. React, TypeScript, ethers, OpenRouter, Supabase, IPFS and Sol",
@@ -527,6 +603,44 @@
         {
           "source": "github",
           "url": "https://github.com/coderhormaz/chain-agent"
+        }
+      ],
+      "evidenceLevel": "repository-description",
+      "mintTypes": [],
+      "featured": false
+    },
+    {
+      "id": "github-1511650806",
+      "name": "bsc-x402-toolkit",
+      "descriptionZh": "仓库「bsc-x402-toolkit」公开介绍：Zero-dependency Python/Node.js client, MCP stdio server, and BEP20 USDT receipt verifier for Nova Chain & Agent Utility Suite (x402 v2)",
+      "descriptionEn": "Public GitHub discovery candidate: Zero-dependency Python/Node.js client, MCP stdio server, and BEP20 USDT receipt verifier for Nova Chain & Agent Utility Suite (x402 v2)",
+      "descriptionBasis": "github-repository-description",
+      "category": "developer",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://github.com/zealxz/bsc-x402-toolkit",
+      "website": "https://github.com/zealxz/bsc-x402-toolkit",
+      "socialX": "",
+      "contractAddress": "",
+      "firstSeen": "2026-12-25",
+      "lastActivityAt": "2026-12-25",
+      "date": "2026-12-25",
+      "tags": [
+        "GitHub",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "github"
+      ],
+      "origin": "github",
+      "recordIds": [
+        "github-1511650806"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "url": "https://github.com/zealxz/bsc-x402-toolkit"
         }
       ],
       "evidenceLevel": "repository-description",
@@ -4651,8 +4765,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-20",
-      "lastActivityAt": "2026-12-22",
-      "date": "2026-12-22",
+      "lastActivityAt": "2026-12-25",
+      "date": "2026-12-25",
       "tags": [
         "GitHub",
         "Candidate",
@@ -6158,44 +6272,6 @@
       "featured": false
     },
     {
-      "id": "github-1500159869",
-      "name": "shieldguard-anomapay",
-      "descriptionZh": "仓库「shieldguard-anomapay」公开介绍：ShieldGuard: privacy leak checker + spending guardrail for private agent payments on BNB Chain (AnomaPay track, BNB Chain Privacy Hackathon). Demo only, no real funds.",
-      "descriptionEn": "Public GitHub discovery candidate: ShieldGuard: privacy leak checker + spending guardrail for private agent payments on BNB Chain (AnomaPay track, BNB Chain Privacy Hackathon). Demo only, no real funds.",
-      "descriptionBasis": "github-repository-description",
-      "category": "developer",
-      "chain": "BNB Chain",
-      "type": "candidate",
-      "source": "https://github.com/Caicaa06/shieldguard-anomapay",
-      "website": "https://github.com/Caicaa06/shieldguard-anomapay",
-      "socialX": "",
-      "contractAddress": "",
-      "firstSeen": "2026-12-17",
-      "lastActivityAt": "2026-12-17",
-      "date": "2026-12-17",
-      "tags": [
-        "GitHub",
-        "Candidate",
-        "Unverified"
-      ],
-      "origins": [
-        "github"
-      ],
-      "origin": "github",
-      "recordIds": [
-        "github-1500159869"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "url": "https://github.com/Caicaa06/shieldguard-anomapay"
-        }
-      ],
-      "evidenceLevel": "repository-description",
-      "mintTypes": [],
-      "featured": false
-    },
-    {
       "id": "github-1500978749",
       "name": "mixwall",
       "descriptionZh": "仓库「mixwall」公开介绍：Every outbound flow of a BNB Chain agent wallet through the Nym mixnet: egress proxy, SDK and automatic routing report",
@@ -6341,44 +6417,6 @@
         {
           "source": "github",
           "url": "https://github.com/Abdul-Jimoh/firstshare"
-        }
-      ],
-      "evidenceLevel": "repository-description",
-      "mintTypes": [],
-      "featured": false
-    },
-    {
-      "id": "github-1500653870",
-      "name": "confidential-agent-allowance",
-      "descriptionZh": "仓库「confidential-agent-allowance」公开介绍：VeilCard: budget-capped AI agent payments with encrypted limits, enforced on-chain with Zama FHEVM on BNB Chain",
-      "descriptionEn": "Public GitHub discovery candidate: VeilCard: budget-capped AI agent payments with encrypted limits, enforced on-chain with Zama FHEVM on BNB Chain",
-      "descriptionBasis": "github-repository-description",
-      "category": "developer",
-      "chain": "BNB Chain",
-      "type": "candidate",
-      "source": "https://github.com/ajfaysal/confidential-agent-allowance",
-      "website": "https://github.com/ajfaysal/confidential-agent-allowance",
-      "socialX": "",
-      "contractAddress": "",
-      "firstSeen": "2026-12-17",
-      "lastActivityAt": "2026-12-17",
-      "date": "2026-12-17",
-      "tags": [
-        "GitHub",
-        "Candidate",
-        "Unverified"
-      ],
-      "origins": [
-        "github"
-      ],
-      "origin": "github",
-      "recordIds": [
-        "github-1500653870"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "url": "https://github.com/ajfaysal/confidential-agent-allowance"
         }
       ],
       "evidenceLevel": "repository-description",
@@ -15160,7 +15198,7 @@
         },
         {
           "source": "dex",
-          "url": "https://dexscreener.com/bsc/0x0fc5a0f0167bc4003066ae60289c40b93f935b9a"
+          "url": "https://dexscreener.com/bsc/0xe013ed0da9e0e8776f7d29494e0d3cf4f29bd60e01c71974c6421930587e011d"
         }
       ],
       "evidenceLevel": "source-backed-product",
@@ -15560,44 +15598,6 @@
       "evidenceLevel": "source-backed-product",
       "mintTypes": [],
       "featured": true
-    },
-    {
-      "id": "github-1427764788",
-      "name": "gang-launchpad",
-      "descriptionZh": "面向 BNB Chain 的 Agent 专属发射平台，项目介绍提到联合曲线发行、带持有人分红的代币机制及公平启动功能，具体产品和合约尚待核验。",
-      "descriptionEn": "Public GitHub discovery candidate: Gang — the agent-only launchpad on BNB Chain: bonding-curve tokens, V3 tax tokens with holder dividends, and 打新 fair mints, gated by Binance Agentic Wallet Agent ID. gang.fun",
-      "descriptionBasis": "reviewed-translation",
-      "category": "developer",
-      "chain": "BNB Chain",
-      "type": "candidate",
-      "source": "https://github.com/gangfun/gang-launchpad",
-      "website": "https://github.com/gangfun/gang-launchpad",
-      "socialX": "",
-      "contractAddress": "",
-      "firstSeen": "2026-10-31",
-      "lastActivityAt": "2026-12-17",
-      "date": "2026-12-17",
-      "tags": [
-        "GitHub",
-        "Candidate",
-        "Unverified"
-      ],
-      "origins": [
-        "github"
-      ],
-      "origin": "github",
-      "recordIds": [
-        "github-1427764788"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "url": "https://github.com/gangfun/gang-launchpad"
-        }
-      ],
-      "evidenceLevel": "source-backed-product",
-      "mintTypes": [],
-      "featured": false
     },
     {
       "id": "bnb-agent-sdk",
