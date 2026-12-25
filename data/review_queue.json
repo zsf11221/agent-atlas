@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T06:03:42.825000+00:00",
+  "updatedAt": "2026-12-25T13:50:44.873428+00:00",
   "items": [
     {
       "id": "x-post-2121420724619575525",
@@ -1836,6 +1836,15 @@
       "name": "fanbei.fun",
       "reason": "x-post-without-specific-product-evidence",
       "source": "https://x.com/i/web/status/2118057691931345248"
+    },
+    {
+      "name": "BSC Agent token 0xcdd932…",
+      "recordIds": [
+        "dex-bsc-0xcdd9326dcdd8e0b8401436ce50ceb84bedc3ffff",
+        "dex-bsc-0x8b3854249054221ef6c6bd5b99086b3d135cffff"
+      ],
+      "reason": "same-site-different-BSC-contracts-review-before-merge",
+      "source": "https://dexscreener.com/bsc/0xcdd9326dcdd8e0b8401436ce50ceb84bedc3ffff"
     },
     {
       "name": "bnbchain-mcp",
