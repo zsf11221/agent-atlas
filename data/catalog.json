@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T13:08:10.639088+00:00",
+  "updatedAt": "2026-12-26T18:06:12.327194+00:00",
   "projects": [
     {
       "id": "github-1512179670",
@@ -167,8 +167,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-26",
-      "lastActivityAt": "2026-12-25",
-      "date": "2026-12-25",
+      "lastActivityAt": "2026-12-26",
+      "date": "2026-12-26",
       "tags": [
         "GitHub",
         "Candidate",
@@ -223,6 +223,44 @@
         {
           "source": "github",
           "url": "https://github.com/Aqta-ai/paybound"
+        }
+      ],
+      "evidenceLevel": "repository-description",
+      "mintTypes": [],
+      "featured": false
+    },
+    {
+      "id": "github-1512752034",
+      "name": "mutetill",
+      "descriptionZh": "仓库「mutetill」公开介绍：Private payment requests for AI agents, on AnomaPay (BNB Chain Privacy Hackathon)",
+      "descriptionEn": "Public GitHub discovery candidate: Private payment requests for AI agents, on AnomaPay (BNB Chain Privacy Hackathon)",
+      "descriptionBasis": "github-repository-description",
+      "category": "developer",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://github.com/elationbylament/mutetill",
+      "website": "https://github.com/elationbylament/mutetill",
+      "socialX": "",
+      "contractAddress": "",
+      "firstSeen": "2026-12-26",
+      "lastActivityAt": "2026-12-26",
+      "date": "2026-12-26",
+      "tags": [
+        "GitHub",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "github"
+      ],
+      "origin": "github",
+      "recordIds": [
+        "github-1512752034"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "url": "https://github.com/elationbylament/mutetill"
         }
       ],
       "evidenceLevel": "repository-description",
@@ -375,6 +413,44 @@
         {
           "source": "github",
           "url": "https://github.com/chenyiheng162-byte/burrow-bnb"
+        }
+      ],
+      "evidenceLevel": "repository-description",
+      "mintTypes": [],
+      "featured": false
+    },
+    {
+      "id": "github-1512693561",
+      "name": "bnb-nym-agent-proxy",
+      "descriptionZh": "仓库「bnb-nym-agent-proxy」公开介绍：Local proxy that sends BNB Chain RPC traffic through the Nym mixnet or not at all, with an onchain spending vault for AI agents",
+      "descriptionEn": "Public GitHub discovery candidate: Local proxy that sends BNB Chain RPC traffic through the Nym mixnet or not at all, with an onchain spending vault for AI agents",
+      "descriptionBasis": "github-repository-description",
+      "category": "developer",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://github.com/chuyyakamil/bnb-nym-agent-proxy",
+      "website": "https://github.com/chuyyakamil/bnb-nym-agent-proxy",
+      "socialX": "",
+      "contractAddress": "",
+      "firstSeen": "2026-12-26",
+      "lastActivityAt": "2026-12-26",
+      "date": "2026-12-26",
+      "tags": [
+        "GitHub",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "github"
+      ],
+      "origin": "github",
+      "recordIds": [
+        "github-1512693561"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "url": "https://github.com/chuyyakamil/bnb-nym-agent-proxy"
         }
       ],
       "evidenceLevel": "repository-description",
@@ -3055,8 +3131,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-23",
-      "lastActivityAt": "2026-12-25",
-      "date": "2026-12-25",
+      "lastActivityAt": "2026-12-26",
+      "date": "2026-12-26",
       "tags": [
         "GitHub",
         "Candidate",
@@ -3397,8 +3473,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-23",
-      "lastActivityAt": "2026-12-23",
-      "date": "2026-12-23",
+      "lastActivityAt": "2026-12-26",
+      "date": "2026-12-26",
       "tags": [
         "GitHub",
         "Candidate",
@@ -4537,8 +4613,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-22",
-      "lastActivityAt": "2026-12-21",
-      "date": "2026-12-21",
+      "lastActivityAt": "2026-12-26",
+      "date": "2026-12-26",
       "tags": [
         "GitHub",
         "Candidate",
@@ -5791,8 +5867,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-20",
-      "lastActivityAt": "2026-12-22",
-      "date": "2026-12-22",
+      "lastActivityAt": "2026-12-26",
+      "date": "2026-12-26",
       "tags": [
         "GitHub",
         "Candidate",
@@ -6652,44 +6728,6 @@
       "featured": false
     },
     {
-      "id": "github-1500943745",
-      "name": "anomapay-agent-desk",
-      "descriptionZh": "仓库「anomapay-agent-desk」公开介绍：AnomaPay Agent Desk: private settlement desk for AI agents (BNB Privacy Hackathon, AnomaPay track)",
-      "descriptionEn": "Public GitHub discovery candidate: AnomaPay Agent Desk: private settlement desk for AI agents (BNB Privacy Hackathon, AnomaPay track)",
-      "descriptionBasis": "github-repository-description",
-      "category": "developer",
-      "chain": "BNB Chain",
-      "type": "candidate",
-      "source": "https://github.com/mumuAP/anomapay-agent-desk",
-      "website": "https://github.com/mumuAP/anomapay-agent-desk",
-      "socialX": "",
-      "contractAddress": "",
-      "firstSeen": "2026-12-17",
-      "lastActivityAt": "2026-12-18",
-      "date": "2026-12-18",
-      "tags": [
-        "GitHub",
-        "Candidate",
-        "Unverified"
-      ],
-      "origins": [
-        "github"
-      ],
-      "origin": "github",
-      "recordIds": [
-        "github-1500943745"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "url": "https://github.com/mumuAP/anomapay-agent-desk"
-        }
-      ],
-      "evidenceLevel": "repository-description",
-      "mintTypes": [],
-      "featured": false
-    },
-    {
       "id": "dex-bsc-0x2be34417b6eda86a1dd6e596939dbfc5fc297777",
       "name": "Agentic Coin",
       "descriptionZh": "在 BSC 的 DEX 资料中发现「Agentic Coin」代币线索；代币信息本身不能证明存在可运行的 Agent 产品。",
@@ -7024,44 +7062,6 @@
         {
           "source": "github",
           "url": "https://github.com/mahofmahof/cloak-vault"
-        }
-      ],
-      "evidenceLevel": "repository-description",
-      "mintTypes": [],
-      "featured": false
-    },
-    {
-      "id": "github-1452183235",
-      "name": "agentpepe",
-      "descriptionZh": "仓库「agentpepe」公开介绍：AGENTPEPE: meme NFT collection of 6,666 glossy 3D frog agents on BNB Chain. Mint through your Binance agent.",
-      "descriptionEn": "Public GitHub discovery candidate: AGENTPEPE: meme NFT collection of 6,666 glossy 3D frog agents on BNB Chain. Mint through your Binance agent.",
-      "descriptionBasis": "github-repository-description",
-      "category": "developer",
-      "chain": "BNB Chain",
-      "type": "candidate",
-      "source": "https://github.com/yusufsafary/agentpepe",
-      "website": "https://github.com/yusufsafary/agentpepe",
-      "socialX": "",
-      "contractAddress": "",
-      "firstSeen": "2026-12-16",
-      "lastActivityAt": "2026-12-18",
-      "date": "2026-12-18",
-      "tags": [
-        "GitHub",
-        "Candidate",
-        "Unverified"
-      ],
-      "origins": [
-        "github"
-      ],
-      "origin": "github",
-      "recordIds": [
-        "github-1452183235"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "url": "https://github.com/yusufsafary/agentpepe"
         }
       ],
       "evidenceLevel": "repository-description",
@@ -15198,7 +15198,7 @@
         },
         {
           "source": "dex",
-          "url": "https://dexscreener.com/bsc/0x5177ff8870af5475d235f26d094aafd503eb73d7b201175d83199471aff38acf"
+          "url": "https://dexscreener.com/bsc/0xe013ed0da9e0e8776f7d29494e0d3cf4f29bd60e01c71974c6421930587e011d"
         }
       ],
       "evidenceLevel": "source-backed-product",
