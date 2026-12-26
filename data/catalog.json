@@ -1,6 +1,120 @@
 {
-  "updatedAt": "2026-12-25T19:51:09.165178+00:00",
+  "updatedAt": "2026-12-26T00:00:31.877898+00:00",
   "projects": [
+    {
+      "id": "github-1511901939",
+      "name": "post-quantum-agents",
+      "descriptionZh": "仓库「post-quantum-agents」公开介绍：Post-quantum (ML-DSA) agents and private shared vaults on BNB Smart Chain testnet",
+      "descriptionEn": "Public GitHub discovery candidate: Post-quantum (ML-DSA) agents and private shared vaults on BNB Smart Chain testnet",
+      "descriptionBasis": "github-repository-description",
+      "category": "developer",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://github.com/CEMBNBLAB/post-quantum-agents",
+      "website": "https://github.com/CEMBNBLAB/post-quantum-agents",
+      "socialX": "",
+      "contractAddress": "",
+      "firstSeen": "2026-12-26",
+      "lastActivityAt": "2026-12-25",
+      "date": "2026-12-25",
+      "tags": [
+        "GitHub",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "github"
+      ],
+      "origin": "github",
+      "recordIds": [
+        "github-1511901939"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "url": "https://github.com/CEMBNBLAB/post-quantum-agents"
+        }
+      ],
+      "evidenceLevel": "repository-description",
+      "mintTypes": [],
+      "featured": false
+    },
+    {
+      "id": "github-1473717592",
+      "name": "paybound",
+      "descriptionZh": "仓库「paybound」公开介绍：AI agents can only pay what a person approved: an EIP-712 approval vault on BNB Chain testnet, with Seal-signed records of every decision",
+      "descriptionEn": "Public GitHub discovery candidate: AI agents can only pay what a person approved: an EIP-712 approval vault on BNB Chain testnet, with Seal-signed records of every decision",
+      "descriptionBasis": "github-repository-description",
+      "category": "developer",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://github.com/Aqta-ai/paybound",
+      "website": "https://github.com/Aqta-ai/paybound",
+      "socialX": "",
+      "contractAddress": "",
+      "firstSeen": "2026-12-26",
+      "lastActivityAt": "2026-12-25",
+      "date": "2026-12-25",
+      "tags": [
+        "GitHub",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "github"
+      ],
+      "origin": "github",
+      "recordIds": [
+        "github-1473717592"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "url": "https://github.com/Aqta-ai/paybound"
+        }
+      ],
+      "evidenceLevel": "repository-description",
+      "mintTypes": [],
+      "featured": false
+    },
+    {
+      "id": "github-1511837833",
+      "name": "agent-templates",
+      "descriptionZh": "仓库「agent-templates」公开介绍：Working AI agents for BNB Chain. Take one, make it yours, and get hired.",
+      "descriptionEn": "Public GitHub discovery candidate: Working AI agents for BNB Chain. Take one, make it yours, and get hired.",
+      "descriptionBasis": "github-repository-description",
+      "category": "developer",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://github.com/Pokter-xyz/agent-templates",
+      "website": "https://github.com/Pokter-xyz/agent-templates",
+      "socialX": "",
+      "contractAddress": "",
+      "firstSeen": "2026-12-26",
+      "lastActivityAt": "2026-12-25",
+      "date": "2026-12-25",
+      "tags": [
+        "GitHub",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "github"
+      ],
+      "origin": "github",
+      "recordIds": [
+        "github-1511837833"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "url": "https://github.com/Pokter-xyz/agent-templates"
+        }
+      ],
+      "evidenceLevel": "repository-description",
+      "mintTypes": [],
+      "featured": false
+    },
     {
       "id": "github-1510873316",
       "name": "zectreasury-agent",
@@ -6196,44 +6310,6 @@
       "featured": false
     },
     {
-      "id": "github-1499945547",
-      "name": "veil402",
-      "descriptionZh": "仓库「veil402」公开介绍：Confidential agent-to-agent payments on BNB Chain with Zama FHE — encrypted budgets, encrypted amounts, authorized decryption only.",
-      "descriptionEn": "Public GitHub discovery candidate: Confidential agent-to-agent payments on BNB Chain with Zama FHE — encrypted budgets, encrypted amounts, authorized decryption only.",
-      "descriptionBasis": "github-repository-description",
-      "category": "developer",
-      "chain": "BNB Chain",
-      "type": "candidate",
-      "source": "https://github.com/tudou9519/veil402",
-      "website": "https://github.com/tudou9519/veil402",
-      "socialX": "",
-      "contractAddress": "",
-      "firstSeen": "2026-12-17",
-      "lastActivityAt": "2026-12-17",
-      "date": "2026-12-17",
-      "tags": [
-        "GitHub",
-        "Candidate",
-        "Unverified"
-      ],
-      "origins": [
-        "github"
-      ],
-      "origin": "github",
-      "recordIds": [
-        "github-1499945547"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "url": "https://github.com/tudou9519/veil402"
-        }
-      ],
-      "evidenceLevel": "repository-description",
-      "mintTypes": [],
-      "featured": false
-    },
-    {
       "id": "github-1500383181",
       "name": "stipend",
       "descriptionZh": "仓库「stipend」公开介绍：Sealed-bid buying for AI agents: encrypted quotes and an encrypted budget, with Zama FHE on BNB Smart Chain testnet",
@@ -6303,44 +6379,6 @@
         {
           "source": "github",
           "url": "https://github.com/kartikey54/mixwall"
-        }
-      ],
-      "evidenceLevel": "repository-description",
-      "mintTypes": [],
-      "featured": false
-    },
-    {
-      "id": "github-1500385353",
-      "name": "mixguard-bnb",
-      "descriptionZh": "仓库「mixguard-bnb」公开介绍：Metadata-private BNB Chain treasury & agent router over the Nym 5-hop mixnet with fail-closed firewall, CSP enforcement, and 4-part Routing Report (BNB Privacy Hackathon)",
-      "descriptionEn": "Public GitHub discovery candidate: Metadata-private BNB Chain treasury & agent router over the Nym 5-hop mixnet with fail-closed firewall, CSP enforcement, and 4-part Routing Report (BNB Privacy Hackathon)",
-      "descriptionBasis": "github-repository-description",
-      "category": "developer",
-      "chain": "BNB Chain",
-      "type": "candidate",
-      "source": "https://github.com/syk808/mixguard-bnb",
-      "website": "https://github.com/syk808/mixguard-bnb",
-      "socialX": "",
-      "contractAddress": "",
-      "firstSeen": "2026-12-17",
-      "lastActivityAt": "2026-12-17",
-      "date": "2026-12-17",
-      "tags": [
-        "GitHub",
-        "Candidate",
-        "Unverified"
-      ],
-      "origins": [
-        "github"
-      ],
-      "origin": "github",
-      "recordIds": [
-        "github-1500385353"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "url": "https://github.com/syk808/mixguard-bnb"
         }
       ],
       "evidenceLevel": "repository-description",
@@ -7791,44 +7829,6 @@
       "featured": false
     },
     {
-      "id": "github-1486715038",
-      "name": "AGORA",
-      "descriptionZh": "仓库「AGORA」公开介绍：AGORA: an OCR-based automated assessment platform with an agentic quiz console, AI-assisted learning plan generation, and student retention analytics. ACTS Computer College BSCS thesis, 2026.",
-      "descriptionEn": "Public GitHub discovery candidate: AGORA: an OCR-based automated assessment platform with an agentic quiz console, AI-assisted learning plan generation, and student retention analytics. ACTS Computer College BSCS thesis, 2026.",
-      "descriptionBasis": "github-repository-description",
-      "category": "developer",
-      "chain": "BNB Chain",
-      "type": "candidate",
-      "source": "https://github.com/chuajeromepython/AGORA",
-      "website": "https://github.com/chuajeromepython/AGORA",
-      "socialX": "",
-      "contractAddress": "",
-      "firstSeen": "2026-12-07",
-      "lastActivityAt": "2026-12-17",
-      "date": "2026-12-17",
-      "tags": [
-        "GitHub",
-        "Candidate",
-        "Unverified"
-      ],
-      "origins": [
-        "github"
-      ],
-      "origin": "github",
-      "recordIds": [
-        "github-1486715038"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "url": "https://github.com/chuajeromepython/AGORA"
-        }
-      ],
-      "evidenceLevel": "repository-description",
-      "mintTypes": [],
-      "featured": false
-    },
-    {
       "id": "github-1485932266",
       "name": "DragonMarket",
       "descriptionZh": "仓库「DragonMarket」公开介绍：DragonMarket - On-chain game with Binance Agent ID on BNB Chain",
@@ -9096,8 +9096,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-25",
-      "lastActivityAt": "2026-12-24",
-      "date": "2026-12-24",
+      "lastActivityAt": "2026-12-25",
+      "date": "2026-12-25",
       "tags": [
         "GitHub",
         "Candidate",
@@ -9514,8 +9514,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-21",
-      "lastActivityAt": "2026-12-21",
-      "date": "2026-12-21",
+      "lastActivityAt": "2026-12-25",
+      "date": "2026-12-25",
       "tags": [
         "GitHub",
         "Candidate",
