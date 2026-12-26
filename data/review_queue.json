@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T05:56:02.169368+00:00",
+  "updatedAt": "2026-12-26T13:08:10.639088+00:00",
   "items": [
     {
       "id": "x-post-2121420724619575525",
@@ -1863,6 +1863,15 @@
         "github-1505341110"
       ],
       "source": "https://github.com/newgodev/veilpay"
+    },
+    {
+      "name": "veildesk",
+      "reason": "same-name-different-identity-review",
+      "recordIds": [
+        "github-1504228708",
+        "github-1512290133"
+      ],
+      "source": "https://github.com/Schw11n/veildesk"
     },
     {
       "name": "shadowpay-ai-fhe",
