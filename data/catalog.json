@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T16:12:55.515615+00:00",
+  "updatedAt": "2026-12-27T20:41:22.746520+00:00",
   "projects": [
     {
       "id": "github-1513259753",
@@ -230,6 +230,44 @@
       "featured": false
     },
     {
+      "id": "github-1514085336",
+      "name": "ritualpay",
+      "descriptionZh": "仓库「ritualpay」公开介绍：Confidential AI-agent payroll on BSC testnet with Zama FHE (ERC-7984 cUSDCMock) — BNB Privacy Hackathon",
+      "descriptionEn": "Public GitHub discovery candidate: Confidential AI-agent payroll on BSC testnet with Zama FHE (ERC-7984 cUSDCMock) — BNB Privacy Hackathon",
+      "descriptionBasis": "github-repository-description",
+      "category": "developer",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://github.com/Vanialla22/ritualpay",
+      "website": "https://github.com/Vanialla22/ritualpay",
+      "socialX": "",
+      "contractAddress": "",
+      "firstSeen": "2026-12-27",
+      "lastActivityAt": "2026-12-27",
+      "date": "2026-12-27",
+      "tags": [
+        "GitHub",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "github"
+      ],
+      "origin": "github",
+      "recordIds": [
+        "github-1514085336"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "url": "https://github.com/Vanialla22/ritualpay"
+        }
+      ],
+      "evidenceLevel": "repository-description",
+      "mintTypes": [],
+      "featured": false
+    },
+    {
       "id": "github-1513703898",
       "name": "quietdesk-near-intents",
       "descriptionZh": "仓库「quietdesk-near-intents」公开介绍：Confidential Intent Firewall & 1Click Payload Workbench for AI Agents on NEAR Intents (BNB Privacy Hackathon).",
@@ -299,6 +337,82 @@
         {
           "source": "github",
           "url": "https://github.com/Goatleaf12/orbit-scout"
+        }
+      ],
+      "evidenceLevel": "repository-description",
+      "mintTypes": [],
+      "featured": false
+    },
+    {
+      "id": "github-1514096753",
+      "name": "nyxshield-bnb-nym",
+      "descriptionZh": "仓库「nyxshield-bnb-nym」公开介绍：Fail-closed 3-hop Nym Mixnet privacy gateway, 7-tool MCP server & SARIF 2.1.0 metadata-leak auditor for BNB Chain agents and wallets (BNB Privacy Hackathon - Nym Track)",
+      "descriptionEn": "Public GitHub discovery candidate: Fail-closed 3-hop Nym Mixnet privacy gateway, 7-tool MCP server & SARIF 2.1.0 metadata-leak auditor for BNB Chain agents and wallets (BNB Privacy Hackathon - Nym Track)",
+      "descriptionBasis": "github-repository-description",
+      "category": "developer",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://github.com/nubabanu/nyxshield-bnb-nym",
+      "website": "https://github.com/nubabanu/nyxshield-bnb-nym",
+      "socialX": "",
+      "contractAddress": "",
+      "firstSeen": "2026-12-27",
+      "lastActivityAt": "2026-12-27",
+      "date": "2026-12-27",
+      "tags": [
+        "GitHub",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "github"
+      ],
+      "origin": "github",
+      "recordIds": [
+        "github-1514096753"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "url": "https://github.com/nubabanu/nyxshield-bnb-nym"
+        }
+      ],
+      "evidenceLevel": "repository-description",
+      "mintTypes": [],
+      "featured": false
+    },
+    {
+      "id": "github-1514097257",
+      "name": "nyxshield-bnb-nym",
+      "descriptionZh": "仓库「nyxshield-bnb-nym」公开介绍：Fail-closed 3-hop Nym Mixnet privacy gateway, 7-tool MCP server & SARIF 2.1.0 metadata-leak auditor for BNB Chain agents and wallets (BNB Privacy Hackathon - Nym Track)",
+      "descriptionEn": "Public GitHub discovery candidate: Fail-closed 3-hop Nym Mixnet privacy gateway, 7-tool MCP server & SARIF 2.1.0 metadata-leak auditor for BNB Chain agents and wallets (BNB Privacy Hackathon - Nym Track)",
+      "descriptionBasis": "github-repository-description",
+      "category": "developer",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://github.com/zuhalsicim/nyxshield-bnb-nym",
+      "website": "https://github.com/zuhalsicim/nyxshield-bnb-nym",
+      "socialX": "",
+      "contractAddress": "",
+      "firstSeen": "2026-12-27",
+      "lastActivityAt": "2026-12-27",
+      "date": "2026-12-27",
+      "tags": [
+        "GitHub",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "github"
+      ],
+      "origin": "github",
+      "recordIds": [
+        "github-1514097257"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "url": "https://github.com/zuhalsicim/nyxshield-bnb-nym"
         }
       ],
       "evidenceLevel": "repository-description",
@@ -1231,8 +1345,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-26",
-      "lastActivityAt": "2026-12-26",
-      "date": "2026-12-26",
+      "lastActivityAt": "2026-12-27",
+      "date": "2026-12-27",
       "tags": [
         "GitHub",
         "Candidate",
@@ -3587,8 +3701,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-23",
-      "lastActivityAt": "2026-12-23",
-      "date": "2026-12-23",
+      "lastActivityAt": "2026-12-27",
+      "date": "2026-12-27",
       "tags": [
         "GitHub",
         "Candidate",
@@ -3967,8 +4081,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-23",
-      "lastActivityAt": "2026-12-23",
-      "date": "2026-12-23",
+      "lastActivityAt": "2026-12-27",
+      "date": "2026-12-27",
       "tags": [
         "GitHub",
         "Candidate",
@@ -6120,44 +6234,6 @@
       "featured": false
     },
     {
-      "id": "github-1259701758",
-      "name": "NoNamedBot",
-      "descriptionZh": "仓库「NoNamedBot」公开介绍：Autonomous BSC momentum trading agent — regime-aware strategy, CMC market data, strict risk guardrails, self-custody execution via TWAK.",
-      "descriptionEn": "Public GitHub discovery candidate: Autonomous BSC momentum trading agent — regime-aware strategy, CMC market data, strict risk guardrails, self-custody execution via TWAK.",
-      "descriptionBasis": "github-repository-description",
-      "category": "developer",
-      "chain": "BNB Chain",
-      "type": "candidate",
-      "source": "https://github.com/AlejoReyna/NoNamedBot",
-      "website": "https://github.com/AlejoReyna/NoNamedBot",
-      "socialX": "",
-      "contractAddress": "",
-      "firstSeen": "2026-12-20",
-      "lastActivityAt": "2026-12-20",
-      "date": "2026-12-20",
-      "tags": [
-        "GitHub",
-        "Candidate",
-        "Unverified"
-      ],
-      "origins": [
-        "github"
-      ],
-      "origin": "github",
-      "recordIds": [
-        "github-1259701758"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "url": "https://github.com/AlejoReyna/NoNamedBot"
-        }
-      ],
-      "evidenceLevel": "repository-description",
-      "mintTypes": [],
-      "featured": false
-    },
-    {
       "id": "github-1504217128",
       "name": "Kerb",
       "descriptionZh": "仓库「Kerb」公开介绍：Blind FHE policy firewall for AI agents on BNB Smart Chain (Zama FHEVM, ERC-7984, RIP-7212 Passkey, SaltedVendorGate, kerb-mcp).",
@@ -6379,44 +6455,6 @@
         {
           "source": "github",
           "url": "https://github.com/Rowlandpayz95/rowpadi-confidential-pocket"
-        }
-      ],
-      "evidenceLevel": "repository-description",
-      "mintTypes": [],
-      "featured": false
-    },
-    {
-      "id": "github-1503609975",
-      "name": "nullcap",
-      "descriptionZh": "仓库「nullcap」公开介绍：Confidential AI Agent Spending Vault (Zama FHEVM ERC-7984), Nym 5-Hop Mixnet RPC Shield, Official AnomaPay ARM Studio & 16-Vector EIP-7702 Anti-Drain Firewall on BNB Chain",
-      "descriptionEn": "Public GitHub discovery candidate: Confidential AI Agent Spending Vault (Zama FHEVM ERC-7984), Nym 5-Hop Mixnet RPC Shield, Official AnomaPay ARM Studio & 16-Vector EIP-7702 Anti-Drain Firewall on BNB Chain",
-      "descriptionBasis": "github-repository-description",
-      "category": "developer",
-      "chain": "BNB Chain",
-      "type": "candidate",
-      "source": "https://github.com/oxbfnohom/nullcap",
-      "website": "https://github.com/oxbfnohom/nullcap",
-      "socialX": "",
-      "contractAddress": "",
-      "firstSeen": "2026-12-19",
-      "lastActivityAt": "2026-12-20",
-      "date": "2026-12-20",
-      "tags": [
-        "GitHub",
-        "Candidate",
-        "Unverified"
-      ],
-      "origins": [
-        "github"
-      ],
-      "origin": "github",
-      "recordIds": [
-        "github-1503609975"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "url": "https://github.com/oxbfnohom/nullcap"
         }
       ],
       "evidenceLevel": "repository-description",
@@ -6683,44 +6721,6 @@
         {
           "source": "github",
           "url": "https://github.com/moneymind-agent/agentpurse"
-        }
-      ],
-      "evidenceLevel": "repository-description",
-      "mintTypes": [],
-      "featured": false
-    },
-    {
-      "id": "github-1501264916",
-      "name": "agentlaunch-guard",
-      "descriptionZh": "仓库「agentlaunch-guard」公开介绍：Pre-trade BSC provenance, bonding-curve whale risk & sanctions guard for Fetch.ai Agent Launch (@fetchai/agent-launch-sdk & uAgents)",
-      "descriptionEn": "Public GitHub discovery candidate: Pre-trade BSC provenance, bonding-curve whale risk & sanctions guard for Fetch.ai Agent Launch (@fetchai/agent-launch-sdk & uAgents)",
-      "descriptionBasis": "github-repository-description",
-      "category": "developer",
-      "chain": "BNB Chain",
-      "type": "candidate",
-      "source": "https://github.com/Stayfinmatch/agentlaunch-guard",
-      "website": "https://github.com/Stayfinmatch/agentlaunch-guard",
-      "socialX": "",
-      "contractAddress": "",
-      "firstSeen": "2026-12-18",
-      "lastActivityAt": "2026-12-20",
-      "date": "2026-12-20",
-      "tags": [
-        "GitHub",
-        "Candidate",
-        "Unverified"
-      ],
-      "origins": [
-        "github"
-      ],
-      "origin": "github",
-      "recordIds": [
-        "github-1501264916"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "url": "https://github.com/Stayfinmatch/agentlaunch-guard"
         }
       ],
       "evidenceLevel": "repository-description",
@@ -9590,8 +9590,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-20",
-      "lastActivityAt": "2026-12-22",
-      "date": "2026-12-22",
+      "lastActivityAt": "2026-12-27",
+      "date": "2026-12-27",
       "tags": [
         "GitHub",
         "Candidate",
@@ -15837,6 +15837,6 @@
   },
   "candidateRecords": 460,
   "mergedGroups": 404,
-  "reviewCount": 328,
+  "reviewCount": 329,
   "methodology": "Conservative BSC-only identity merge on project-specific HTTPS site, exact GitHub repo or exact BSC contract; conflicting tokens and same-name cases stay separate. Source summaries are not audits or verification."
 }

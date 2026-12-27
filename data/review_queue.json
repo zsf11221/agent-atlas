@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T16:12:55.515615+00:00",
+  "updatedAt": "2026-12-27T20:41:22.746520+00:00",
   "items": [
     {
       "id": "x-post-2121420724619575525",
@@ -1872,6 +1872,15 @@
         "github-1510270411"
       ],
       "source": "https://github.com/Shah-Limon/shadeintent-near-bsc"
+    },
+    {
+      "name": "nyxshield-bnb-nym",
+      "reason": "same-name-different-identity-review",
+      "recordIds": [
+        "github-1514096753",
+        "github-1514097257"
+      ],
+      "source": "https://github.com/nubabanu/nyxshield-bnb-nym"
     },
     {
       "name": "Agentic Mind Virus",
