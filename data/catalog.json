@@ -1,6 +1,82 @@
 {
-  "updatedAt": "2026-12-26T21:52:02.580729+00:00",
+  "updatedAt": "2026-12-27T01:31:11.794414+00:00",
   "projects": [
+    {
+      "id": "github-1513083383",
+      "name": "shieldleash",
+      "descriptionZh": "仓库「shieldleash」公开介绍：Private payments for AI agents, with human-set limits — a policy layer for AnomaPay shielded payments (BNB Chain Privacy Hackathon, AnomaPay track). Live: https://shieldleash.vercel.app",
+      "descriptionEn": "Public GitHub discovery candidate: Private payments for AI agents, with human-set limits — a policy layer for AnomaPay shielded payments (BNB Chain Privacy Hackathon, AnomaPay track). Live: https://shieldleash.vercel.app",
+      "descriptionBasis": "github-repository-description",
+      "category": "developer",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://github.com/robetz1487/shieldleash",
+      "website": "https://github.com/robetz1487/shieldleash",
+      "socialX": "",
+      "contractAddress": "",
+      "firstSeen": "2026-12-27",
+      "lastActivityAt": "2026-12-26",
+      "date": "2026-12-26",
+      "tags": [
+        "GitHub",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "github"
+      ],
+      "origin": "github",
+      "recordIds": [
+        "github-1513083383"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "url": "https://github.com/robetz1487/shieldleash"
+        }
+      ],
+      "evidenceLevel": "repository-description",
+      "mintTypes": [],
+      "featured": false
+    },
+    {
+      "id": "github-1513160313",
+      "name": "agent-wallet-gate",
+      "descriptionZh": "仓库「agent-wallet-gate」公开介绍：Read-only preflight gate for AI agent wallets: check an EVM/BSC contract call before an agent signs it. Never signs, never sends.",
+      "descriptionEn": "Public GitHub discovery candidate: Read-only preflight gate for AI agent wallets: check an EVM/BSC contract call before an agent signs it. Never signs, never sends.",
+      "descriptionBasis": "github-repository-description",
+      "category": "developer",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://github.com/wabqlpeng2/agent-wallet-gate",
+      "website": "https://github.com/wabqlpeng2/agent-wallet-gate",
+      "socialX": "",
+      "contractAddress": "",
+      "firstSeen": "2026-12-27",
+      "lastActivityAt": "2026-12-27",
+      "date": "2026-12-27",
+      "tags": [
+        "GitHub",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "github"
+      ],
+      "origin": "github",
+      "recordIds": [
+        "github-1513160313"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "url": "https://github.com/wabqlpeng2/agent-wallet-gate"
+        }
+      ],
+      "evidenceLevel": "repository-description",
+      "mintTypes": [],
+      "featured": false
+    },
     {
       "id": "github-1512179670",
       "name": "wlijjw",
@@ -205,8 +281,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-26",
-      "lastActivityAt": "2026-12-26",
-      "date": "2026-12-26",
+      "lastActivityAt": "2026-12-27",
+      "date": "2026-12-27",
       "tags": [
         "GitHub",
         "Candidate",
@@ -433,8 +509,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-26",
-      "lastActivityAt": "2026-12-26",
-      "date": "2026-12-26",
+      "lastActivityAt": "2026-12-27",
+      "date": "2026-12-27",
       "tags": [
         "GitHub",
         "Candidate",
@@ -3207,8 +3283,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-23",
-      "lastActivityAt": "2026-12-26",
-      "date": "2026-12-26",
+      "lastActivityAt": "2026-12-27",
+      "date": "2026-12-27",
       "tags": [
         "GitHub",
         "Candidate",
@@ -5968,44 +6044,6 @@
       "featured": false
     },
     {
-      "id": "github-1502922504",
-      "name": "wraith",
-      "descriptionZh": "仓库「wraith」公开介绍：Private balances for people and AI agents on BNB Chain. Encrypted amounts (Zama ERC-7984), post-quantum one-time accounts (ML-DSA-65), and agent budgets with a hidden daily limit.",
-      "descriptionEn": "Public GitHub discovery candidate: Private balances for people and AI agents on BNB Chain. Encrypted amounts (Zama ERC-7984), post-quantum one-time accounts (ML-DSA-65), and agent budgets with a hidden daily limit.",
-      "descriptionBasis": "github-repository-description",
-      "category": "developer",
-      "chain": "BNB Chain",
-      "type": "candidate",
-      "source": "https://github.com/brouiht-ui/wraith",
-      "website": "https://github.com/brouiht-ui/wraith",
-      "socialX": "",
-      "contractAddress": "",
-      "firstSeen": "2026-12-19",
-      "lastActivityAt": "2026-12-19",
-      "date": "2026-12-19",
-      "tags": [
-        "GitHub",
-        "Candidate",
-        "Unverified"
-      ],
-      "origins": [
-        "github"
-      ],
-      "origin": "github",
-      "recordIds": [
-        "github-1502922504"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "url": "https://github.com/brouiht-ui/wraith"
-        }
-      ],
-      "evidenceLevel": "repository-description",
-      "mintTypes": [],
-      "featured": false
-    },
-    {
       "id": "github-1502884808",
       "name": "veilport",
       "descriptionZh": "仓库「veilport」公开介绍：BNB Smart Chain testnet wallet and agent routed through the Nym mixnet, with fail-closed leak guard and reproducible routing report",
@@ -7179,44 +7217,6 @@
         }
       ],
       "evidenceLevel": "early-lead",
-      "mintTypes": [],
-      "featured": false
-    },
-    {
-      "id": "github-1493899719",
-      "name": "skverity-x402-compliance",
-      "descriptionZh": "仓库「skverity-x402-compliance」公开介绍：SKVerity v3.4.2 — Multi-Chain Stablecoin Wire-Preflight (TRON TRC-20 USDT, Ethereum L1, BNB Chain, Base), OFAC/KYB Gatekeeper, ERC-8004 (#1234430) & x402 v2 OpenAPI/Bazaar Schemas + Node/Python Agent ",
-      "descriptionEn": "Public GitHub discovery candidate: SKVerity v3.4.2 — Multi-Chain Stablecoin Wire-Preflight (TRON TRC-20 USDT, Ethereum L1, BNB Chain, Base), OFAC/KYB Gatekeeper, ERC-8004 (#1234430) & x402 v2 OpenAPI/Bazaar Schemas + Node/Python Agent SDKs.",
-      "descriptionBasis": "github-repository-description",
-      "category": "developer",
-      "chain": "BNB Chain",
-      "type": "candidate",
-      "source": "https://github.com/Stayfinmatch/skverity-x402-compliance",
-      "website": "https://github.com/Stayfinmatch/skverity-x402-compliance",
-      "socialX": "",
-      "contractAddress": "",
-      "firstSeen": "2026-12-13",
-      "lastActivityAt": "2026-12-19",
-      "date": "2026-12-19",
-      "tags": [
-        "GitHub",
-        "Candidate",
-        "Unverified"
-      ],
-      "origins": [
-        "github"
-      ],
-      "origin": "github",
-      "recordIds": [
-        "github-1493899719"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "url": "https://github.com/Stayfinmatch/skverity-x402-compliance"
-        }
-      ],
-      "evidenceLevel": "repository-description",
       "mintTypes": [],
       "featured": false
     },
@@ -9476,8 +9476,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-21",
-      "lastActivityAt": "2026-12-24",
-      "date": "2026-12-24",
+      "lastActivityAt": "2026-12-27",
+      "date": "2026-12-27",
       "tags": [
         "GitHub",
         "Candidate",
@@ -9704,8 +9704,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-18",
-      "lastActivityAt": "2026-12-26",
-      "date": "2026-12-26",
+      "lastActivityAt": "2026-12-27",
+      "date": "2026-12-27",
       "tags": [
         "GitHub",
         "Candidate",
@@ -12367,8 +12367,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-08",
-      "lastActivityAt": "2026-12-26",
-      "date": "2026-12-26",
+      "lastActivityAt": "2026-12-27",
+      "date": "2026-12-27",
       "tags": [
         "GitHub",
         "Candidate",
@@ -15198,7 +15198,7 @@
         },
         {
           "source": "dex",
-          "url": "https://dexscreener.com/bsc/0x0fc5a0f0167bc4003066ae60289c40b93f935b9a"
+          "url": "https://dexscreener.com/bsc/0xe013ed0da9e0e8776f7d29494e0d3cf4f29bd60e01c71974c6421930587e011d"
         }
       ],
       "evidenceLevel": "source-backed-product",
