@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T01:31:11.794414+00:00",
+  "updatedAt": "2026-12-27T08:51:15.492164+00:00",
   "items": [
     {
       "id": "x-post-2121420724619575525",
@@ -1845,15 +1845,6 @@
       ],
       "reason": "same-site-different-BSC-contracts-review-before-merge",
       "source": "https://dexscreener.com/bsc/0xcdd9326dcdd8e0b8401436ce50ceb84bedc3ffff"
-    },
-    {
-      "name": "bnbchain-mcp",
-      "reason": "same-name-different-identity-review",
-      "recordIds": [
-        "github-1142611900",
-        "github-1171523055"
-      ],
-      "source": "https://github.com/nirholas/bnbchain-mcp"
     },
     {
       "name": "veilpay",
