@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T08:09:29.166350+00:00",
+  "updatedAt": "2026-12-28T19:03:59.650358+00:00",
   "items": [
     {
       "id": "x-post-2121420724619575525",
@@ -1845,15 +1845,6 @@
       ],
       "reason": "same-site-different-BSC-contracts-review-before-merge",
       "source": "https://dexscreener.com/bsc/0xcdd9326dcdd8e0b8401436ce50ceb84bedc3ffff"
-    },
-    {
-      "name": "veilpay",
-      "reason": "same-name-different-identity-review",
-      "recordIds": [
-        "github-1498558830",
-        "github-1505341110"
-      ],
-      "source": "https://github.com/newgodev/veilpay"
     },
     {
       "name": "shadowpay-ai-fhe",
