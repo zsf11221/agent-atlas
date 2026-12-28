@@ -1,6 +1,44 @@
 {
-  "updatedAt": "2026-12-27T20:41:22.746520+00:00",
+  "updatedAt": "2026-12-28T01:07:59.856400+00:00",
   "projects": [
+    {
+      "id": "github-1514409983",
+      "name": "veilintent-near",
+      "descriptionZh": "仓库「veilintent-near」公开介绍：VeilIntent — Confidential AI Agent Mandate Engine & MEV-Shielded Cross-Chain Desk on NEAR Confidential Intents + BNB Smart Chain",
+      "descriptionEn": "Public GitHub discovery candidate: VeilIntent — Confidential AI Agent Mandate Engine & MEV-Shielded Cross-Chain Desk on NEAR Confidential Intents + BNB Smart Chain",
+      "descriptionBasis": "github-repository-description",
+      "category": "developer",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://github.com/zhangzhen5210722-coder/veilintent-near",
+      "website": "https://github.com/zhangzhen5210722-coder/veilintent-near",
+      "socialX": "",
+      "contractAddress": "",
+      "firstSeen": "2026-12-28",
+      "lastActivityAt": "2026-12-28",
+      "date": "2026-12-28",
+      "tags": [
+        "GitHub",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "github"
+      ],
+      "origin": "github",
+      "recordIds": [
+        "github-1514409983"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "url": "https://github.com/zhangzhen5210722-coder/veilintent-near"
+        }
+      ],
+      "evidenceLevel": "repository-description",
+      "mintTypes": [],
+      "featured": false
+    },
     {
       "id": "github-1513259753",
       "name": "vaultveil-bnb-privacy",
@@ -623,8 +661,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-27",
-      "lastActivityAt": "2026-12-27",
-      "date": "2026-12-27",
+      "lastActivityAt": "2026-12-28",
+      "date": "2026-12-28",
       "tags": [
         "GitHub",
         "Candidate",
@@ -6196,44 +6234,6 @@
       "featured": false
     },
     {
-      "id": "github-1503967081",
-      "name": "veil-escrow",
-      "descriptionZh": "仓库「veil-escrow」公开介绍：VeilEscrow: confidential milestone escrow for AI agents/freelancers on Zama FHEVM (ERC-7984), proven on BSC testnet",
-      "descriptionEn": "Public GitHub discovery candidate: VeilEscrow: confidential milestone escrow for AI agents/freelancers on Zama FHEVM (ERC-7984), proven on BSC testnet",
-      "descriptionBasis": "github-repository-description",
-      "category": "developer",
-      "chain": "BNB Chain",
-      "type": "candidate",
-      "source": "https://github.com/0xJelool/veil-escrow",
-      "website": "https://github.com/0xJelool/veil-escrow",
-      "socialX": "",
-      "contractAddress": "",
-      "firstSeen": "2026-12-20",
-      "lastActivityAt": "2026-12-20",
-      "date": "2026-12-20",
-      "tags": [
-        "GitHub",
-        "Candidate",
-        "Unverified"
-      ],
-      "origins": [
-        "github"
-      ],
-      "origin": "github",
-      "recordIds": [
-        "github-1503967081"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "url": "https://github.com/0xJelool/veil-escrow"
-        }
-      ],
-      "evidenceLevel": "repository-description",
-      "mintTypes": [],
-      "featured": false
-    },
-    {
       "id": "github-1504217128",
       "name": "Kerb",
       "descriptionZh": "仓库「Kerb」公开介绍：Blind FHE policy firewall for AI agents on BNB Smart Chain (Zama FHEVM, ERC-7984, RIP-7212 Passkey, SaltedVendorGate, kerb-mcp).",
@@ -9134,8 +9134,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-25",
-      "lastActivityAt": "2026-12-26",
-      "date": "2026-12-26",
+      "lastActivityAt": "2026-12-28",
+      "date": "2026-12-28",
       "tags": [
         "GitHub",
         "Candidate",
@@ -12367,8 +12367,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-08",
-      "lastActivityAt": "2026-12-27",
-      "date": "2026-12-27",
+      "lastActivityAt": "2026-12-28",
+      "date": "2026-12-28",
       "tags": [
         "GitHub",
         "Candidate",
@@ -15311,8 +15311,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-01",
-      "lastActivityAt": "2026-12-27",
-      "date": "2026-12-27",
+      "lastActivityAt": "2026-12-28",
+      "date": "2026-12-28",
       "tags": [
         "GitHub",
         "Candidate",
