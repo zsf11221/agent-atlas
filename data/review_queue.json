@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T01:07:59.856400+00:00",
+  "updatedAt": "2026-12-28T08:09:29.166350+00:00",
   "items": [
     {
       "id": "x-post-2121420724619575525",
@@ -1967,10 +1967,10 @@
       "recordIds": [
         "dex-bsc-0x248aeba76efcbd68da157629e6cc8bdc5037ffff",
         "dex-bsc-0x351d2267f7354dc34ea3fba69fe38e9f32be7777",
+        "dex-bsc-0x3c645eb11cb2ff90676dafa66d808260154f7777",
         "dex-bsc-0x49a10119864bde6a2ce1c25e69eaaa3894494543",
         "dex-bsc-0x5f09a25e71e6a243e3d99df4d4ceee66f1357777",
-        "dex-bsc-0x98b9b24777d6adbb3af778a8cebe2a92feea7777",
-        "dex-bsc-0xc61873307be142b3ef6afa2e13086c720bd57777"
+        "dex-bsc-0x98b9b24777d6adbb3af778a8cebe2a92feea7777"
       ],
       "source": "https://dexscreener.com/bsc/0x248aeba76efcbd68da157629e6cc8bdc5037ffff:4meme"
     },
