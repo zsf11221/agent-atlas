@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T19:03:57.411050+00:00",
+  "updatedAt": "2026-12-29T02:25:30.543797+00:00",
   "methodology": "DEX Screener metadata + BNB Chain official source mentions. Candidate is NOT a verified Agent, free mint, endorsement, or safety audit. firstSeen is Atlas collection time, not a launch date.",
   "sources": {
     "profiles": {
@@ -23,8 +23,8 @@
       "qualified": 8
     }
   },
-  "newCount": 1,
-  "changedCount": 1,
+  "newCount": 0,
+  "changedCount": 0,
   "projects": [
     {
       "id": "bnb-official-mention-pieverse",

@@ -1,6 +1,82 @@
 {
-  "updatedAt": "2026-12-28T19:03:59.650358+00:00",
+  "updatedAt": "2026-12-29T02:25:32.099438+00:00",
   "projects": [
+    {
+      "id": "github-1515678106",
+      "name": "oblivion",
+      "descriptionZh": "仓库「oblivion」公开介绍：A privacy-first autonomous commerce network where AI agents discover, negotiate, collaborate, and transact on BNB Chain.",
+      "descriptionEn": "Public GitHub discovery candidate: A privacy-first autonomous commerce network where AI agents discover, negotiate, collaborate, and transact on BNB Chain.",
+      "descriptionBasis": "github-repository-description",
+      "category": "developer",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://github.com/sediq247/oblivion",
+      "website": "https://github.com/sediq247/oblivion",
+      "socialX": "",
+      "contractAddress": "",
+      "firstSeen": "2026-12-29",
+      "lastActivityAt": "2026-12-28",
+      "date": "2026-12-28",
+      "tags": [
+        "GitHub",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "github"
+      ],
+      "origin": "github",
+      "recordIds": [
+        "github-1515678106"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "url": "https://github.com/sediq247/oblivion"
+        }
+      ],
+      "evidenceLevel": "repository-description",
+      "mintTypes": [],
+      "featured": false
+    },
+    {
+      "id": "github-1515687995",
+      "name": "cipherpay-zama",
+      "descriptionZh": "仓库「cipherpay-zama」公开介绍：CipherPay: Confidential Onchain Payroll, Branchless AI-Agent Caps & Sealed Invoice Settlement on BNB Smart Chain Testnet (Zama FHEVM + ERC-7984 cUSDCMock)",
+      "descriptionEn": "Public GitHub discovery candidate: CipherPay: Confidential Onchain Payroll, Branchless AI-Agent Caps & Sealed Invoice Settlement on BNB Smart Chain Testnet (Zama FHEVM + ERC-7984 cUSDCMock)",
+      "descriptionBasis": "github-repository-description",
+      "category": "developer",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://github.com/zhangzhen5210722-coder/cipherpay-zama",
+      "website": "https://github.com/zhangzhen5210722-coder/cipherpay-zama",
+      "socialX": "",
+      "contractAddress": "",
+      "firstSeen": "2026-12-29",
+      "lastActivityAt": "2026-12-28",
+      "date": "2026-12-28",
+      "tags": [
+        "GitHub",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "github"
+      ],
+      "origin": "github",
+      "recordIds": [
+        "github-1515687995"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "url": "https://github.com/zhangzhen5210722-coder/cipherpay-zama"
+        }
+      ],
+      "evidenceLevel": "repository-description",
+      "mintTypes": [],
+      "featured": false
+    },
     {
       "id": "github-1514639858",
       "name": "zpybvm",
@@ -1345,8 +1421,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-27",
-      "lastActivityAt": "2026-12-28",
-      "date": "2026-12-28",
+      "lastActivityAt": "2026-12-29",
+      "date": "2026-12-29",
       "tags": [
         "GitHub",
         "Candidate",
@@ -3663,8 +3739,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-24",
-      "lastActivityAt": "2026-12-28",
-      "date": "2026-12-28",
+      "lastActivityAt": "2026-12-29",
+      "date": "2026-12-29",
       "tags": [
         "GitHub",
         "Candidate",
@@ -6082,44 +6158,6 @@
       "featured": false
     },
     {
-      "id": "github-1507759874",
-      "name": "Primus-Agent-Escrow",
-      "descriptionZh": "仓库「Primus-Agent-Escrow」公开介绍：AI-agent-driven freelance escrow platform powered by Primus zkTLS. Cryptographically verifies off-chain deliverables (GitHub, Figma, Notion) to automate milestone fund release on BNB Chain without exp",
-      "descriptionEn": "Public GitHub discovery candidate: AI-agent-driven freelance escrow platform powered by Primus zkTLS. Cryptographically verifies off-chain deliverables (GitHub, Figma, Notion) to automate milestone fund release on BNB Chain without exposing private files or credent",
-      "descriptionBasis": "github-repository-description",
-      "category": "developer",
-      "chain": "BNB Chain",
-      "type": "candidate",
-      "source": "https://github.com/Triyaa1/Primus-Agent-Escrow",
-      "website": "https://github.com/Triyaa1/Primus-Agent-Escrow",
-      "socialX": "",
-      "contractAddress": "",
-      "firstSeen": "2026-12-22",
-      "lastActivityAt": "2026-12-22",
-      "date": "2026-12-22",
-      "tags": [
-        "GitHub",
-        "Candidate",
-        "Unverified"
-      ],
-      "origins": [
-        "github"
-      ],
-      "origin": "github",
-      "recordIds": [
-        "github-1507759874"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "url": "https://github.com/Triyaa1/Primus-Agent-Escrow"
-        }
-      ],
-      "evidenceLevel": "repository-description",
-      "mintTypes": [],
-      "featured": false
-    },
-    {
       "id": "github-1506714800",
       "name": "nashhq",
       "descriptionZh": "仓库「nashhq」公开介绍：The contracts and docs of three agent tokens on BNB Chain: $NASH, $NASHAI, $NASHX",
@@ -6417,44 +6455,6 @@
         {
           "source": "github",
           "url": "https://github.com/UranusLin/airlock"
-        }
-      ],
-      "evidenceLevel": "repository-description",
-      "mintTypes": [],
-      "featured": false
-    },
-    {
-      "id": "github-1466794005",
-      "name": "agent-policy-card",
-      "descriptionZh": "仓库「agent-policy-card」公开介绍：Public, self-declared rule cards for AI agents holding an Agent ID on BNB Chain, with a local guard, guardian pause and on-chain audit roots.",
-      "descriptionEn": "Public GitHub discovery candidate: Public, self-declared rule cards for AI agents holding an Agent ID on BNB Chain, with a local guard, guardian pause and on-chain audit roots.",
-      "descriptionBasis": "github-repository-description",
-      "category": "developer",
-      "chain": "BNB Chain",
-      "type": "candidate",
-      "source": "https://github.com/agent-policy-card/agent-policy-card",
-      "website": "https://github.com/agent-policy-card/agent-policy-card",
-      "socialX": "",
-      "contractAddress": "",
-      "firstSeen": "2026-12-22",
-      "lastActivityAt": "2026-12-22",
-      "date": "2026-12-22",
-      "tags": [
-        "GitHub",
-        "Candidate",
-        "Unverified"
-      ],
-      "origins": [
-        "github"
-      ],
-      "origin": "github",
-      "recordIds": [
-        "github-1466794005"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "url": "https://github.com/agent-policy-card/agent-policy-card"
         }
       ],
       "evidenceLevel": "repository-description",
@@ -6855,8 +6855,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-19",
-      "lastActivityAt": "2026-12-28",
-      "date": "2026-12-28",
+      "lastActivityAt": "2026-12-29",
+      "date": "2026-12-29",
       "tags": [
         "GitHub",
         "Candidate",
@@ -9552,8 +9552,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-22",
-      "lastActivityAt": "2026-12-28",
-      "date": "2026-12-28",
+      "lastActivityAt": "2026-12-29",
+      "date": "2026-12-29",
       "tags": [
         "GitHub",
         "Candidate",
@@ -12557,8 +12557,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-08",
-      "lastActivityAt": "2026-12-28",
-      "date": "2026-12-28",
+      "lastActivityAt": "2026-12-29",
+      "date": "2026-12-29",
       "tags": [
         "GitHub",
         "Candidate",
@@ -15463,8 +15463,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-01",
-      "lastActivityAt": "2026-12-28",
-      "date": "2026-12-28",
+      "lastActivityAt": "2026-12-29",
+      "date": "2026-12-29",
       "tags": [
         "GitHub",
         "Candidate",
