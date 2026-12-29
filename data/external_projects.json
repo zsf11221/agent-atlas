@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T02:25:30.543797+00:00",
+  "updatedAt": "2026-12-29T11:01:37.861729+00:00",
   "methodology": "DEX Screener metadata + BNB Chain official source mentions. Candidate is NOT a verified Agent, free mint, endorsement, or safety audit. firstSeen is Atlas collection time, not a launch date.",
   "sources": {
     "profiles": {
@@ -12,7 +12,7 @@
     },
     "search-agent": {
       "ok": true,
-      "qualified": 2
+      "qualified": 1
     },
     "search-agentic": {
       "ok": true,
