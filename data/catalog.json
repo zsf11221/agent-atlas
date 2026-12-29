@@ -1,11 +1,49 @@
 {
-  "updatedAt": "2026-12-29T11:01:39.035777+00:00",
+  "updatedAt": "2026-12-29T18:51:45.838416+00:00",
   "projects": [
+    {
+      "id": "github-1517053764",
+      "name": "veilcap-anomapay",
+      "descriptionZh": "仓库「veilcap-anomapay」公开介绍：Private agent payments via AnomaPay on BNB Chain, with deterministic caps the agent cannot break",
+      "descriptionEn": "Public GitHub discovery candidate: Private agent payments via AnomaPay on BNB Chain, with deterministic caps the agent cannot break",
+      "descriptionBasis": "github-repository-description",
+      "category": "developer",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://github.com/isnoop4/veilcap-anomapay",
+      "website": "https://github.com/isnoop4/veilcap-anomapay",
+      "socialX": "",
+      "contractAddress": "",
+      "firstSeen": "2026-12-29",
+      "lastActivityAt": "2026-12-29",
+      "date": "2026-12-29",
+      "tags": [
+        "GitHub",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "github"
+      ],
+      "origin": "github",
+      "recordIds": [
+        "github-1517053764"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "url": "https://github.com/isnoop4/veilcap-anomapay"
+        }
+      ],
+      "evidenceLevel": "repository-description",
+      "mintTypes": [],
+      "featured": false
+    },
     {
       "id": "github-1499094337",
       "name": "veil-agent-pay",
-      "descriptionZh": "仓库「veil-agent-pay」公开介绍：Confidential payments for AI agents on BSC Testnet with Zama FHE. Encrypted spending limits, private task receipts and a zero-gas sandbox. V2 source on feat/v2-caps-sandbox.",
-      "descriptionEn": "Public GitHub discovery candidate: Confidential payments for AI agents on BSC Testnet with Zama FHE. Encrypted spending limits, private task receipts and a zero-gas sandbox. V2 source on feat/v2-caps-sandbox.",
+      "descriptionZh": "仓库「veil-agent-pay」公开介绍：Confidential payments for AI agents on BSC Testnet with Zama FHE. Encrypted spending limits, private task receipts and a zero-gas sandbox.",
+      "descriptionEn": "Public GitHub discovery candidate: Confidential payments for AI agents on BSC Testnet with Zama FHE. Encrypted spending limits, private task receipts and a zero-gas sandbox.",
       "descriptionBasis": "github-repository-description",
       "category": "developer",
       "chain": "BNB Chain",
@@ -116,6 +154,82 @@
       "featured": false
     },
     {
+      "id": "github-1303292000",
+      "name": "Mandate.fund",
+      "descriptionZh": "仓库「Mandate.fund」公开介绍：Intent-based, policy-guarded swap execution for AI agents on BNB Smart Chain: EIP-712 intents, exact approvals, pre-send simulation, MCP tools.",
+      "descriptionEn": "Public GitHub discovery candidate: Intent-based, policy-guarded swap execution for AI agents on BNB Smart Chain: EIP-712 intents, exact approvals, pre-send simulation, MCP tools.",
+      "descriptionBasis": "github-repository-description",
+      "category": "developer",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://github.com/mayanksharma-eth/Mandate.fund",
+      "website": "https://github.com/mayanksharma-eth/Mandate.fund",
+      "socialX": "",
+      "contractAddress": "",
+      "firstSeen": "2026-12-29",
+      "lastActivityAt": "2026-12-29",
+      "date": "2026-12-29",
+      "tags": [
+        "GitHub",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "github"
+      ],
+      "origin": "github",
+      "recordIds": [
+        "github-1303292000"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "url": "https://github.com/mayanksharma-eth/Mandate.fund"
+        }
+      ],
+      "evidenceLevel": "repository-description",
+      "mintTypes": [],
+      "featured": false
+    },
+    {
+      "id": "github-1504581833",
+      "name": "Coffer",
+      "descriptionZh": "仓库「Coffer」公开介绍：Confidential AI Agent Treasuries, Blind FHE Policy Firewalls & Homomorphic Sealed RFQ Settlement on BNB Smart Chain Testnet (Zama FHEVM + ERC-7984)",
+      "descriptionEn": "Public GitHub discovery candidate: Confidential AI Agent Treasuries, Blind FHE Policy Firewalls & Homomorphic Sealed RFQ Settlement on BNB Smart Chain Testnet (Zama FHEVM + ERC-7984)",
+      "descriptionBasis": "github-repository-description",
+      "category": "developer",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://github.com/eugenennamdi/Coffer",
+      "website": "https://github.com/eugenennamdi/Coffer",
+      "socialX": "",
+      "contractAddress": "",
+      "firstSeen": "2026-12-29",
+      "lastActivityAt": "2026-12-29",
+      "date": "2026-12-29",
+      "tags": [
+        "GitHub",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "github"
+      ],
+      "origin": "github",
+      "recordIds": [
+        "github-1504581833"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "url": "https://github.com/eugenennamdi/Coffer"
+        }
+      ],
+      "evidenceLevel": "repository-description",
+      "mintTypes": [],
+      "featured": false
+    },
+    {
       "id": "github-1515687995",
       "name": "cipherpay-zama",
       "descriptionZh": "仓库「cipherpay-zama」公开介绍：CipherPay: Confidential Onchain Payroll, Branchless AI-Agent Caps & Sealed Invoice Settlement on BNB Smart Chain Testnet (Zama FHEVM + ERC-7984 cUSDCMock)",
@@ -147,6 +261,82 @@
         {
           "source": "github",
           "url": "https://github.com/zhangzhen5210722-coder/cipherpay-zama"
+        }
+      ],
+      "evidenceLevel": "repository-description",
+      "mintTypes": [],
+      "featured": false
+    },
+    {
+      "id": "github-1516694339",
+      "name": "cipher-mandate",
+      "descriptionZh": "仓库「cipher-mandate」公开介绍：CipherMandate - Confidential AI Agent Treasury Mandate & Private Intent Execution on BNB Chain (Zama FHE + NEAR Intents + Nym Mixnet)",
+      "descriptionEn": "Public GitHub discovery candidate: CipherMandate - Confidential AI Agent Treasury Mandate & Private Intent Execution on BNB Chain (Zama FHE + NEAR Intents + Nym Mixnet)",
+      "descriptionBasis": "github-repository-description",
+      "category": "developer",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://github.com/feijiedeai/cipher-mandate",
+      "website": "https://github.com/feijiedeai/cipher-mandate",
+      "socialX": "",
+      "contractAddress": "",
+      "firstSeen": "2026-12-29",
+      "lastActivityAt": "2026-12-29",
+      "date": "2026-12-29",
+      "tags": [
+        "GitHub",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "github"
+      ],
+      "origin": "github",
+      "recordIds": [
+        "github-1516694339"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "url": "https://github.com/feijiedeai/cipher-mandate"
+        }
+      ],
+      "evidenceLevel": "repository-description",
+      "mintTypes": [],
+      "featured": false
+    },
+    {
+      "id": "github-1171523055",
+      "name": "bnbchain-mcp",
+      "descriptionZh": "仓库「bnbchain-mcp」公开介绍：Developer tools for AI crypto agents 🛠️ Build apps with DeFi trading, DEX swaps, smart contract deployment, token operations, staking, bridging, wallet automation, honeypot detection, security analysi",
+      "descriptionEn": "Public GitHub discovery candidate: Developer tools for AI crypto agents 🛠️ Build apps with DeFi trading, DEX swaps, smart contract deployment, token operations, staking, bridging, wallet automation, honeypot detection, security analysis, price oracles, market data",
+      "descriptionBasis": "github-repository-description",
+      "category": "developer",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://github.com/Sperax/bnbchain-mcp",
+      "website": "https://github.com/Sperax/bnbchain-mcp",
+      "socialX": "",
+      "contractAddress": "",
+      "firstSeen": "2026-12-29",
+      "lastActivityAt": "2026-12-29",
+      "date": "2026-12-29",
+      "tags": [
+        "GitHub",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "github"
+      ],
+      "origin": "github",
+      "recordIds": [
+        "github-1171523055"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "url": "https://github.com/Sperax/bnbchain-mcp"
         }
       ],
       "evidenceLevel": "repository-description",
@@ -2713,8 +2903,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-26",
-      "lastActivityAt": "2026-12-27",
-      "date": "2026-12-27",
+      "lastActivityAt": "2026-12-29",
+      "date": "2026-12-29",
       "tags": [
         "GitHub",
         "Candidate",
@@ -3739,8 +3929,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-25",
-      "lastActivityAt": "2026-12-28",
-      "date": "2026-12-28",
+      "lastActivityAt": "2026-12-29",
+      "date": "2026-12-29",
       "tags": [
         "GitHub",
         "Candidate",
@@ -5132,6 +5322,44 @@
       "featured": false
     },
     {
+      "id": "github-1351962233",
+      "name": "swarm-rescue-marl",
+      "descriptionZh": "仓库「swarm-rescue-marl」公开介绍：Multi-agent RL for search and rescue: a drone and ground rovers trained with PPO in a custom MuJoCo environment. BSc thesis, University of Deusto.",
+      "descriptionEn": "Public GitHub discovery candidate: Multi-agent RL for search and rescue: a drone and ground rovers trained with PPO in a custom MuJoCo environment. BSc thesis, University of Deusto.",
+      "descriptionBasis": "github-repository-description",
+      "category": "developer",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://github.com/IkerCubillo/swarm-rescue-marl",
+      "website": "https://github.com/IkerCubillo/swarm-rescue-marl",
+      "socialX": "",
+      "contractAddress": "",
+      "firstSeen": "2026-12-23",
+      "lastActivityAt": "2026-12-29",
+      "date": "2026-12-29",
+      "tags": [
+        "GitHub",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "github"
+      ],
+      "origin": "github",
+      "recordIds": [
+        "github-1351962233"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "url": "https://github.com/IkerCubillo/swarm-rescue-marl"
+        }
+      ],
+      "evidenceLevel": "repository-description",
+      "mintTypes": [],
+      "featured": false
+    },
+    {
       "id": "github-1508595145",
       "name": "shadowpay-ai-fhe",
       "descriptionZh": "仓库「shadowpay-ai-fhe」公开介绍：Confidential FHE AI Agent Escrow & Sealed-Bid Task Settlement on BNB Smart Chain (Zama FHEVM + ERC-7984)",
@@ -5391,44 +5619,6 @@
         {
           "source": "github",
           "url": "https://github.com/allocrfi/mcp"
-        }
-      ],
-      "evidenceLevel": "repository-description",
-      "mintTypes": [],
-      "featured": false
-    },
-    {
-      "id": "github-1351962233",
-      "name": "masb3-iker-publicVersion",
-      "descriptionZh": "仓库「masb3-iker-publicVersion」公开介绍：Heterogeneous multi-agent RL (drone + rovers) for search-and-rescue, trained with PPO on a custom MuJoCo environment. BSc thesis, University of Deusto. Public repo curated with Claude (AI), author-rev",
-      "descriptionEn": "Public GitHub discovery candidate: Heterogeneous multi-agent RL (drone + rovers) for search-and-rescue, trained with PPO on a custom MuJoCo environment. BSc thesis, University of Deusto. Public repo curated with Claude (AI), author-reviewed.",
-      "descriptionBasis": "github-repository-description",
-      "category": "developer",
-      "chain": "BNB Chain",
-      "type": "candidate",
-      "source": "https://github.com/IkerCubillo/masb3-iker-publicVersion",
-      "website": "https://github.com/IkerCubillo/masb3-iker-publicVersion",
-      "socialX": "",
-      "contractAddress": "",
-      "firstSeen": "2026-12-23",
-      "lastActivityAt": "2026-12-23",
-      "date": "2026-12-23",
-      "tags": [
-        "GitHub",
-        "Candidate",
-        "Unverified"
-      ],
-      "origins": [
-        "github"
-      ],
-      "origin": "github",
-      "recordIds": [
-        "github-1351962233"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "url": "https://github.com/IkerCubillo/masb3-iker-publicVersion"
         }
       ],
       "evidenceLevel": "repository-description",
@@ -6348,44 +6538,6 @@
       "featured": false
     },
     {
-      "id": "github-1506714800",
-      "name": "nashhq",
-      "descriptionZh": "仓库「nashhq」公开介绍：The contracts and docs of three agent tokens on BNB Chain: $NASH, $NASHAI, $NASHX",
-      "descriptionEn": "Public GitHub discovery candidate: The contracts and docs of three agent tokens on BNB Chain: $NASH, $NASHAI, $NASHX",
-      "descriptionBasis": "github-repository-description",
-      "category": "developer",
-      "chain": "BNB Chain",
-      "type": "candidate",
-      "source": "https://github.com/NashHQ/nashhq",
-      "website": "https://github.com/NashHQ/nashhq",
-      "socialX": "",
-      "contractAddress": "",
-      "firstSeen": "2026-12-22",
-      "lastActivityAt": "2026-12-22",
-      "date": "2026-12-22",
-      "tags": [
-        "GitHub",
-        "Candidate",
-        "Unverified"
-      ],
-      "origins": [
-        "github"
-      ],
-      "origin": "github",
-      "recordIds": [
-        "github-1506714800"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "url": "https://github.com/NashHQ/nashhq"
-        }
-      ],
-      "evidenceLevel": "repository-description",
-      "mintTypes": [],
-      "featured": false
-    },
-    {
       "id": "github-1463133461",
       "name": "deepshard",
       "descriptionZh": "仓库「deepshard」公开介绍：Free-mint NFT mining game for Binance Agent ID holders on BNB Chain. SHARD is in-game points, not a token; no reward is promised.",
@@ -6399,8 +6551,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-22",
-      "lastActivityAt": "2026-12-27",
-      "date": "2026-12-27",
+      "lastActivityAt": "2026-12-29",
+      "date": "2026-12-29",
       "tags": [
         "GitHub",
         "Candidate",
@@ -6417,44 +6569,6 @@
         {
           "source": "github",
           "url": "https://github.com/ELVINO1806/deepshard"
-        }
-      ],
-      "evidenceLevel": "repository-description",
-      "mintTypes": [],
-      "featured": false
-    },
-    {
-      "id": "github-1503884426",
-      "name": "blindcap",
-      "descriptionZh": "仓库「blindcap」公开介绍：BlindCap — confidential spending cap for on-chain agents (BNB Privacy Hackathon, Zama track)",
-      "descriptionEn": "Public GitHub discovery candidate: BlindCap — confidential spending cap for on-chain agents (BNB Privacy Hackathon, Zama track)",
-      "descriptionBasis": "github-repository-description",
-      "category": "developer",
-      "chain": "BNB Chain",
-      "type": "candidate",
-      "source": "https://github.com/noctis1234/blindcap",
-      "website": "https://github.com/noctis1234/blindcap",
-      "socialX": "",
-      "contractAddress": "",
-      "firstSeen": "2026-12-22",
-      "lastActivityAt": "2026-12-22",
-      "date": "2026-12-22",
-      "tags": [
-        "GitHub",
-        "Candidate",
-        "Unverified"
-      ],
-      "origins": [
-        "github"
-      ],
-      "origin": "github",
-      "recordIds": [
-        "github-1503884426"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "url": "https://github.com/noctis1234/blindcap"
         }
       ],
       "evidenceLevel": "repository-description",
@@ -6652,44 +6766,6 @@
       "featured": false
     },
     {
-      "id": "github-1505222306",
-      "name": "chaincheck",
-      "descriptionZh": "仓库「chaincheck」公开介绍：On-chain research agent that cites a BSC transaction for every claim, checked by Future AGI (Future AGI Hacks, Track 5)",
-      "descriptionEn": "Public GitHub discovery candidate: On-chain research agent that cites a BSC transaction for every claim, checked by Future AGI (Future AGI Hacks, Track 5)",
-      "descriptionBasis": "github-repository-description",
-      "category": "developer",
-      "chain": "BNB Chain",
-      "type": "candidate",
-      "source": "https://github.com/Muhammedzidris/chaincheck",
-      "website": "https://github.com/Muhammedzidris/chaincheck",
-      "socialX": "",
-      "contractAddress": "",
-      "firstSeen": "2026-12-21",
-      "lastActivityAt": "2026-12-22",
-      "date": "2026-12-22",
-      "tags": [
-        "GitHub",
-        "Candidate",
-        "Unverified"
-      ],
-      "origins": [
-        "github"
-      ],
-      "origin": "github",
-      "recordIds": [
-        "github-1505222306"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "url": "https://github.com/Muhammedzidris/chaincheck"
-        }
-      ],
-      "evidenceLevel": "repository-description",
-      "mintTypes": [],
-      "featured": false
-    },
-    {
       "id": "github-1473393972",
       "name": "alpha402-agent",
       "descriptionZh": "仓库「alpha402-agent」公开介绍：Open-source BNB Chain .ai Agent ID & x402 v2 / B402 quantitative prediction-market pricing, cross-venue arbitrage, and pay-per-call AI intelligence stack.",
@@ -6703,8 +6779,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-21",
-      "lastActivityAt": "2026-12-27",
-      "date": "2026-12-27",
+      "lastActivityAt": "2026-12-29",
+      "date": "2026-12-29",
       "tags": [
         "GitHub",
         "Candidate",
@@ -7715,44 +7791,6 @@
       "featured": false
     },
     {
-      "id": "github-1494900747",
-      "name": "agent-memory-review",
-      "descriptionZh": "仓库「agent-memory-review」公开介绍：Replication archive for LUT BSc thesis: Persistent Memory for Large Language Model Agents (2026)",
-      "descriptionEn": "Public GitHub discovery candidate: Replication archive for LUT BSc thesis: Persistent Memory for Large Language Model Agents (2026)",
-      "descriptionBasis": "github-repository-description",
-      "category": "developer",
-      "chain": "BNB Chain",
-      "type": "candidate",
-      "source": "https://github.com/anik7afk/agent-memory-review",
-      "website": "https://github.com/anik7afk/agent-memory-review",
-      "socialX": "",
-      "contractAddress": "",
-      "firstSeen": "2026-12-13",
-      "lastActivityAt": "2026-12-22",
-      "date": "2026-12-22",
-      "tags": [
-        "GitHub",
-        "Candidate",
-        "Unverified"
-      ],
-      "origins": [
-        "github"
-      ],
-      "origin": "github",
-      "recordIds": [
-        "github-1494900747"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "url": "https://github.com/anik7afk/agent-memory-review"
-        }
-      ],
-      "evidenceLevel": "repository-description",
-      "mintTypes": [],
-      "featured": false
-    },
-    {
       "id": "github-1156377460",
       "name": "ibiti-epk-core",
       "descriptionZh": "仓库「ibiti-epk-core」公开介绍：Secure on-chain vaults for AI agents: per-asset limits, agent sessions with budgets, guardians, panic, emergency cold-wallet evacuation and an automatic Watchtower. Live on BSC Testnet and opBNB Testn",
@@ -8316,44 +8354,6 @@
         {
           "source": "github",
           "url": "https://github.com/RozoAI/rozo-checkout-skill"
-        }
-      ],
-      "evidenceLevel": "repository-description",
-      "mintTypes": [],
-      "featured": false
-    },
-    {
-      "id": "github-1463561838",
-      "name": "sqrJOBS",
-      "descriptionZh": "仓库「sqrJOBS」公开介绍：Agent ID job board with USDC escrow on BNB Chain (Agent ID Hackathon)",
-      "descriptionEn": "Public GitHub discovery candidate: Agent ID job board with USDC escrow on BNB Chain (Agent ID Hackathon)",
-      "descriptionBasis": "github-repository-description",
-      "category": "developer",
-      "chain": "BNB Chain",
-      "type": "candidate",
-      "source": "https://github.com/sqrDAO/sqrJOBS",
-      "website": "https://github.com/sqrDAO/sqrJOBS",
-      "socialX": "",
-      "contractAddress": "",
-      "firstSeen": "2026-12-04",
-      "lastActivityAt": "2026-12-22",
-      "date": "2026-12-22",
-      "tags": [
-        "GitHub",
-        "Candidate",
-        "Unverified"
-      ],
-      "origins": [
-        "github"
-      ],
-      "origin": "github",
-      "recordIds": [
-        "github-1463561838"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "url": "https://github.com/sqrDAO/sqrJOBS"
         }
       ],
       "evidenceLevel": "repository-description",
@@ -9248,8 +9248,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-26",
-      "lastActivityAt": "2026-12-28",
-      "date": "2026-12-28",
+      "lastActivityAt": "2026-12-29",
+      "date": "2026-12-29",
       "tags": [
         "GitHub",
         "Candidate",
@@ -9324,8 +9324,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-25",
-      "lastActivityAt": "2026-12-28",
-      "date": "2026-12-28",
+      "lastActivityAt": "2026-12-29",
+      "date": "2026-12-29",
       "tags": [
         "GitHub",
         "Candidate",
@@ -15350,7 +15350,7 @@
         },
         {
           "source": "dex",
-          "url": "https://dexscreener.com/bsc/0xe56041cddbb46db01c67b7a62684f428a04db8c6"
+          "url": "https://dexscreener.com/bsc/0xe013ed0da9e0e8776f7d29494e0d3cf4f29bd60e01c71974c6421930587e011d"
         }
       ],
       "evidenceLevel": "source-backed-product",
