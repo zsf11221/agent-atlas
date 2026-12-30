@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T16:08:10.567490+00:00",
+  "updatedAt": "2026-12-30T22:07:08.043388+00:00",
   "projects": [
     {
       "id": "github-1518008543",
@@ -451,6 +451,44 @@
         {
           "source": "github",
           "url": "https://github.com/Lucas-FManager/aegisquant-bnb"
+        }
+      ],
+      "evidenceLevel": "repository-description",
+      "mintTypes": [],
+      "featured": false
+    },
+    {
+      "id": "github-1518597741",
+      "name": "13fatimazohra-ux",
+      "descriptionZh": "仓库「13fatimazohra-ux」公开介绍：Hi, I'm Fatima, a product designer working on AI agents and voice interfaces. I have a BSc in Computer Science and basic HTML and CSS. Case studies: https://fatimaz.framer.website/",
+      "descriptionEn": "Public GitHub discovery candidate: Hi, I'm Fatima, a product designer working on AI agents and voice interfaces. I have a BSc in Computer Science and basic HTML and CSS. Case studies: https://fatimaz.framer.website/",
+      "descriptionBasis": "github-repository-description",
+      "category": "developer",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://github.com/13fatimazohra-ux/13fatimazohra-ux",
+      "website": "https://github.com/13fatimazohra-ux/13fatimazohra-ux",
+      "socialX": "",
+      "contractAddress": "",
+      "firstSeen": "2026-12-30",
+      "lastActivityAt": "2026-12-30",
+      "date": "2026-12-30",
+      "tags": [
+        "GitHub",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "github"
+      ],
+      "origin": "github",
+      "recordIds": [
+        "github-1518597741"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "url": "https://github.com/13fatimazohra-ux/13fatimazohra-ux"
         }
       ],
       "evidenceLevel": "repository-description",
@@ -2257,8 +2295,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-27",
-      "lastActivityAt": "2026-12-29",
-      "date": "2026-12-29",
+      "lastActivityAt": "2026-12-30",
+      "date": "2026-12-30",
       "tags": [
         "GitHub",
         "Candidate",
@@ -2713,8 +2751,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-27",
-      "lastActivityAt": "2026-12-29",
-      "date": "2026-12-29",
+      "lastActivityAt": "2026-12-30",
+      "date": "2026-12-30",
       "tags": [
         "GitHub",
         "Candidate",
@@ -3359,8 +3397,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-26",
-      "lastActivityAt": "2026-12-29",
-      "date": "2026-12-29",
+      "lastActivityAt": "2026-12-30",
+      "date": "2026-12-30",
       "tags": [
         "GitHub",
         "Candidate",
@@ -5695,44 +5733,6 @@
         {
           "source": "github",
           "url": "https://github.com/IkerCubillo/swarm-rescue-marl"
-        }
-      ],
-      "evidenceLevel": "repository-description",
-      "mintTypes": [],
-      "featured": false
-    },
-    {
-      "id": "github-1508943625",
-      "name": "shadeintent-near-bsc",
-      "descriptionZh": "仓库「shadeintent-near-bsc」公开介绍：ShadeIntent: Confidential Cross-Chain AI Agent Treasury & NEP-413 Stealth-Split Intent Router for NEAR Intents x BNB Smart Chain",
-      "descriptionEn": "Public GitHub discovery candidate: ShadeIntent: Confidential Cross-Chain AI Agent Treasury & NEP-413 Stealth-Split Intent Router for NEAR Intents x BNB Smart Chain",
-      "descriptionBasis": "github-repository-description",
-      "category": "developer",
-      "chain": "BNB Chain",
-      "type": "candidate",
-      "source": "https://github.com/Shah-Limon/shadeintent-near-bsc",
-      "website": "https://github.com/Shah-Limon/shadeintent-near-bsc",
-      "socialX": "",
-      "contractAddress": "",
-      "firstSeen": "2026-12-23",
-      "lastActivityAt": "2026-12-23",
-      "date": "2026-12-23",
-      "tags": [
-        "GitHub",
-        "Candidate",
-        "Unverified"
-      ],
-      "origins": [
-        "github"
-      ],
-      "origin": "github",
-      "recordIds": [
-        "github-1508943625"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "url": "https://github.com/Shah-Limon/shadeintent-near-bsc"
         }
       ],
       "evidenceLevel": "repository-description",
@@ -16027,6 +16027,6 @@
   },
   "candidateRecords": 465,
   "mergedGroups": 409,
-  "reviewCount": 328,
+  "reviewCount": 327,
   "methodology": "Conservative BSC-only identity merge on project-specific HTTPS site, exact GitHub repo or exact BSC contract; conflicting tokens and same-name cases stay separate. Source summaries are not audits or verification."
 }
