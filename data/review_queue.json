@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T00:40:30.060871+00:00",
+  "updatedAt": "2026-12-30T07:55:51.028281+00:00",
   "items": [
     {
       "id": "x-post-2121420724619575525",
@@ -1964,6 +1964,15 @@
         "dex-bsc-0x98b9b24777d6adbb3af778a8cebe2a92feea7777"
       ],
       "source": "https://dexscreener.com/bsc/0x248aeba76efcbd68da157629e6cc8bdc5037ffff:4meme"
+    },
+    {
+      "name": "Agentic Mode",
+      "reason": "same-name-different-identity-review",
+      "recordIds": [
+        "dex-bsc-0x3c14de0a6dca4e9901830cc51a7ede5c43d24444",
+        "dex-bsc-0xb03745cbbe3af8eb0d29b9854f71cf78e5534444"
+      ],
+      "source": "https://dexscreener.com/bsc/0x808ee9fde15d76d550bcd99f9020a05cb13cc6d8"
     },
     {
       "name": "Agentic Inu",
