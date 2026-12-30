@@ -1,6 +1,44 @@
 {
-  "updatedAt": "2026-12-30T07:55:51.028281+00:00",
+  "updatedAt": "2026-12-30T16:08:10.567490+00:00",
   "projects": [
+    {
+      "id": "github-1518008543",
+      "name": "VeilPay",
+      "descriptionZh": "仓库「VeilPay」公开介绍：VeilPay is a confidential AI treasury and payment control platform for autonomous agents, built on BNB Chain.",
+      "descriptionEn": "Public GitHub discovery candidate: VeilPay is a confidential AI treasury and payment control platform for autonomous agents, built on BNB Chain.",
+      "descriptionBasis": "github-repository-description",
+      "category": "developer",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://github.com/Johnpii1/VeilPay",
+      "website": "https://github.com/Johnpii1/VeilPay",
+      "socialX": "",
+      "contractAddress": "",
+      "firstSeen": "2026-12-30",
+      "lastActivityAt": "2026-12-30",
+      "date": "2026-12-30",
+      "tags": [
+        "GitHub",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "github"
+      ],
+      "origin": "github",
+      "recordIds": [
+        "github-1518008543"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "url": "https://github.com/Johnpii1/VeilPay"
+        }
+      ],
+      "evidenceLevel": "repository-description",
+      "mintTypes": [],
+      "featured": false
+    },
     {
       "id": "github-1517070537",
       "name": "sieve-bnb-nym",
@@ -33,6 +71,120 @@
         {
           "source": "github",
           "url": "https://github.com/monickverma/sieve-bnb-nym"
+        }
+      ],
+      "evidenceLevel": "repository-description",
+      "mintTypes": [],
+      "featured": false
+    },
+    {
+      "id": "github-1517774190",
+      "name": "shieldedflow-bnb",
+      "descriptionZh": "仓库「shieldedflow-bnb」公开介绍：Confidential AI Agent Treasury, Anti-Correlation Split-Settlement Privacy Router, Selective-Disclosure Merkle Receipts & 6-Tool MCP Server for BNB Chain on NEAR Confidential Intents.",
+      "descriptionEn": "Public GitHub discovery candidate: Confidential AI Agent Treasury, Anti-Correlation Split-Settlement Privacy Router, Selective-Disclosure Merkle Receipts & 6-Tool MCP Server for BNB Chain on NEAR Confidential Intents.",
+      "descriptionBasis": "github-repository-description",
+      "category": "developer",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://github.com/shang309073819/shieldedflow-bnb",
+      "website": "https://github.com/shang309073819/shieldedflow-bnb",
+      "socialX": "",
+      "contractAddress": "",
+      "firstSeen": "2026-12-30",
+      "lastActivityAt": "2026-12-30",
+      "date": "2026-12-30",
+      "tags": [
+        "GitHub",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "github"
+      ],
+      "origin": "github",
+      "recordIds": [
+        "github-1517774190"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "url": "https://github.com/shang309073819/shieldedflow-bnb"
+        }
+      ],
+      "evidenceLevel": "repository-description",
+      "mintTypes": [],
+      "featured": false
+    },
+    {
+      "id": "github-1518081018",
+      "name": "quotaseal",
+      "descriptionZh": "仓库「quotaseal」公开介绍：Confidential monthly budgets and per-vendor caps for autonomous AI research agents on BNB Chain using Zama FHEVM v0.14 and ERC-7984 cUSDCMock",
+      "descriptionEn": "Public GitHub discovery candidate: Confidential monthly budgets and per-vendor caps for autonomous AI research agents on BNB Chain using Zama FHEVM v0.14 and ERC-7984 cUSDCMock",
+      "descriptionBasis": "github-repository-description",
+      "category": "developer",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://github.com/MichaelOG-pow/quotaseal",
+      "website": "https://github.com/MichaelOG-pow/quotaseal",
+      "socialX": "",
+      "contractAddress": "",
+      "firstSeen": "2026-12-30",
+      "lastActivityAt": "2026-12-30",
+      "date": "2026-12-30",
+      "tags": [
+        "GitHub",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "github"
+      ],
+      "origin": "github",
+      "recordIds": [
+        "github-1518081018"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "url": "https://github.com/MichaelOG-pow/quotaseal"
+        }
+      ],
+      "evidenceLevel": "repository-description",
+      "mintTypes": [],
+      "featured": false
+    },
+    {
+      "id": "github-1518180955",
+      "name": "quietroute",
+      "descriptionZh": "仓库「quietroute」公开介绍：Fail-closed Nym mixnet routing for BNB Chain: a web wallet and an AI agent that cannot open a connection themselves",
+      "descriptionEn": "Public GitHub discovery candidate: Fail-closed Nym mixnet routing for BNB Chain: a web wallet and an AI agent that cannot open a connection themselves",
+      "descriptionBasis": "github-repository-description",
+      "category": "developer",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://github.com/walkeradmin/quietroute",
+      "website": "https://github.com/walkeradmin/quietroute",
+      "socialX": "",
+      "contractAddress": "",
+      "firstSeen": "2026-12-30",
+      "lastActivityAt": "2026-12-30",
+      "date": "2026-12-30",
+      "tags": [
+        "GitHub",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "github"
+      ],
+      "origin": "github",
+      "recordIds": [
+        "github-1518180955"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "url": "https://github.com/walkeradmin/quietroute"
         }
       ],
       "evidenceLevel": "repository-description",
@@ -116,6 +268,82 @@
       "featured": false
     },
     {
+      "id": "github-1517846958",
+      "name": "lets-chill-bnb-voice-agent",
+      "descriptionZh": "仓库「lets-chill-bnb-voice-agent」公开介绍：Voice customer service agent for a Kenting B&B: Whisper + tool-calling agent + RAG + TTS, in Chinese or English",
+      "descriptionEn": "Public GitHub discovery candidate: Voice customer service agent for a Kenting B&B: Whisper + tool-calling agent + RAG + TTS, in Chinese or English",
+      "descriptionBasis": "github-repository-description",
+      "category": "developer",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://github.com/f115119122-cell/lets-chill-bnb-voice-agent",
+      "website": "https://github.com/f115119122-cell/lets-chill-bnb-voice-agent",
+      "socialX": "",
+      "contractAddress": "",
+      "firstSeen": "2026-12-30",
+      "lastActivityAt": "2026-12-30",
+      "date": "2026-12-30",
+      "tags": [
+        "GitHub",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "github"
+      ],
+      "origin": "github",
+      "recordIds": [
+        "github-1517846958"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "url": "https://github.com/f115119122-cell/lets-chill-bnb-voice-agent"
+        }
+      ],
+      "evidenceLevel": "repository-description",
+      "mintTypes": [],
+      "featured": false
+    },
+    {
+      "id": "github-1442289299",
+      "name": "kosmo-skills",
+      "descriptionZh": "Kosmo Protocol 的 Agent Skill 工具，面向多链代币发行，其中包含 BNB Chain；具体集成需要核验。",
+      "descriptionEn": "Public GitHub discovery candidate: Agent skills for Kosmo Protocol: launch tokens on Ethereum, BNB, Base, Robinhood Chain and Ink. Your token, your rules.",
+      "descriptionBasis": "reviewed-translation",
+      "category": "developer",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://github.com/Kosmo-Protocol/kosmo-skills",
+      "website": "https://github.com/Kosmo-Protocol/kosmo-skills",
+      "socialX": "",
+      "contractAddress": "",
+      "firstSeen": "2026-12-30",
+      "lastActivityAt": "2026-12-30",
+      "date": "2026-12-30",
+      "tags": [
+        "GitHub",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "github"
+      ],
+      "origin": "github",
+      "recordIds": [
+        "github-1442289299"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "url": "https://github.com/Kosmo-Protocol/kosmo-skills"
+        }
+      ],
+      "evidenceLevel": "source-backed-product",
+      "mintTypes": [],
+      "featured": false
+    },
+    {
       "id": "dex-bsc-0xb03745cbbe3af8eb0d29b9854f71cf78e5534444",
       "name": "Agentic Mode",
       "descriptionZh": "在 BSC 的 DEX 资料中发现「Agentic Mode」代币线索；代币信息本身不能证明存在可运行的 Agent 产品。",
@@ -150,6 +378,44 @@
         }
       ],
       "evidenceLevel": "early-lead",
+      "mintTypes": [],
+      "featured": false
+    },
+    {
+      "id": "github-1517840525",
+      "name": "agent-privacy-lens-bnb",
+      "descriptionZh": "仓库「agent-privacy-lens-bnb」公开介绍：Privacy Lens for AI agents on BNB Chain: leakage scoring, redacted receipts and selective-disclosure commitments for AnomaPay-style private payments.",
+      "descriptionEn": "Public GitHub discovery candidate: Privacy Lens for AI agents on BNB Chain: leakage scoring, redacted receipts and selective-disclosure commitments for AnomaPay-style private payments.",
+      "descriptionBasis": "github-repository-description",
+      "category": "developer",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://github.com/jkislew/agent-privacy-lens-bnb",
+      "website": "https://github.com/jkislew/agent-privacy-lens-bnb",
+      "socialX": "",
+      "contractAddress": "",
+      "firstSeen": "2026-12-30",
+      "lastActivityAt": "2026-12-30",
+      "date": "2026-12-30",
+      "tags": [
+        "GitHub",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "github"
+      ],
+      "origin": "github",
+      "recordIds": [
+        "github-1517840525"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "url": "https://github.com/jkislew/agent-privacy-lens-bnb"
+        }
+      ],
+      "evidenceLevel": "repository-description",
       "mintTypes": [],
       "featured": false
     },
@@ -2713,8 +2979,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-26",
-      "lastActivityAt": "2026-12-29",
-      "date": "2026-12-29",
+      "lastActivityAt": "2026-12-30",
+      "date": "2026-12-30",
       "tags": [
         "GitHub",
         "Candidate",
@@ -4119,8 +4385,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-25",
-      "lastActivityAt": "2026-12-29",
-      "date": "2026-12-29",
+      "lastActivityAt": "2026-12-30",
+      "date": "2026-12-30",
       "tags": [
         "GitHub",
         "Candidate",
@@ -5322,82 +5588,6 @@
       "featured": false
     },
     {
-      "id": "github-1509020684",
-      "name": "veilroute",
-      "descriptionZh": "仓库「veilroute」公开介绍：Fail-closed Nym mixnet privacy RPC gateway and wallet/agent SDK for BNB Chain",
-      "descriptionEn": "Public GitHub discovery candidate: Fail-closed Nym mixnet privacy RPC gateway and wallet/agent SDK for BNB Chain",
-      "descriptionBasis": "github-repository-description",
-      "category": "developer",
-      "chain": "BNB Chain",
-      "type": "candidate",
-      "source": "https://github.com/xoqoniy/veilroute",
-      "website": "https://github.com/xoqoniy/veilroute",
-      "socialX": "",
-      "contractAddress": "",
-      "firstSeen": "2026-12-23",
-      "lastActivityAt": "2026-12-23",
-      "date": "2026-12-23",
-      "tags": [
-        "GitHub",
-        "Candidate",
-        "Unverified"
-      ],
-      "origins": [
-        "github"
-      ],
-      "origin": "github",
-      "recordIds": [
-        "github-1509020684"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "url": "https://github.com/xoqoniy/veilroute"
-        }
-      ],
-      "evidenceLevel": "repository-description",
-      "mintTypes": [],
-      "featured": false
-    },
-    {
-      "id": "github-1508791371",
-      "name": "veil-intent",
-      "descriptionZh": "仓库「veil-intent」公开介绍：Confidential NEAR Intents & Shielded ZEC <-> BNB Chain treasury/agent router with live Ed25519 solver quotes & ZIP-321 URIs (BNB Privacy Hackathon)",
-      "descriptionEn": "Public GitHub discovery candidate: Confidential NEAR Intents & Shielded ZEC <-> BNB Chain treasury/agent router with live Ed25519 solver quotes & ZIP-321 URIs (BNB Privacy Hackathon)",
-      "descriptionBasis": "github-repository-description",
-      "category": "developer",
-      "chain": "BNB Chain",
-      "type": "candidate",
-      "source": "https://github.com/zheniaterehanew-ui/veil-intent",
-      "website": "https://github.com/zheniaterehanew-ui/veil-intent",
-      "socialX": "",
-      "contractAddress": "",
-      "firstSeen": "2026-12-23",
-      "lastActivityAt": "2026-12-23",
-      "date": "2026-12-23",
-      "tags": [
-        "GitHub",
-        "Candidate",
-        "Unverified"
-      ],
-      "origins": [
-        "github"
-      ],
-      "origin": "github",
-      "recordIds": [
-        "github-1508791371"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "url": "https://github.com/zheniaterehanew-ui/veil-intent"
-        }
-      ],
-      "evidenceLevel": "repository-description",
-      "mintTypes": [],
-      "featured": false
-    },
-    {
       "id": "github-1282383851",
       "name": "TIGER-POWER-Terminal",
       "descriptionZh": "仓库「TIGER-POWER-Terminal」公开介绍：Trade BSC Agent ID tokens locally with Binance Agentic Wallet: web panel + CLI for four.meme, Gang V1/V2, and Flap, with buy, sell, and DEX swaps.",
@@ -5512,44 +5702,6 @@
       "featured": false
     },
     {
-      "id": "github-1508595145",
-      "name": "shadowpay-ai-fhe",
-      "descriptionZh": "仓库「shadowpay-ai-fhe」公开介绍：Confidential FHE AI Agent Escrow & Sealed-Bid Task Settlement on BNB Smart Chain (Zama FHEVM + ERC-7984)",
-      "descriptionEn": "Public GitHub discovery candidate: Confidential FHE AI Agent Escrow & Sealed-Bid Task Settlement on BNB Smart Chain (Zama FHEVM + ERC-7984)",
-      "descriptionBasis": "github-repository-description",
-      "category": "developer",
-      "chain": "BNB Chain",
-      "type": "candidate",
-      "source": "https://github.com/Shah-Limon/shadowpay-ai-fhe",
-      "website": "https://github.com/Shah-Limon/shadowpay-ai-fhe",
-      "socialX": "",
-      "contractAddress": "",
-      "firstSeen": "2026-12-23",
-      "lastActivityAt": "2026-12-23",
-      "date": "2026-12-23",
-      "tags": [
-        "GitHub",
-        "Candidate",
-        "Unverified"
-      ],
-      "origins": [
-        "github"
-      ],
-      "origin": "github",
-      "recordIds": [
-        "github-1508595145"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "url": "https://github.com/Shah-Limon/shadowpay-ai-fhe"
-        }
-      ],
-      "evidenceLevel": "repository-description",
-      "mintTypes": [],
-      "featured": false
-    },
-    {
       "id": "github-1508943625",
       "name": "shadeintent-near-bsc",
       "descriptionZh": "仓库「shadeintent-near-bsc」公开介绍：ShadeIntent: Confidential Cross-Chain AI Agent Treasury & NEP-413 Stealth-Split Intent Router for NEAR Intents x BNB Smart Chain",
@@ -5619,44 +5771,6 @@
         {
           "source": "github",
           "url": "https://github.com/mergekhanconcentrate/rzkkem"
-        }
-      ],
-      "evidenceLevel": "repository-description",
-      "mintTypes": [],
-      "featured": false
-    },
-    {
-      "id": "github-1474335835",
-      "name": "polmexbot-mcp",
-      "descriptionZh": "仓库「polmexbot-mcp」公开介绍：Official MCP server, no-wallet sandbox & reference AI agents for Polmexbot — automated Polymarket 5-minute crypto trading engine (BTC, ETH, SOL, XRP, DOGE, BNB).",
-      "descriptionEn": "Public GitHub discovery candidate: Official MCP server, no-wallet sandbox & reference AI agents for Polmexbot — automated Polymarket 5-minute crypto trading engine (BTC, ETH, SOL, XRP, DOGE, BNB).",
-      "descriptionBasis": "github-repository-description",
-      "category": "developer",
-      "chain": "BNB Chain",
-      "type": "candidate",
-      "source": "https://github.com/PolmexBot/polmexbot-mcp",
-      "website": "https://github.com/PolmexBot/polmexbot-mcp",
-      "socialX": "",
-      "contractAddress": "",
-      "firstSeen": "2026-12-23",
-      "lastActivityAt": "2026-12-23",
-      "date": "2026-12-23",
-      "tags": [
-        "GitHub",
-        "Candidate",
-        "Unverified"
-      ],
-      "origins": [
-        "github"
-      ],
-      "origin": "github",
-      "recordIds": [
-        "github-1474335835"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "url": "https://github.com/PolmexBot/polmexbot-mcp"
         }
       ],
       "evidenceLevel": "repository-description",
@@ -5961,44 +6075,6 @@
         {
           "source": "github",
           "url": "https://github.com/kondim23/carla-urban-driving-rl"
-        }
-      ],
-      "evidenceLevel": "repository-description",
-      "mintTypes": [],
-      "featured": false
-    },
-    {
-      "id": "github-1509173913",
-      "name": "bnb-privacy-sealed-payroll",
-      "descriptionZh": "仓库「bnb-privacy-sealed-payroll」公开介绍：Sealed Payroll Ledger for AI Agents — BNB Privacy Hackathon, Hinkal track",
-      "descriptionEn": "Public GitHub discovery candidate: Sealed Payroll Ledger for AI Agents — BNB Privacy Hackathon, Hinkal track",
-      "descriptionBasis": "github-repository-description",
-      "category": "developer",
-      "chain": "BNB Chain",
-      "type": "candidate",
-      "source": "https://github.com/anabrous1/bnb-privacy-sealed-payroll",
-      "website": "https://github.com/anabrous1/bnb-privacy-sealed-payroll",
-      "socialX": "",
-      "contractAddress": "",
-      "firstSeen": "2026-12-23",
-      "lastActivityAt": "2026-12-23",
-      "date": "2026-12-23",
-      "tags": [
-        "GitHub",
-        "Candidate",
-        "Unverified"
-      ],
-      "origins": [
-        "github"
-      ],
-      "origin": "github",
-      "recordIds": [
-        "github-1509173913"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "url": "https://github.com/anabrous1/bnb-privacy-sealed-payroll"
         }
       ],
       "evidenceLevel": "repository-description",
@@ -7387,8 +7463,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-17",
-      "lastActivityAt": "2026-12-29",
-      "date": "2026-12-29",
+      "lastActivityAt": "2026-12-30",
+      "date": "2026-12-30",
       "tags": [
         "GitHub",
         "Candidate",
@@ -7599,44 +7675,6 @@
       "evidenceLevel": "early-lead",
       "mintTypes": [],
       "featured": true
-    },
-    {
-      "id": "github-1498558830",
-      "name": "veilpay",
-      "descriptionZh": "仓库「veilpay」公开介绍：Shielded Multi-Receiver Payroll, AI Agent Payout Planner & 4-Key Onboarding Studio built on real @anomaorg/anoma-app-sdk v2.0.1 for BNB Chain",
-      "descriptionEn": "Public GitHub discovery candidate: Shielded Multi-Receiver Payroll, AI Agent Payout Planner & 4-Key Onboarding Studio built on real @anomaorg/anoma-app-sdk v2.0.1 for BNB Chain",
-      "descriptionBasis": "github-repository-description",
-      "category": "developer",
-      "chain": "BNB Chain",
-      "type": "candidate",
-      "source": "https://github.com/newgodev/veilpay",
-      "website": "https://github.com/newgodev/veilpay",
-      "socialX": "",
-      "contractAddress": "",
-      "firstSeen": "2026-12-16",
-      "lastActivityAt": "2026-12-23",
-      "date": "2026-12-23",
-      "tags": [
-        "GitHub",
-        "Candidate",
-        "Unverified"
-      ],
-      "origins": [
-        "github"
-      ],
-      "origin": "github",
-      "recordIds": [
-        "github-1498558830"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "url": "https://github.com/newgodev/veilpay"
-        }
-      ],
-      "evidenceLevel": "repository-description",
-      "mintTypes": [],
-      "featured": false
     },
     {
       "id": "github-1498989722",
@@ -9286,8 +9324,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-26",
-      "lastActivityAt": "2026-12-29",
-      "date": "2026-12-29",
+      "lastActivityAt": "2026-12-30",
+      "date": "2026-12-30",
       "tags": [
         "GitHub",
         "Candidate",
@@ -9950,44 +9988,6 @@
         {
           "source": "github",
           "url": "https://github.com/CryptoYuyyy02/agent-atlas"
-        }
-      ],
-      "evidenceLevel": "repository-description",
-      "mintTypes": [],
-      "featured": false
-    },
-    {
-      "id": "github-1446804750",
-      "name": "chaink9-mcp",
-      "descriptionZh": "仓库「chaink9-mcp」公开介绍：ChainK9 MCP server: honeypot and token trap checks for AI agents on BNB Chain, Ethereum, Base, Arc and Solana (beta), paid per call with x402",
-      "descriptionEn": "Public GitHub discovery candidate: ChainK9 MCP server: honeypot and token trap checks for AI agents on BNB Chain, Ethereum, Base, Arc and Solana (beta), paid per call with x402",
-      "descriptionBasis": "github-repository-description",
-      "category": "developer",
-      "chain": "BNB Chain",
-      "type": "candidate",
-      "source": "https://github.com/ChainK9/chaink9-mcp",
-      "website": "https://github.com/ChainK9/chaink9-mcp",
-      "socialX": "",
-      "contractAddress": "",
-      "firstSeen": "2026-11-17",
-      "lastActivityAt": "2026-12-23",
-      "date": "2026-12-23",
-      "tags": [
-        "GitHub",
-        "Candidate",
-        "Unverified"
-      ],
-      "origins": [
-        "github"
-      ],
-      "origin": "github",
-      "recordIds": [
-        "github-1446804750"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "url": "https://github.com/ChainK9/chaink9-mcp"
         }
       ],
       "evidenceLevel": "repository-description",
@@ -15311,13 +15311,13 @@
       "category": "token",
       "chain": "BNB Chain",
       "type": "candidate",
-      "source": "https://dexscreener.com/bsc/0xcbc77d857d11d9a8407b6e580010540d885b0b40",
-      "website": "https://dexscreener.com/bsc/0xcbc77d857d11d9a8407b6e580010540d885b0b40",
+      "source": "https://dexscreener.com/bsc/0xa9ca5551c58e26ccec9c44426db948fdefb897d8086c4cefa5c64e9e9116f8c7",
+      "website": "https://dexscreener.com/bsc/0xa9ca5551c58e26ccec9c44426db948fdefb897d8086c4cefa5c64e9e9116f8c7",
       "socialX": "https://x.com/agenticinuai",
       "contractAddress": "0x7ffcf7b3b52adcc00c76f50ce2e37bf3c7e215dc",
       "firstSeen": "2026-11-03",
-      "lastActivityAt": "2026-10-20",
-      "date": "2026-10-20",
+      "lastActivityAt": "2026-11-03",
+      "date": "2026-11-03",
       "tags": [
         "DEX Screener",
         "Candidate",
@@ -15333,7 +15333,7 @@
       "sources": [
         {
           "source": "dex",
-          "url": "https://dexscreener.com/bsc/0xcbc77d857d11d9a8407b6e580010540d885b0b40"
+          "url": "https://dexscreener.com/bsc/0xa9ca5551c58e26ccec9c44426db948fdefb897d8086c4cefa5c64e9e9116f8c7"
         }
       ],
       "evidenceLevel": "early-lead",
@@ -15388,7 +15388,7 @@
         },
         {
           "source": "dex",
-          "url": "https://dexscreener.com/bsc/0xe013ed0da9e0e8776f7d29494e0d3cf4f29bd60e01c71974c6421930587e011d"
+          "url": "https://dexscreener.com/bsc/0x5177ff8870af5475d235f26d094aafd503eb73d7b201175d83199471aff38acf"
         }
       ],
       "evidenceLevel": "source-backed-product",
@@ -16027,6 +16027,6 @@
   },
   "candidateRecords": 465,
   "mergedGroups": 409,
-  "reviewCount": 329,
+  "reviewCount": 328,
   "methodology": "Conservative BSC-only identity merge on project-specific HTTPS site, exact GitHub repo or exact BSC contract; conflicting tokens and same-name cases stay separate. Source summaries are not audits or verification."
 }
