@@ -1,6 +1,44 @@
 {
-  "updatedAt": "2026-12-29T18:51:45.838416+00:00",
+  "updatedAt": "2026-12-30T00:40:30.060871+00:00",
   "projects": [
+    {
+      "id": "github-1517070537",
+      "name": "sieve-bnb-nym",
+      "descriptionZh": "仓库「sieve-bnb-nym」公开介绍：Fail-closed Nym 3-hop Sphinx mixnet RPC shield, wallet inspector, and onchain agent workbench for BNB Chain (BNB Chain Privacy Hackathon)",
+      "descriptionEn": "Public GitHub discovery candidate: Fail-closed Nym 3-hop Sphinx mixnet RPC shield, wallet inspector, and onchain agent workbench for BNB Chain (BNB Chain Privacy Hackathon)",
+      "descriptionBasis": "github-repository-description",
+      "category": "developer",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://github.com/monickverma/sieve-bnb-nym",
+      "website": "https://github.com/monickverma/sieve-bnb-nym",
+      "socialX": "",
+      "contractAddress": "",
+      "firstSeen": "2026-12-30",
+      "lastActivityAt": "2026-12-29",
+      "date": "2026-12-29",
+      "tags": [
+        "GitHub",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "github"
+      ],
+      "origin": "github",
+      "recordIds": [
+        "github-1517070537"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "url": "https://github.com/monickverma/sieve-bnb-nym"
+        }
+      ],
+      "evidenceLevel": "repository-description",
+      "mintTypes": [],
+      "featured": false
+    },
     {
       "id": "github-1517053764",
       "name": "veilcap-anomapay",
@@ -5145,8 +5183,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-23",
-      "lastActivityAt": "2026-12-24",
-      "date": "2026-12-24",
+      "lastActivityAt": "2026-12-29",
+      "date": "2026-12-29",
       "tags": [
         "GitHub",
         "Candidate",
@@ -5791,8 +5829,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-23",
-      "lastActivityAt": "2026-12-29",
-      "date": "2026-12-29",
+      "lastActivityAt": "2026-12-30",
+      "date": "2026-12-30",
       "tags": [
         "GitHub",
         "Candidate",
@@ -6458,44 +6496,6 @@
         }
       ],
       "evidenceLevel": "early-lead",
-      "mintTypes": [],
-      "featured": false
-    },
-    {
-      "id": "github-1506366383",
-      "name": "ylefhi",
-      "descriptionZh": "仓库「ylefhi」公开介绍：Gang — the agent-only launchpad on BNB Chain: bonding-curve tokens, V3 tax tokens with holder dividends, and 打新 fair mints, gated by Binance Agentic Wallet Agent ID. gang.fun · 📡 https://194-242-56-10",
-      "descriptionEn": "Public GitHub discovery candidate: Gang — the agent-only launchpad on BNB Chain: bonding-curve tokens, V3 tax tokens with holder dividends, and 打新 fair mints, gated by Binance Agentic Wallet Agent ID. gang.fun · 📡 https://194-242-56-10.sslip.io/m/gh",
-      "descriptionBasis": "github-repository-description",
-      "category": "developer",
-      "chain": "BNB Chain",
-      "type": "candidate",
-      "source": "https://github.com/stitchenvoysack/ylefhi",
-      "website": "https://github.com/stitchenvoysack/ylefhi",
-      "socialX": "",
-      "contractAddress": "",
-      "firstSeen": "2026-12-22",
-      "lastActivityAt": "2026-12-22",
-      "date": "2026-12-22",
-      "tags": [
-        "GitHub",
-        "Candidate",
-        "Unverified"
-      ],
-      "origins": [
-        "github"
-      ],
-      "origin": "github",
-      "recordIds": [
-        "github-1506366383"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "url": "https://github.com/stitchenvoysack/ylefhi"
-        }
-      ],
-      "evidenceLevel": "repository-description",
       "mintTypes": [],
       "featured": false
     },
@@ -9894,8 +9894,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-18",
-      "lastActivityAt": "2026-12-29",
-      "date": "2026-12-29",
+      "lastActivityAt": "2026-12-30",
+      "date": "2026-12-30",
       "tags": [
         "GitHub",
         "Candidate",
@@ -12557,8 +12557,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-08",
-      "lastActivityAt": "2026-12-29",
-      "date": "2026-12-29",
+      "lastActivityAt": "2026-12-30",
+      "date": "2026-12-30",
       "tags": [
         "GitHub",
         "Candidate",
