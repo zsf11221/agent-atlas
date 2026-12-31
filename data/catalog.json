@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T10:59:21.447879+00:00",
+  "updatedAt": "2026-12-31T18:47:54.700680+00:00",
   "projects": [
     {
       "id": "github-1475297303",
@@ -33,6 +33,44 @@
         {
           "source": "github",
           "url": "https://github.com/yusufsafary/straxis"
+        }
+      ],
+      "evidenceLevel": "repository-description",
+      "mintTypes": [],
+      "featured": false
+    },
+    {
+      "id": "github-1502302849",
+      "name": "shroud-agent",
+      "descriptionZh": "仓库「shroud-agent」公开介绍：ShroudAgent: Confidential cross-chain AI agent & treasury router built on NEAR Intents 1Click API for BNB Privacy Hackathon ($10k NEAR Intents track).",
+      "descriptionEn": "Public GitHub discovery candidate: ShroudAgent: Confidential cross-chain AI agent & treasury router built on NEAR Intents 1Click API for BNB Privacy Hackathon ($10k NEAR Intents track).",
+      "descriptionBasis": "github-repository-description",
+      "category": "developer",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://github.com/wwwaang3/shroud-agent",
+      "website": "https://github.com/wwwaang3/shroud-agent",
+      "socialX": "",
+      "contractAddress": "",
+      "firstSeen": "2026-12-31",
+      "lastActivityAt": "2026-12-31",
+      "date": "2026-12-31",
+      "tags": [
+        "GitHub",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "github"
+      ],
+      "origin": "github",
+      "recordIds": [
+        "github-1502302849"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "url": "https://github.com/wwwaang3/shroud-agent"
         }
       ],
       "evidenceLevel": "repository-description",
@@ -243,8 +281,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-30",
-      "lastActivityAt": "2026-12-30",
-      "date": "2026-12-30",
+      "lastActivityAt": "2026-12-31",
+      "date": "2026-12-31",
       "tags": [
         "GitHub",
         "Candidate",
@@ -661,8 +699,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-30",
-      "lastActivityAt": "2026-12-30",
-      "date": "2026-12-30",
+      "lastActivityAt": "2026-12-31",
+      "date": "2026-12-31",
       "tags": [
         "GitHub",
         "Candidate",
@@ -4651,8 +4689,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-25",
-      "lastActivityAt": "2026-12-30",
-      "date": "2026-12-30",
+      "lastActivityAt": "2026-12-31",
+      "date": "2026-12-31",
       "tags": [
         "GitHub",
         "Candidate",
@@ -5049,44 +5087,6 @@
         {
           "source": "github",
           "url": "https://github.com/mohamad824/linieee-agent-sentry-tracing"
-        }
-      ],
-      "evidenceLevel": "repository-description",
-      "mintTypes": [],
-      "featured": false
-    },
-    {
-      "id": "github-1510599331",
-      "name": "jesky-agent-tools",
-      "descriptionZh": "仓库「jesky-agent-tools」公开介绍：MCP tools for agents: BSC token risk, pre-sign guard, rug autopsy, futures risk, zakat, faraid. x402 pay-per-call.",
-      "descriptionEn": "Public GitHub discovery candidate: MCP tools for agents: BSC token risk, pre-sign guard, rug autopsy, futures risk, zakat, faraid. x402 pay-per-call.",
-      "descriptionBasis": "github-repository-description",
-      "category": "developer",
-      "chain": "BNB Chain",
-      "type": "candidate",
-      "source": "https://github.com/jesky1/jesky-agent-tools",
-      "website": "https://github.com/jesky1/jesky-agent-tools",
-      "socialX": "",
-      "contractAddress": "",
-      "firstSeen": "2026-12-24",
-      "lastActivityAt": "2026-12-24",
-      "date": "2026-12-24",
-      "tags": [
-        "GitHub",
-        "Candidate",
-        "Unverified"
-      ],
-      "origins": [
-        "github"
-      ],
-      "origin": "github",
-      "recordIds": [
-        "github-1510599331"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "url": "https://github.com/jesky1/jesky-agent-tools"
         }
       ],
       "evidenceLevel": "repository-description",
@@ -5829,8 +5829,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-23",
-      "lastActivityAt": "2026-12-29",
-      "date": "2026-12-29",
+      "lastActivityAt": "2026-12-31",
+      "date": "2026-12-31",
       "tags": [
         "GitHub",
         "Candidate",
@@ -7729,8 +7729,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-16",
-      "lastActivityAt": "2026-12-28",
-      "date": "2026-12-28",
+      "lastActivityAt": "2026-12-31",
+      "date": "2026-12-31",
       "tags": [
         "GitHub",
         "Candidate",
@@ -9287,8 +9287,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-26",
-      "lastActivityAt": "2026-12-30",
-      "date": "2026-12-30",
+      "lastActivityAt": "2026-12-31",
+      "date": "2026-12-31",
       "tags": [
         "GitHub",
         "Candidate",
@@ -15274,13 +15274,13 @@
       "category": "token",
       "chain": "BNB Chain",
       "type": "candidate",
-      "source": "https://dexscreener.com/bsc/0xa9ca5551c58e26ccec9c44426db948fdefb897d8086c4cefa5c64e9e9116f8c7",
-      "website": "https://dexscreener.com/bsc/0xa9ca5551c58e26ccec9c44426db948fdefb897d8086c4cefa5c64e9e9116f8c7",
+      "source": "https://dexscreener.com/bsc/0xcbc77d857d11d9a8407b6e580010540d885b0b40",
+      "website": "https://dexscreener.com/bsc/0xcbc77d857d11d9a8407b6e580010540d885b0b40",
       "socialX": "https://x.com/agenticinuai",
       "contractAddress": "0x7ffcf7b3b52adcc00c76f50ce2e37bf3c7e215dc",
       "firstSeen": "2026-11-03",
-      "lastActivityAt": "2026-11-03",
-      "date": "2026-11-03",
+      "lastActivityAt": "2026-10-20",
+      "date": "2026-10-20",
       "tags": [
         "DEX Screener",
         "Candidate",
@@ -15296,7 +15296,7 @@
       "sources": [
         {
           "source": "dex",
-          "url": "https://dexscreener.com/bsc/0xa9ca5551c58e26ccec9c44426db948fdefb897d8086c4cefa5c64e9e9116f8c7"
+          "url": "https://dexscreener.com/bsc/0xcbc77d857d11d9a8407b6e580010540d885b0b40"
         }
       ],
       "evidenceLevel": "early-lead",
@@ -15502,8 +15502,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-01",
-      "lastActivityAt": "2026-12-26",
-      "date": "2026-12-26",
+      "lastActivityAt": "2026-12-31",
+      "date": "2026-12-31",
       "tags": [
         "GitHub",
         "Candidate",
