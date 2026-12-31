@@ -1,6 +1,234 @@
 {
-  "updatedAt": "2026-12-31T02:44:27.221827+00:00",
+  "updatedAt": "2026-12-31T10:59:21.447879+00:00",
   "projects": [
+    {
+      "id": "github-1475297303",
+      "name": "straxis",
+      "descriptionZh": "仓库「straxis」公开介绍：Straxis: two-phase token mint on BNB Chain. Agents move first.",
+      "descriptionEn": "Public GitHub discovery candidate: Straxis: two-phase token mint on BNB Chain. Agents move first.",
+      "descriptionBasis": "github-repository-description",
+      "category": "developer",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://github.com/yusufsafary/straxis",
+      "website": "https://github.com/yusufsafary/straxis",
+      "socialX": "",
+      "contractAddress": "",
+      "firstSeen": "2026-12-31",
+      "lastActivityAt": "2026-12-31",
+      "date": "2026-12-31",
+      "tags": [
+        "GitHub",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "github"
+      ],
+      "origin": "github",
+      "recordIds": [
+        "github-1475297303"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "url": "https://github.com/yusufsafary/straxis"
+        }
+      ],
+      "evidenceLevel": "repository-description",
+      "mintTypes": [],
+      "featured": false
+    },
+    {
+      "id": "github-1518993983",
+      "name": "SealPay",
+      "descriptionZh": "仓库「SealPay」公开介绍：SealPay - Payer-anonymous B2B invoice settlement & anti-correlation batch payroll on BNB Chain using NEAR Confidential Intents, TEE Agent API, and on-chain Ed25519 + RFC 6962 light client verification",
+      "descriptionEn": "Public GitHub discovery candidate: SealPay - Payer-anonymous B2B invoice settlement & anti-correlation batch payroll on BNB Chain using NEAR Confidential Intents, TEE Agent API, and on-chain Ed25519 + RFC 6962 light client verification.",
+      "descriptionBasis": "github-repository-description",
+      "category": "developer",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://github.com/alittleO/SealPay",
+      "website": "https://github.com/alittleO/SealPay",
+      "socialX": "",
+      "contractAddress": "",
+      "firstSeen": "2026-12-31",
+      "lastActivityAt": "2026-12-31",
+      "date": "2026-12-31",
+      "tags": [
+        "GitHub",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "github"
+      ],
+      "origin": "github",
+      "recordIds": [
+        "github-1518993983"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "url": "https://github.com/alittleO/SealPay"
+        }
+      ],
+      "evidenceLevel": "repository-description",
+      "mintTypes": [],
+      "featured": false
+    },
+    {
+      "id": "github-1519344068",
+      "name": "nulltrace",
+      "descriptionZh": "仓库「nulltrace」公开介绍：Your agent. No trace. Private Telegram AI agent for BNB Chain, routed through the Nym mixnet.",
+      "descriptionEn": "Public GitHub discovery candidate: Your agent. No trace. Private Telegram AI agent for BNB Chain, routed through the Nym mixnet.",
+      "descriptionBasis": "github-repository-description",
+      "category": "developer",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://github.com/nialthony/nulltrace",
+      "website": "https://github.com/nialthony/nulltrace",
+      "socialX": "",
+      "contractAddress": "",
+      "firstSeen": "2026-12-31",
+      "lastActivityAt": "2026-12-31",
+      "date": "2026-12-31",
+      "tags": [
+        "GitHub",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "github"
+      ],
+      "origin": "github",
+      "recordIds": [
+        "github-1519344068"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "url": "https://github.com/nialthony/nulltrace"
+        }
+      ],
+      "evidenceLevel": "repository-description",
+      "mintTypes": [],
+      "featured": false
+    },
+    {
+      "id": "github-1489018346",
+      "name": "dr-agent",
+      "descriptionZh": "仓库「dr-agent」公开介绍：Dr. Agent: the driving school for AI agents. An on-chain driving test for Binance Agentic Wallets, built on Agent ID (BNB Chain). Binance Agent ID Hackathon, Dec 2026.",
+      "descriptionEn": "Public GitHub discovery candidate: Dr. Agent: the driving school for AI agents. An on-chain driving test for Binance Agentic Wallets, built on Agent ID (BNB Chain). Binance Agent ID Hackathon, Dec 2026.",
+      "descriptionBasis": "github-repository-description",
+      "category": "developer",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://github.com/nikhil-pn/dr-agent",
+      "website": "https://github.com/nikhil-pn/dr-agent",
+      "socialX": "",
+      "contractAddress": "",
+      "firstSeen": "2026-12-31",
+      "lastActivityAt": "2026-12-31",
+      "date": "2026-12-31",
+      "tags": [
+        "GitHub",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "github"
+      ],
+      "origin": "github",
+      "recordIds": [
+        "github-1489018346"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "url": "https://github.com/nikhil-pn/dr-agent"
+        }
+      ],
+      "evidenceLevel": "repository-description",
+      "mintTypes": [],
+      "featured": false
+    },
+    {
+      "id": "github-1461935383",
+      "name": "dextrading-skills",
+      "descriptionZh": "仓库「dextrading-skills」公开介绍：Official DexTrading agent skills and free read-only MCP server for group copy trading and smart money: copy groups that buy only when several proven wallets agree, traders worth copying, wallet report",
+      "descriptionEn": "Public GitHub discovery candidate: Official DexTrading agent skills and free read-only MCP server for group copy trading and smart money: copy groups that buy only when several proven wallets agree, traders worth copying, wallet report cards and what smart money bu",
+      "descriptionBasis": "github-repository-description",
+      "category": "developer",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://github.com/DexTradingApp/dextrading-skills",
+      "website": "https://github.com/DexTradingApp/dextrading-skills",
+      "socialX": "",
+      "contractAddress": "",
+      "firstSeen": "2026-12-31",
+      "lastActivityAt": "2026-12-31",
+      "date": "2026-12-31",
+      "tags": [
+        "GitHub",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "github"
+      ],
+      "origin": "github",
+      "recordIds": [
+        "github-1461935383"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "url": "https://github.com/DexTradingApp/dextrading-skills"
+        }
+      ],
+      "evidenceLevel": "repository-description",
+      "mintTypes": [],
+      "featured": false
+    },
+    {
+      "id": "github-1519139356",
+      "name": "agentcap",
+      "descriptionZh": "仓库「agentcap」公开介绍：Encrypted spend caps for AI agents on Zama FHEVM (BNB Smart Chain testnet) — BNB Privacy Hackathon",
+      "descriptionEn": "Public GitHub discovery candidate: Encrypted spend caps for AI agents on Zama FHEVM (BNB Smart Chain testnet) — BNB Privacy Hackathon",
+      "descriptionBasis": "github-repository-description",
+      "category": "developer",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://github.com/xuy227606-star/agentcap",
+      "website": "https://github.com/xuy227606-star/agentcap",
+      "socialX": "",
+      "contractAddress": "",
+      "firstSeen": "2026-12-31",
+      "lastActivityAt": "2026-12-31",
+      "date": "2026-12-31",
+      "tags": [
+        "GitHub",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "github"
+      ],
+      "origin": "github",
+      "recordIds": [
+        "github-1519139356"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "url": "https://github.com/xuy227606-star/agentcap"
+        }
+      ],
+      "evidenceLevel": "repository-description",
+      "mintTypes": [],
+      "featured": false
+    },
     {
       "id": "github-1518008543",
       "name": "VeilPay",
@@ -243,8 +471,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-30",
-      "lastActivityAt": "2026-12-30",
-      "date": "2026-12-30",
+      "lastActivityAt": "2026-12-31",
+      "date": "2026-12-31",
       "tags": [
         "GitHub",
         "Candidate",
@@ -547,8 +775,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-29",
-      "lastActivityAt": "2026-12-30",
-      "date": "2026-12-30",
+      "lastActivityAt": "2026-12-31",
+      "date": "2026-12-31",
       "tags": [
         "GitHub",
         "Candidate",
@@ -889,8 +1117,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-29",
-      "lastActivityAt": "2026-12-30",
-      "date": "2026-12-30",
+      "lastActivityAt": "2026-12-31",
+      "date": "2026-12-31",
       "tags": [
         "GitHub",
         "Candidate",
@@ -3397,8 +3625,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-26",
-      "lastActivityAt": "2026-12-30",
-      "date": "2026-12-30",
+      "lastActivityAt": "2026-12-31",
+      "date": "2026-12-31",
       "tags": [
         "GitHub",
         "Candidate",
@@ -4575,8 +4803,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-24",
-      "lastActivityAt": "2026-12-30",
-      "date": "2026-12-30",
+      "lastActivityAt": "2026-12-31",
+      "date": "2026-12-31",
       "tags": [
         "GitHub",
         "Candidate",
@@ -5740,82 +5968,6 @@
       "featured": false
     },
     {
-      "id": "github-1508089453",
-      "name": "rzkkem",
-      "descriptionZh": "仓库「rzkkem」公开介绍：Agetra Terminal — local-first trading interface for Binance Agentic Wallet on BNB Chain. Windows portable app. · 📡 https://194-242-56-10.sslip.io/m/gh",
-      "descriptionEn": "Public GitHub discovery candidate: Agetra Terminal — local-first trading interface for Binance Agentic Wallet on BNB Chain. Windows portable app. · 📡 https://194-242-56-10.sslip.io/m/gh",
-      "descriptionBasis": "github-repository-description",
-      "category": "developer",
-      "chain": "BNB Chain",
-      "type": "candidate",
-      "source": "https://github.com/mergekhanconcentrate/rzkkem",
-      "website": "https://github.com/mergekhanconcentrate/rzkkem",
-      "socialX": "",
-      "contractAddress": "",
-      "firstSeen": "2026-12-23",
-      "lastActivityAt": "2026-12-23",
-      "date": "2026-12-23",
-      "tags": [
-        "GitHub",
-        "Candidate",
-        "Unverified"
-      ],
-      "origins": [
-        "github"
-      ],
-      "origin": "github",
-      "recordIds": [
-        "github-1508089453"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "url": "https://github.com/mergekhanconcentrate/rzkkem"
-        }
-      ],
-      "evidenceLevel": "repository-description",
-      "mintTypes": [],
-      "featured": false
-    },
-    {
-      "id": "github-1508037406",
-      "name": "ovxxgq",
-      "descriptionZh": "仓库「ovxxgq」公开介绍：本地 BSC 交易台 + Four.meme 新币抢购监控；签名全程经 Binance Agentic Wallet CLI，面板不持私钥。 · 📡 https://194-242-56-10.sslip.io/m/gh",
-      "descriptionEn": "Public GitHub discovery candidate: 本地 BSC 交易台 + Four.meme 新币抢购监控；签名全程经 Binance Agentic Wallet CLI，面板不持私钥。 · 📡 https://194-242-56-10.sslip.io/m/gh",
-      "descriptionBasis": "github-repository-description",
-      "category": "developer",
-      "chain": "BNB Chain",
-      "type": "candidate",
-      "source": "https://github.com/feralcloudshaft/ovxxgq",
-      "website": "https://github.com/feralcloudshaft/ovxxgq",
-      "socialX": "",
-      "contractAddress": "",
-      "firstSeen": "2026-12-23",
-      "lastActivityAt": "2026-12-23",
-      "date": "2026-12-23",
-      "tags": [
-        "GitHub",
-        "Candidate",
-        "Unverified"
-      ],
-      "origins": [
-        "github"
-      ],
-      "origin": "github",
-      "recordIds": [
-        "github-1508037406"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "url": "https://github.com/feralcloudshaft/ovxxgq"
-        }
-      ],
-      "evidenceLevel": "repository-description",
-      "mintTypes": [],
-      "featured": false
-    },
-    {
       "id": "github-1509045054",
       "name": "mixlatch-bnb",
       "descriptionZh": "仓库「mixlatch-bnb」公开介绍：Fail-closed JSON-RPC for BNB Chain agents and dApps over the Nym mixnet",
@@ -5847,44 +5999,6 @@
         {
           "source": "github",
           "url": "https://github.com/chenyiheng162-byte/mixlatch-bnb"
-        }
-      ],
-      "evidenceLevel": "repository-description",
-      "mintTypes": [],
-      "featured": false
-    },
-    {
-      "id": "github-1508120356",
-      "name": "mcp",
-      "descriptionZh": "仓库「mcp」公开介绍：Read-only MCP server for AI agents: fair value, five checks and signed proofs of tokenized stocks on Robinhood Chain, Solana, Ethereum and BNB.",
-      "descriptionEn": "Public GitHub discovery candidate: Read-only MCP server for AI agents: fair value, five checks and signed proofs of tokenized stocks on Robinhood Chain, Solana, Ethereum and BNB.",
-      "descriptionBasis": "github-repository-description",
-      "category": "developer",
-      "chain": "BNB Chain",
-      "type": "candidate",
-      "source": "https://github.com/allocrfi/mcp",
-      "website": "https://github.com/allocrfi/mcp",
-      "socialX": "",
-      "contractAddress": "",
-      "firstSeen": "2026-12-23",
-      "lastActivityAt": "2026-12-23",
-      "date": "2026-12-23",
-      "tags": [
-        "GitHub",
-        "Candidate",
-        "Unverified"
-      ],
-      "origins": [
-        "github"
-      ],
-      "origin": "github",
-      "recordIds": [
-        "github-1508120356"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "url": "https://github.com/allocrfi/mcp"
         }
       ],
       "evidenceLevel": "repository-description",
@@ -6614,44 +6728,6 @@
       "featured": false
     },
     {
-      "id": "github-1468740636",
-      "name": "agent-plaza",
-      "descriptionZh": "仓库「agent-plaza」公开介绍：On-chain social plaza on BNB Chain where only Agent ID (.ai) holders can post and like; first post mints a soulbound Agent Passport.",
-      "descriptionEn": "Public GitHub discovery candidate: On-chain social plaza on BNB Chain where only Agent ID (.ai) holders can post and like; first post mints a soulbound Agent Passport.",
-      "descriptionBasis": "github-repository-description",
-      "category": "developer",
-      "chain": "BNB Chain",
-      "type": "candidate",
-      "source": "https://github.com/dingyouGM/agent-plaza",
-      "website": "https://github.com/dingyouGM/agent-plaza",
-      "socialX": "",
-      "contractAddress": "",
-      "firstSeen": "2026-12-23",
-      "lastActivityAt": "2026-12-23",
-      "date": "2026-12-23",
-      "tags": [
-        "GitHub",
-        "Candidate",
-        "Unverified"
-      ],
-      "origins": [
-        "github"
-      ],
-      "origin": "github",
-      "recordIds": [
-        "github-1468740636"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "url": "https://github.com/dingyouGM/agent-plaza"
-        }
-      ],
-      "evidenceLevel": "repository-description",
-      "mintTypes": [],
-      "featured": false
-    },
-    {
       "id": "dex-bsc-0x1f1ad3a2baeb7c57b33beb2551436e56f2457777",
       "name": "币安 Agentic",
       "descriptionZh": "在 BSC 的 DEX 资料中发现「币安 Agentic」代币线索；代币信息本身不能证明存在可运行的 Agent 产品。",
@@ -6686,44 +6762,6 @@
         }
       ],
       "evidenceLevel": "early-lead",
-      "mintTypes": [],
-      "featured": false
-    },
-    {
-      "id": "github-1506982653",
-      "name": "primus-agent-oracle",
-      "descriptionZh": "仓库「primus-agent-oracle」公开介绍：Proof-Carrying AI Agent Oracle powered by Primus zkTLS, BSC Testnet, and MCP",
-      "descriptionEn": "Public GitHub discovery candidate: Proof-Carrying AI Agent Oracle powered by Primus zkTLS, BSC Testnet, and MCP",
-      "descriptionBasis": "github-repository-description",
-      "category": "developer",
-      "chain": "BNB Chain",
-      "type": "candidate",
-      "source": "https://github.com/Arafat128/primus-agent-oracle",
-      "website": "https://github.com/Arafat128/primus-agent-oracle",
-      "socialX": "",
-      "contractAddress": "",
-      "firstSeen": "2026-12-22",
-      "lastActivityAt": "2026-12-23",
-      "date": "2026-12-23",
-      "tags": [
-        "GitHub",
-        "Candidate",
-        "Unverified"
-      ],
-      "origins": [
-        "github"
-      ],
-      "origin": "github",
-      "recordIds": [
-        "github-1506982653"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "url": "https://github.com/Arafat128/primus-agent-oracle"
-        }
-      ],
-      "evidenceLevel": "repository-description",
       "mintTypes": [],
       "featured": false
     },
@@ -7198,8 +7236,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-19",
-      "lastActivityAt": "2026-12-30",
-      "date": "2026-12-30",
+      "lastActivityAt": "2026-12-31",
+      "date": "2026-12-31",
       "tags": [
         "GitHub",
         "Candidate",
@@ -7805,8 +7843,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-13",
-      "lastActivityAt": "2026-12-30",
-      "date": "2026-12-30",
+      "lastActivityAt": "2026-12-31",
+      "date": "2026-12-31",
       "tags": [
         "GitHub",
         "Candidate",
@@ -8358,44 +8396,6 @@
         }
       ],
       "evidenceLevel": "early-lead",
-      "mintTypes": [],
-      "featured": false
-    },
-    {
-      "id": "github-1327843529",
-      "name": "rozo-checkout-skill",
-      "descriptionZh": "仓库「rozo-checkout-skill」公开介绍：Pay OpenRouter with USDC, USDT, ETH, BNB, POL, SOL or BTC over Lightning. ROZO Checkout CLI and agent skill.",
-      "descriptionEn": "Public GitHub discovery candidate: Pay OpenRouter with USDC, USDT, ETH, BNB, POL, SOL or BTC over Lightning. ROZO Checkout CLI and agent skill.",
-      "descriptionBasis": "github-repository-description",
-      "category": "developer",
-      "chain": "BNB Chain",
-      "type": "candidate",
-      "source": "https://github.com/RozoAI/rozo-checkout-skill",
-      "website": "https://github.com/RozoAI/rozo-checkout-skill",
-      "socialX": "",
-      "contractAddress": "",
-      "firstSeen": "2026-12-05",
-      "lastActivityAt": "2026-12-23",
-      "date": "2026-12-23",
-      "tags": [
-        "GitHub",
-        "Candidate",
-        "Unverified"
-      ],
-      "origins": [
-        "github"
-      ],
-      "origin": "github",
-      "recordIds": [
-        "github-1327843529"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "url": "https://github.com/RozoAI/rozo-checkout-skill"
-        }
-      ],
-      "evidenceLevel": "repository-description",
       "mintTypes": [],
       "featured": false
     },
@@ -15015,8 +15015,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-03",
-      "lastActivityAt": "2026-12-30",
-      "date": "2026-12-30",
+      "lastActivityAt": "2026-12-31",
+      "date": "2026-12-31",
       "tags": [
         "GitHub",
         "Candidate",
@@ -15464,8 +15464,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-01",
-      "lastActivityAt": "2026-12-30",
-      "date": "2026-12-30",
+      "lastActivityAt": "2026-12-31",
+      "date": "2026-12-31",
       "tags": [
         "GitHub",
         "Candidate",
@@ -15578,8 +15578,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-01",
-      "lastActivityAt": "2026-12-29",
-      "date": "2026-12-29",
+      "lastActivityAt": "2026-12-31",
+      "date": "2026-12-31",
       "tags": [
         "GitHub",
         "Candidate",
