@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T22:07:08.043388+00:00",
+  "updatedAt": "2026-12-31T02:44:27.221827+00:00",
   "projects": [
     {
       "id": "github-1518008543",
@@ -2295,8 +2295,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-27",
-      "lastActivityAt": "2026-12-30",
-      "date": "2026-12-30",
+      "lastActivityAt": "2026-12-31",
+      "date": "2026-12-31",
       "tags": [
         "GitHub",
         "Candidate",
@@ -6741,8 +6741,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-22",
-      "lastActivityAt": "2026-12-30",
-      "date": "2026-12-30",
+      "lastActivityAt": "2026-12-31",
+      "date": "2026-12-31",
       "tags": [
         "GitHub",
         "Candidate",
@@ -7007,8 +7007,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-21",
-      "lastActivityAt": "2026-12-24",
-      "date": "2026-12-24",
+      "lastActivityAt": "2026-12-31",
+      "date": "2026-12-31",
       "tags": [
         "GitHub",
         "Candidate",
@@ -7019,7 +7019,8 @@
       ],
       "origin": "github",
       "recordIds": [
-        "github-1505182168"
+        "github-1505182168",
+        "github-1518808792"
       ],
       "sources": [
         {
@@ -7349,8 +7350,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-18",
-      "lastActivityAt": "2026-12-30",
-      "date": "2026-12-30",
+      "lastActivityAt": "2026-12-31",
+      "date": "2026-12-31",
       "tags": [
         "GitHub",
         "Candidate",
@@ -7463,8 +7464,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-17",
-      "lastActivityAt": "2026-12-30",
-      "date": "2026-12-30",
+      "lastActivityAt": "2026-12-31",
+      "date": "2026-12-31",
       "tags": [
         "GitHub",
         "Candidate",
@@ -7746,44 +7747,6 @@
         {
           "source": "github",
           "url": "https://github.com/mahofmahof/cloak-vault"
-        }
-      ],
-      "evidenceLevel": "repository-description",
-      "mintTypes": [],
-      "featured": false
-    },
-    {
-      "id": "github-1478100066",
-      "name": "upc-llm-course",
-      "descriptionZh": "仓库「upc-llm-course」公开介绍：UPC/BSC course: Transformers, LLMs, RAG and Agents — exercises",
-      "descriptionEn": "Public GitHub discovery candidate: UPC/BSC course: Transformers, LLMs, RAG and Agents — exercises",
-      "descriptionBasis": "github-repository-description",
-      "category": "developer",
-      "chain": "BNB Chain",
-      "type": "candidate",
-      "source": "https://github.com/mikelnavarrohuarte/upc-llm-course",
-      "website": "https://github.com/mikelnavarrohuarte/upc-llm-course",
-      "socialX": "",
-      "contractAddress": "",
-      "firstSeen": "2026-12-15",
-      "lastActivityAt": "2026-12-23",
-      "date": "2026-12-23",
-      "tags": [
-        "GitHub",
-        "Candidate",
-        "Unverified"
-      ],
-      "origins": [
-        "github"
-      ],
-      "origin": "github",
-      "recordIds": [
-        "github-1478100066"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "url": "https://github.com/mikelnavarrohuarte/upc-llm-course"
         }
       ],
       "evidenceLevel": "repository-description",
@@ -9400,8 +9363,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-25",
-      "lastActivityAt": "2026-12-29",
-      "date": "2026-12-29",
+      "lastActivityAt": "2026-12-31",
+      "date": "2026-12-31",
       "tags": [
         "GitHub",
         "Candidate",
@@ -9628,8 +9591,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-22",
-      "lastActivityAt": "2026-12-30",
-      "date": "2026-12-30",
+      "lastActivityAt": "2026-12-31",
+      "date": "2026-12-31",
       "tags": [
         "GitHub",
         "Candidate",
@@ -9742,8 +9705,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-21",
-      "lastActivityAt": "2026-12-30",
-      "date": "2026-12-30",
+      "lastActivityAt": "2026-12-31",
+      "date": "2026-12-31",
       "tags": [
         "GitHub",
         "Candidate",
@@ -9970,8 +9933,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-18",
-      "lastActivityAt": "2026-12-30",
-      "date": "2026-12-30",
+      "lastActivityAt": "2026-12-31",
+      "date": "2026-12-31",
       "tags": [
         "GitHub",
         "Candidate",
@@ -12595,8 +12558,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-08",
-      "lastActivityAt": "2026-12-30",
-      "date": "2026-12-30",
+      "lastActivityAt": "2026-12-31",
+      "date": "2026-12-31",
       "tags": [
         "GitHub",
         "Candidate",
@@ -15577,8 +15540,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-01",
-      "lastActivityAt": "2026-12-30",
-      "date": "2026-12-30",
+      "lastActivityAt": "2026-12-31",
+      "date": "2026-12-31",
       "tags": [
         "GitHub",
         "Candidate",
@@ -15653,8 +15616,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-01",
-      "lastActivityAt": "2026-12-30",
-      "date": "2026-12-30",
+      "lastActivityAt": "2026-12-31",
+      "date": "2026-12-31",
       "tags": [
         "GitHub",
         "Candidate",
@@ -16026,7 +15989,7 @@
     "mint": 25
   },
   "candidateRecords": 465,
-  "mergedGroups": 409,
+  "mergedGroups": 408,
   "reviewCount": 327,
   "methodology": "Conservative BSC-only identity merge on project-specific HTTPS site, exact GitHub repo or exact BSC contract; conflicting tokens and same-name cases stay separate. Source summaries are not audits or verification."
 }
