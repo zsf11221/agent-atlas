@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T00:39:32.016293+00:00",
+  "updatedAt": "2027-01-01T08:23:53.563638+00:00",
   "items": [
     {
       "id": "x-post-2121420724619575525",
@@ -1845,6 +1845,15 @@
       ],
       "reason": "same-site-different-BSC-contracts-review-before-merge",
       "source": "https://dexscreener.com/bsc/0xcdd9326dcdd8e0b8401436ce50ceb84bedc3ffff"
+    },
+    {
+      "name": "anomapay-agent-desk",
+      "reason": "same-name-different-identity-review",
+      "recordIds": [
+        "github-1500943745",
+        "github-1520313142"
+      ],
+      "source": "https://github.com/mumuAP/anomapay-agent-desk"
     },
     {
       "name": "nyxshield-bnb-nym",
