@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T17:27:52.565869+00:00",
+  "updatedAt": "2027-01-01T23:40:51.636391+00:00",
   "items": [
     {
       "id": "x-post-2121420724619575525",
@@ -1983,7 +1983,8 @@
       "reason": "same-name-different-identity-review",
       "recordIds": [
         "dex-bsc-0x433b36cdc355a1e5040db30e4eb56c6b16a37777",
-        "dex-bsc-0x4537668dbd87d96d84be92d0528e293849347777"
+        "dex-bsc-0x4537668dbd87d96d84be92d0528e293849347777",
+        "dex-bsc-0xca520000000000000000004aed80a4444ea57777"
       ],
       "source": "https://dexscreener.com/bsc/0x7c9eff6f0ca4b8cd38130eb4af9a3d676569e907"
     },

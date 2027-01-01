@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T17:27:51.888990+00:00",
+  "updatedAt": "2027-01-01T23:40:50.026207+00:00",
   "methodology": "DEX Screener metadata + BNB Chain official source mentions. Candidate is NOT a verified Agent, free mint, endorsement, or safety audit. firstSeen is Atlas collection time, not a launch date.",
   "sources": {
     "profiles": {
@@ -12,19 +12,19 @@
     },
     "search-agent": {
       "ok": true,
-      "qualified": 2
+      "qualified": 3
     },
     "search-agentic": {
       "ok": true,
-      "qualified": 5
+      "qualified": 7
     },
     "bnbchain-official": {
       "ok": true,
       "qualified": 8
     }
   },
-  "newCount": 0,
-  "changedCount": 1,
+  "newCount": 2,
+  "changedCount": 0,
   "projects": [
     {
       "id": "bnb-official-mention-pieverse",
@@ -244,6 +244,62 @@
       "firstSeen": "2027-01-01",
       "lastCheckedAt": "2027-01-01T00:39:30.113104+00:00",
       "discoverySource": "dexscreener-search-agent",
+      "verification": "token-metadata-only"
+    },
+    {
+      "id": "dex-bsc-0x90b1d72bf11b1ab9dca72e846ef9f78848667777",
+      "name": "Agentic Bnb",
+      "symbol": "AGENTIC",
+      "category": "token",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "stage": "unverified",
+      "source": "https://dexscreener.com/bsc/0x18fe998f9767c4c2ad091a348c6546229603e6fb",
+      "website": "https://dexscreener.com/bsc/0x18fe998f9767c4c2ad091a348c6546229603e6fb",
+      "socialX": "",
+      "contractAddress": "0x90B1d72bf11B1aB9dCa72E846ef9F78848667777",
+      "descriptionZh": "DEX Screener 发现的 BSC Agent 主题代币线索。项目的 AI Agent 功能及安全性未经独立核验。",
+      "descriptionEn": "BSC agent-themed token lead from DEX Screener. Agent functionality and safety have not been independently verified.",
+      "tags": [
+        "DEX Screener",
+        "Candidate",
+        "Unverified"
+      ],
+      "mint": "unknown",
+      "evidence": "DEX Screener public profile or pair metadata only; token listing does not establish an AI Agent product.",
+      "date": "2027-01-01",
+      "projectCreatedAt": "2027-01-01",
+      "firstSeen": "2027-01-01",
+      "lastCheckedAt": "2027-01-01T23:40:50.026207+00:00",
+      "discoverySource": "dexscreener-search-agentic",
+      "verification": "token-metadata-only"
+    },
+    {
+      "id": "dex-bsc-0xca520000000000000000004aed80a4444ea57777",
+      "name": "Nemotron Agentic AI",
+      "symbol": "Nemotron",
+      "category": "token",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "stage": "unverified",
+      "source": "https://dexscreener.com/bsc/0x6bb62f18de3fb4a3ee3ddaf3297252a189ce60a0",
+      "website": "https://dexscreener.com/bsc/0x6bb62f18de3fb4a3ee3ddaf3297252a189ce60a0",
+      "socialX": "",
+      "contractAddress": "0xCa520000000000000000004AED80a4444Ea57777",
+      "descriptionZh": "DEX Screener 发现的 BSC Agent 主题代币线索。项目的 AI Agent 功能及安全性未经独立核验。",
+      "descriptionEn": "BSC agent-themed token lead from DEX Screener. Agent functionality and safety have not been independently verified.",
+      "tags": [
+        "DEX Screener",
+        "Candidate",
+        "Unverified"
+      ],
+      "mint": "unknown",
+      "evidence": "DEX Screener public profile or pair metadata only; token listing does not establish an AI Agent product.",
+      "date": "2027-01-01",
+      "projectCreatedAt": "2027-01-01",
+      "firstSeen": "2027-01-01",
+      "lastCheckedAt": "2027-01-01T23:40:50.026207+00:00",
+      "discoverySource": "dexscreener-search-agentic",
       "verification": "token-metadata-only"
     },
     {
