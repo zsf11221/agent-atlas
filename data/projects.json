@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T18:47:50.315691+00:00",
+  "updatedAt": "2027-01-01T00:39:25.975492+00:00",
   "methodology": "Curated ecosystem sources plus public GitHub discovery. GitHub candidates are NOT independently verified; no automatic contract, mint or social audit.",
   "projects": [
     {
@@ -272,7 +272,7 @@
       "date": "2026-11-08",
       "firstSeen": "2026-11-08",
       "lastCheckedAt": "2026-11-08T18:50:42.956637+00:00",
-      "lastActivityAt": "2026-12-31",
+      "lastActivityAt": "2027-01-01",
       "discoverySource": "github-search",
       "verification": "repository-exists-only",
       "githubStars": 0
@@ -1223,33 +1223,6 @@
       "githubStars": 0
     },
     {
-      "id": "github-1508909644",
-      "name": "carla-urban-driving-rl",
-      "symbol": "GH",
-      "category": "developer",
-      "chain": "BNB Chain (unverified)",
-      "type": "candidate",
-      "stage": "unverified",
-      "source": "https://github.com/kondim23/carla-urban-driving-rl",
-      "website": "https://github.com/kondim23/carla-urban-driving-rl",
-      "descriptionZh": "GitHub 公开候选项目：End-to-end reinforcement learning for urban driving in CARLA: a PPO agent (Ray RLlib, PyTorch) that drives from segmentation cameras. A rebuild of my BSc thesis, in progress.",
-      "descriptionEn": "Public GitHub discovery candidate: End-to-end reinforcement learning for urban driving in CARLA: a PPO agent (Ray RLlib, PyTorch) that drives from segmentation cameras. A rebuild of my BSc thesis, in progress.",
-      "tags": [
-        "GitHub",
-        "Candidate",
-        "Unverified"
-      ],
-      "mint": "unknown",
-      "evidence": "GitHub public repository metadata; independent verification pending",
-      "date": "2026-12-23",
-      "firstSeen": "2026-12-23",
-      "lastCheckedAt": "2026-12-23T22:58:51.232987+00:00",
-      "lastActivityAt": "2026-12-30",
-      "discoverySource": "github-search",
-      "verification": "repository-exists-only",
-      "githubStars": 0
-    },
-    {
       "id": "github-1516424063",
       "name": "bnb-nym-agent-shield",
       "symbol": "GH",
@@ -1271,6 +1244,60 @@
       "date": "2026-12-29",
       "firstSeen": "2026-12-29",
       "lastCheckedAt": "2026-12-29T11:01:34.183661+00:00",
+      "lastActivityAt": "2026-12-31",
+      "discoverySource": "github-search",
+      "verification": "repository-exists-only",
+      "githubStars": 0
+    },
+    {
+      "id": "github-1511901939",
+      "name": "post-quantum-agents",
+      "symbol": "GH",
+      "category": "developer",
+      "chain": "BNB Chain (unverified)",
+      "type": "candidate",
+      "stage": "unverified",
+      "source": "https://github.com/CEMBNBLAB/post-quantum-agents",
+      "website": "https://github.com/CEMBNBLAB/post-quantum-agents",
+      "descriptionZh": "GitHub 公开候选项目：Post-quantum (ML-DSA) agents and private shared vaults on BNB Smart Chain testnet",
+      "descriptionEn": "Public GitHub discovery candidate: Post-quantum (ML-DSA) agents and private shared vaults on BNB Smart Chain testnet",
+      "tags": [
+        "GitHub",
+        "Candidate",
+        "Unverified"
+      ],
+      "mint": "unknown",
+      "evidence": "GitHub public repository metadata; independent verification pending",
+      "date": "2026-12-25",
+      "firstSeen": "2026-12-26",
+      "lastCheckedAt": "2026-12-26T00:00:26.256588+00:00",
+      "lastActivityAt": "2026-12-31",
+      "discoverySource": "github-search",
+      "verification": "repository-exists-only",
+      "githubStars": 0
+    },
+    {
+      "id": "github-1508909644",
+      "name": "carla-urban-driving-rl",
+      "symbol": "GH",
+      "category": "developer",
+      "chain": "BNB Chain (unverified)",
+      "type": "candidate",
+      "stage": "unverified",
+      "source": "https://github.com/kondim23/carla-urban-driving-rl",
+      "website": "https://github.com/kondim23/carla-urban-driving-rl",
+      "descriptionZh": "GitHub 公开候选项目：End-to-end reinforcement learning for urban driving in CARLA: a PPO agent (Ray RLlib, PyTorch) that drives from segmentation cameras. A rebuild of my BSc thesis, in progress.",
+      "descriptionEn": "Public GitHub discovery candidate: End-to-end reinforcement learning for urban driving in CARLA: a PPO agent (Ray RLlib, PyTorch) that drives from segmentation cameras. A rebuild of my BSc thesis, in progress.",
+      "tags": [
+        "GitHub",
+        "Candidate",
+        "Unverified"
+      ],
+      "mint": "unknown",
+      "evidence": "GitHub public repository metadata; independent verification pending",
+      "date": "2026-12-23",
+      "firstSeen": "2026-12-23",
+      "lastCheckedAt": "2026-12-23T22:58:51.232987+00:00",
       "lastActivityAt": "2026-12-30",
       "discoverySource": "github-search",
       "verification": "repository-exists-only",
@@ -1406,33 +1433,6 @@
       "date": "2026-12-30",
       "firstSeen": "2026-12-30",
       "lastCheckedAt": "2026-12-30T07:55:45.878317+00:00",
-      "lastActivityAt": "2026-12-30",
-      "discoverySource": "github-search",
-      "verification": "repository-exists-only",
-      "githubStars": 0
-    },
-    {
-      "id": "github-1511901939",
-      "name": "post-quantum-agents",
-      "symbol": "GH",
-      "category": "developer",
-      "chain": "BNB Chain (unverified)",
-      "type": "candidate",
-      "stage": "unverified",
-      "source": "https://github.com/CEMBNBLAB/post-quantum-agents",
-      "website": "https://github.com/CEMBNBLAB/post-quantum-agents",
-      "descriptionZh": "GitHub 公开候选项目：Post-quantum (ML-DSA) agents and private shared vaults on BNB Smart Chain testnet",
-      "descriptionEn": "Public GitHub discovery candidate: Post-quantum (ML-DSA) agents and private shared vaults on BNB Smart Chain testnet",
-      "tags": [
-        "GitHub",
-        "Candidate",
-        "Unverified"
-      ],
-      "mint": "unknown",
-      "evidence": "GitHub public repository metadata; independent verification pending",
-      "date": "2026-12-25",
-      "firstSeen": "2026-12-26",
-      "lastCheckedAt": "2026-12-26T00:00:26.256588+00:00",
       "lastActivityAt": "2026-12-30",
       "discoverySource": "github-search",
       "verification": "repository-exists-only",
@@ -1675,11 +1675,11 @@
       "evidence": "GitHub public repository metadata; independent verification pending",
       "date": "2026-03-12",
       "firstSeen": "2026-12-28",
-      "lastCheckedAt": "2026-12-30T22:07:02.369120+00:00",
+      "lastCheckedAt": "2027-01-01T00:39:25.975492+00:00",
       "lastActivityAt": "2026-12-29",
       "discoverySource": "github-search",
       "verification": "repository-exists-only",
-      "githubStars": 814
+      "githubStars": 815
     },
     {
       "id": "github-837590299",

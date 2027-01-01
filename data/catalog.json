@@ -1,6 +1,44 @@
 {
-  "updatedAt": "2026-12-31T18:47:54.700680+00:00",
+  "updatedAt": "2027-01-01T00:39:32.016293+00:00",
   "projects": [
+    {
+      "id": "dex-bsc-0x8be1fd91531e6641f34a1e1d7d4b5620a7788f43",
+      "name": "AI Agent",
+      "descriptionZh": "在 BSC 的 DEX 资料中发现「AI Agent」代币线索；代币信息本身不能证明存在可运行的 Agent 产品。",
+      "descriptionEn": "BSC agent-themed token lead from DEX Screener. Agent functionality and safety have not been independently verified.",
+      "descriptionBasis": "dex-token-metadata",
+      "category": "token",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://dexscreener.com/bsc/0xf7d500d61feb5e0bd7eb7952672fe47e9a691b1e",
+      "website": "https://dexscreener.com/bsc/0xf7d500d61feb5e0bd7eb7952672fe47e9a691b1e",
+      "socialX": "",
+      "contractAddress": "0x8be1fd91531e6641f34a1e1d7d4b5620a7788f43",
+      "firstSeen": "2027-01-01",
+      "lastActivityAt": "2026-12-31",
+      "date": "2026-12-31",
+      "tags": [
+        "DEX Screener",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "dex"
+      ],
+      "origin": "dex",
+      "recordIds": [
+        "dex-bsc-0x8be1fd91531e6641f34a1e1d7d4b5620a7788f43"
+      ],
+      "sources": [
+        {
+          "source": "dex",
+          "url": "https://dexscreener.com/bsc/0xf7d500d61feb5e0bd7eb7952672fe47e9a691b1e"
+        }
+      ],
+      "evidenceLevel": "early-lead",
+      "mintTypes": [],
+      "featured": false
+    },
     {
       "id": "github-1475297303",
       "name": "straxis",
@@ -1117,8 +1155,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-29",
-      "lastActivityAt": "2026-12-30",
-      "date": "2026-12-30",
+      "lastActivityAt": "2026-12-31",
+      "date": "2026-12-31",
       "tags": [
         "GitHub",
         "Candidate",
@@ -3283,8 +3321,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-26",
-      "lastActivityAt": "2026-12-30",
-      "date": "2026-12-30",
+      "lastActivityAt": "2026-12-31",
+      "date": "2026-12-31",
       "tags": [
         "GitHub",
         "Candidate",
@@ -12558,8 +12596,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-08",
-      "lastActivityAt": "2026-12-31",
-      "date": "2026-12-31",
+      "lastActivityAt": "2027-01-01",
+      "date": "2027-01-01",
       "tags": [
         "GitHub",
         "Candidate",
@@ -15351,7 +15389,7 @@
         },
         {
           "source": "dex",
-          "url": "https://dexscreener.com/bsc/0x5177ff8870af5475d235f26d094aafd503eb73d7b201175d83199471aff38acf"
+          "url": "https://dexscreener.com/bsc/0xe56041cddbb46db01c67b7a62684f428a04db8c6"
         }
       ],
       "evidenceLevel": "source-backed-product",
@@ -15984,12 +16022,12 @@
   ],
   "inputCounts": {
     "projects": 192,
-    "external": 152,
+    "external": 153,
     "x": 408,
     "mint": 25
   },
-  "candidateRecords": 465,
-  "mergedGroups": 408,
+  "candidateRecords": 466,
+  "mergedGroups": 409,
   "reviewCount": 327,
   "methodology": "Conservative BSC-only identity merge on project-specific HTTPS site, exact GitHub repo or exact BSC contract; conflicting tokens and same-name cases stay separate. Source summaries are not audits or verification."
 }
