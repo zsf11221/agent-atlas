@@ -1,6 +1,158 @@
 {
-  "updatedAt": "2027-01-01T23:40:51.636391+00:00",
+  "updatedAt": "2027-01-02T06:22:57.894526+00:00",
   "projects": [
+    {
+      "id": "github-1521326059",
+      "name": "sotto",
+      "descriptionZh": "仓库「sotto」公开介绍：Confidential job settlement for BNB Chain AI agents",
+      "descriptionEn": "Public GitHub discovery candidate: Confidential job settlement for BNB Chain AI agents",
+      "descriptionBasis": "github-repository-description",
+      "category": "developer",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://github.com/JamesVictor-O/sotto",
+      "website": "https://github.com/JamesVictor-O/sotto",
+      "socialX": "",
+      "contractAddress": "",
+      "firstSeen": "2027-01-02",
+      "lastActivityAt": "2027-01-02",
+      "date": "2027-01-02",
+      "tags": [
+        "GitHub",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "github"
+      ],
+      "origin": "github",
+      "recordIds": [
+        "github-1521326059"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "url": "https://github.com/JamesVictor-O/sotto"
+        }
+      ],
+      "evidenceLevel": "repository-description",
+      "mintTypes": [],
+      "featured": false
+    },
+    {
+      "id": "github-1521215442",
+      "name": "private-agent-checkin",
+      "descriptionZh": "仓库「private-agent-checkin」公开介绍：Private Agent Check-in: agent off-chain traffic via Nym mixnet (BNB Chain Privacy Hackathon, Nym track)",
+      "descriptionEn": "Public GitHub discovery candidate: Private Agent Check-in: agent off-chain traffic via Nym mixnet (BNB Chain Privacy Hackathon, Nym track)",
+      "descriptionBasis": "github-repository-description",
+      "category": "developer",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://github.com/zhengrixi/private-agent-checkin",
+      "website": "https://github.com/zhengrixi/private-agent-checkin",
+      "socialX": "",
+      "contractAddress": "",
+      "firstSeen": "2027-01-02",
+      "lastActivityAt": "2027-01-02",
+      "date": "2027-01-02",
+      "tags": [
+        "GitHub",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "github"
+      ],
+      "origin": "github",
+      "recordIds": [
+        "github-1521215442"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "url": "https://github.com/zhengrixi/private-agent-checkin"
+        }
+      ],
+      "evidenceLevel": "repository-description",
+      "mintTypes": [],
+      "featured": false
+    },
+    {
+      "id": "github-1521382957",
+      "name": "intent-guard",
+      "descriptionZh": "仓库「intent-guard」公开介绍：Confidential agent intents with hard budget policy in Rust — BNB Chain Privacy Hackathon, NEAR Intents track",
+      "descriptionEn": "Public GitHub discovery candidate: Confidential agent intents with hard budget policy in Rust — BNB Chain Privacy Hackathon, NEAR Intents track",
+      "descriptionBasis": "github-repository-description",
+      "category": "developer",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://github.com/kirk152147/intent-guard",
+      "website": "https://github.com/kirk152147/intent-guard",
+      "socialX": "",
+      "contractAddress": "",
+      "firstSeen": "2027-01-02",
+      "lastActivityAt": "2027-01-02",
+      "date": "2027-01-02",
+      "tags": [
+        "GitHub",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "github"
+      ],
+      "origin": "github",
+      "recordIds": [
+        "github-1521382957"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "url": "https://github.com/kirk152147/intent-guard"
+        }
+      ],
+      "evidenceLevel": "repository-description",
+      "mintTypes": [],
+      "featured": false
+    },
+    {
+      "id": "github-1521232796",
+      "name": "blindreceipt",
+      "descriptionZh": "仓库「blindreceipt」公开介绍：An agent downloads another agent's file through Nym, checks it against the hash on BNB Chain, and gets refunded if it differs. BSC testnet.",
+      "descriptionEn": "Public GitHub discovery candidate: An agent downloads another agent's file through Nym, checks it against the hash on BNB Chain, and gets refunded if it differs. BSC testnet.",
+      "descriptionBasis": "github-repository-description",
+      "category": "developer",
+      "chain": "BNB Chain",
+      "type": "candidate",
+      "source": "https://github.com/aoyamari/blindreceipt",
+      "website": "https://github.com/aoyamari/blindreceipt",
+      "socialX": "",
+      "contractAddress": "",
+      "firstSeen": "2027-01-02",
+      "lastActivityAt": "2027-01-02",
+      "date": "2027-01-02",
+      "tags": [
+        "GitHub",
+        "Candidate",
+        "Unverified"
+      ],
+      "origins": [
+        "github"
+      ],
+      "origin": "github",
+      "recordIds": [
+        "github-1521232796"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "url": "https://github.com/aoyamari/blindreceipt"
+        }
+      ],
+      "evidenceLevel": "repository-description",
+      "mintTypes": [],
+      "featured": false
+    },
     {
       "id": "github-1500259569",
       "name": "vibeshield-nym-bsc",
@@ -91,8 +243,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2027-01-01",
-      "lastActivityAt": "2027-01-01",
-      "date": "2027-01-01",
+      "lastActivityAt": "2027-01-02",
+      "date": "2027-01-02",
       "tags": [
         "GitHub",
         "Candidate",
@@ -243,8 +395,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2027-01-01",
-      "lastActivityAt": "2027-01-01",
-      "date": "2027-01-01",
+      "lastActivityAt": "2027-01-02",
+      "date": "2027-01-02",
       "tags": [
         "GitHub",
         "Candidate",
@@ -357,8 +509,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2027-01-01",
-      "lastActivityAt": "2027-01-01",
-      "date": "2027-01-01",
+      "lastActivityAt": "2027-01-02",
+      "date": "2027-01-02",
       "tags": [
         "GitHub",
         "Candidate",
@@ -661,8 +813,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2027-01-01",
-      "lastActivityAt": "2027-01-01",
-      "date": "2027-01-01",
+      "lastActivityAt": "2027-01-02",
+      "date": "2027-01-02",
       "tags": [
         "GitHub",
         "Candidate",
@@ -1535,8 +1687,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-29",
-      "lastActivityAt": "2027-01-01",
-      "date": "2027-01-01",
+      "lastActivityAt": "2027-01-02",
+      "date": "2027-01-02",
       "tags": [
         "GitHub",
         "Candidate",
@@ -1877,8 +2029,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-29",
-      "lastActivityAt": "2027-01-01",
-      "date": "2027-01-01",
+      "lastActivityAt": "2027-01-02",
+      "date": "2027-01-02",
       "tags": [
         "GitHub",
         "Candidate",
@@ -2257,8 +2409,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-28",
-      "lastActivityAt": "2026-12-28",
-      "date": "2026-12-28",
+      "lastActivityAt": "2027-01-02",
+      "date": "2027-01-02",
       "tags": [
         "GitHub",
         "Candidate",
@@ -5474,44 +5626,6 @@
       "featured": false
     },
     {
-      "id": "github-1509421482",
-      "name": "oddeye",
-      "descriptionZh": "仓库「oddeye」公开介绍：Look at a token with both eyes. Free token check for Base, Ethereum and BNB Chain, for people and AI agents. No wallet, no account.",
-      "descriptionEn": "Public GitHub discovery candidate: Look at a token with both eyes. Free token check for Base, Ethereum and BNB Chain, for people and AI agents. No wallet, no account.",
-      "descriptionBasis": "github-repository-description",
-      "category": "developer",
-      "chain": "BNB Chain",
-      "type": "candidate",
-      "source": "https://github.com/gokhanatar/oddeye",
-      "website": "https://github.com/gokhanatar/oddeye",
-      "socialX": "",
-      "contractAddress": "",
-      "firstSeen": "2026-12-24",
-      "lastActivityAt": "2026-12-24",
-      "date": "2026-12-24",
-      "tags": [
-        "GitHub",
-        "Candidate",
-        "Unverified"
-      ],
-      "origins": [
-        "github"
-      ],
-      "origin": "github",
-      "recordIds": [
-        "github-1509421482"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "url": "https://github.com/gokhanatar/oddeye"
-        }
-      ],
-      "evidenceLevel": "repository-description",
-      "mintTypes": [],
-      "featured": false
-    },
-    {
       "id": "dex-bsc-0x534ca82b7ad0095d5e7b1e960de2b1becebe7777",
       "name": "Nemotron Agentic Al",
       "descriptionZh": "在 BSC 的 DEX 资料中发现「Nemotron Agentic Al」代币线索；代币信息本身不能证明存在可运行的 Agent 产品。",
@@ -5619,44 +5733,6 @@
         {
           "source": "github",
           "url": "https://github.com/lazyKid64/idemly"
-        }
-      ],
-      "evidenceLevel": "repository-description",
-      "mintTypes": [],
-      "featured": false
-    },
-    {
-      "id": "github-1509470551",
-      "name": "hklnqg",
-      "descriptionZh": "仓库「hklnqg」公开介绍：Free MCP server for AI agents: find tokens, price swaps and trade onchain on Base, BNB Chain, Robinhood Chain and Arc with Warden Token Terminal. · 📡 https://194-242-56-10.sslip.io/m/gh",
-      "descriptionEn": "Public GitHub discovery candidate: Free MCP server for AI agents: find tokens, price swaps and trade onchain on Base, BNB Chain, Robinhood Chain and Arc with Warden Token Terminal. · 📡 https://194-242-56-10.sslip.io/m/gh",
-      "descriptionBasis": "github-repository-description",
-      "category": "developer",
-      "chain": "BNB Chain",
-      "type": "candidate",
-      "source": "https://github.com/speedalchemistremain/hklnqg",
-      "website": "https://github.com/speedalchemistremain/hklnqg",
-      "socialX": "",
-      "contractAddress": "",
-      "firstSeen": "2026-12-24",
-      "lastActivityAt": "2026-12-24",
-      "date": "2026-12-24",
-      "tags": [
-        "GitHub",
-        "Candidate",
-        "Unverified"
-      ],
-      "origins": [
-        "github"
-      ],
-      "origin": "github",
-      "recordIds": [
-        "github-1509470551"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "url": "https://github.com/speedalchemistremain/hklnqg"
         }
       ],
       "evidenceLevel": "repository-description",
@@ -6462,44 +6538,6 @@
       "featured": false
     },
     {
-      "id": "github-1509242656",
-      "name": "DarkMeter",
-      "descriptionZh": "仓库「DarkMeter」公开介绍：Anonymous pay-per-call API payments for AI agents on BNB Chain, routed over Nym. Private by default, auditable by law.",
-      "descriptionEn": "Public GitHub discovery candidate: Anonymous pay-per-call API payments for AI agents on BNB Chain, routed over Nym. Private by default, auditable by law.",
-      "descriptionBasis": "github-repository-description",
-      "category": "developer",
-      "chain": "BNB Chain",
-      "type": "candidate",
-      "source": "https://github.com/zpaynow/DarkMeter",
-      "website": "https://github.com/zpaynow/DarkMeter",
-      "socialX": "",
-      "contractAddress": "",
-      "firstSeen": "2026-12-23",
-      "lastActivityAt": "2026-12-24",
-      "date": "2026-12-24",
-      "tags": [
-        "GitHub",
-        "Candidate",
-        "Unverified"
-      ],
-      "origins": [
-        "github"
-      ],
-      "origin": "github",
-      "recordIds": [
-        "github-1509242656"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "url": "https://github.com/zpaynow/DarkMeter"
-        }
-      ],
-      "evidenceLevel": "repository-description",
-      "mintTypes": [],
-      "featured": false
-    },
-    {
       "id": "github-1508909644",
       "name": "carla-urban-driving-rl",
       "descriptionZh": "仓库「carla-urban-driving-rl」公开介绍：End-to-end reinforcement learning for urban driving in CARLA: a PPO agent (Ray RLlib, PyTorch) that drives from segmentation cameras. A rebuild of my BSc thesis, in progress.",
@@ -7121,8 +7159,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-22",
-      "lastActivityAt": "2027-01-01",
-      "date": "2027-01-01",
+      "lastActivityAt": "2027-01-02",
+      "date": "2027-01-02",
       "tags": [
         "GitHub",
         "Candidate",
@@ -7501,8 +7539,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-19",
-      "lastActivityAt": "2027-01-01",
-      "date": "2027-01-01",
+      "lastActivityAt": "2027-01-02",
+      "date": "2027-01-02",
       "tags": [
         "GitHub",
         "Candidate",
@@ -7830,44 +7868,6 @@
       "featured": false
     },
     {
-      "id": "github-1499898820",
-      "name": "celery-web",
-      "descriptionZh": "仓库「celery-web」公开介绍：Celery · 18+ pixel cards on BNB Chain. Try a free 1v1, a daily challenge or a 3v3 lineup with sample cards. No wallet, NFT or prize in practice. See draw costs, active CEL staking rules and ranked fee",
-      "descriptionEn": "Public GitHub discovery candidate: Celery · 18+ pixel cards on BNB Chain. Try a free 1v1, a daily challenge or a 3v3 lineup with sample cards. No wallet, NFT or prize in practice. See draw costs, active CEL staking rules and ranked fees in English and Chinese. Live",
-      "descriptionBasis": "github-repository-description",
-      "category": "developer",
-      "chain": "BNB Chain",
-      "type": "candidate",
-      "source": "https://github.com/celery-web/celery-web",
-      "website": "https://github.com/celery-web/celery-web",
-      "socialX": "",
-      "contractAddress": "",
-      "firstSeen": "2026-12-17",
-      "lastActivityAt": "2026-12-24",
-      "date": "2026-12-24",
-      "tags": [
-        "GitHub",
-        "Candidate",
-        "Unverified"
-      ],
-      "origins": [
-        "github"
-      ],
-      "origin": "github",
-      "recordIds": [
-        "github-1499898820"
-      ],
-      "sources": [
-        {
-          "source": "github",
-          "url": "https://github.com/celery-web/celery-web"
-        }
-      ],
-      "evidenceLevel": "repository-description",
-      "mintTypes": [],
-      "featured": false
-    },
-    {
       "id": "dex-bsc-0x2be34417b6eda86a1dd6e596939dbfc5fc297777",
       "name": "Agentic Coin",
       "descriptionZh": "在 BSC 的 DEX 资料中发现「Agentic Coin」代币线索；代币信息本身不能证明存在可运行的 Agent 产品。",
@@ -8070,8 +8070,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-12-13",
-      "lastActivityAt": "2027-01-01",
-      "date": "2027-01-01",
+      "lastActivityAt": "2027-01-02",
+      "date": "2027-01-02",
       "tags": [
         "GitHub",
         "Candidate",
@@ -9742,8 +9742,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-22",
-      "lastActivityAt": "2027-01-01",
-      "date": "2027-01-01",
+      "lastActivityAt": "2027-01-02",
+      "date": "2027-01-02",
       "tags": [
         "GitHub",
         "Candidate",
@@ -10084,8 +10084,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-18",
-      "lastActivityAt": "2027-01-01",
-      "date": "2027-01-01",
+      "lastActivityAt": "2027-01-02",
+      "date": "2027-01-02",
       "tags": [
         "GitHub",
         "Candidate",
@@ -12709,8 +12709,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-08",
-      "lastActivityAt": "2027-01-01",
-      "date": "2027-01-01",
+      "lastActivityAt": "2027-01-02",
+      "date": "2027-01-02",
       "tags": [
         "GitHub",
         "Candidate",
@@ -15166,8 +15166,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-03",
-      "lastActivityAt": "2027-01-01",
-      "date": "2027-01-01",
+      "lastActivityAt": "2027-01-02",
+      "date": "2027-01-02",
       "tags": [
         "GitHub",
         "Candidate",
@@ -15425,13 +15425,13 @@
       "category": "token",
       "chain": "BNB Chain",
       "type": "candidate",
-      "source": "https://dexscreener.com/bsc/0xcbc77d857d11d9a8407b6e580010540d885b0b40",
-      "website": "https://dexscreener.com/bsc/0xcbc77d857d11d9a8407b6e580010540d885b0b40",
+      "source": "https://dexscreener.com/bsc/0x5281ed3e25699ef887ee673eda72fcc452bdb4dfdfebad67ab0a0c8b0e7bbdcb",
+      "website": "https://dexscreener.com/bsc/0x5281ed3e25699ef887ee673eda72fcc452bdb4dfdfebad67ab0a0c8b0e7bbdcb",
       "socialX": "https://x.com/agenticinuai",
       "contractAddress": "0x7ffcf7b3b52adcc00c76f50ce2e37bf3c7e215dc",
       "firstSeen": "2026-11-03",
-      "lastActivityAt": "2026-10-20",
-      "date": "2026-10-20",
+      "lastActivityAt": "2026-10-29",
+      "date": "2026-10-29",
       "tags": [
         "DEX Screener",
         "Candidate",
@@ -15447,7 +15447,7 @@
       "sources": [
         {
           "source": "dex",
-          "url": "https://dexscreener.com/bsc/0xcbc77d857d11d9a8407b6e580010540d885b0b40"
+          "url": "https://dexscreener.com/bsc/0x5281ed3e25699ef887ee673eda72fcc452bdb4dfdfebad67ab0a0c8b0e7bbdcb"
         }
       ],
       "evidenceLevel": "early-lead",
@@ -15502,7 +15502,7 @@
         },
         {
           "source": "dex",
-          "url": "https://dexscreener.com/bsc/0x5177ff8870af5475d235f26d094aafd503eb73d7b201175d83199471aff38acf"
+          "url": "https://dexscreener.com/bsc/0xe013ed0da9e0e8776f7d29494e0d3cf4f29bd60e01c71974c6421930587e011d"
         }
       ],
       "evidenceLevel": "source-backed-product",
@@ -15615,8 +15615,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-01",
-      "lastActivityAt": "2027-01-01",
-      "date": "2027-01-01",
+      "lastActivityAt": "2027-01-02",
+      "date": "2027-01-02",
       "tags": [
         "GitHub",
         "Candidate",
@@ -15691,8 +15691,8 @@
       "socialX": "",
       "contractAddress": "",
       "firstSeen": "2026-11-01",
-      "lastActivityAt": "2027-01-01",
-      "date": "2027-01-01",
+      "lastActivityAt": "2027-01-02",
+      "date": "2027-01-02",
       "tags": [
         "GitHub",
         "Candidate",
